@@ -908,14 +908,14 @@ tested again, are not heritable before and heritable after. The analysis was kep
 **The appearances** (the main rule): aged 33 (7 births, 22 earlier lineage, 3 unresolved, 1 mixed); shuffled 14 (4, 9, 1, 0); fresh 8 (5,
 1, 1, 1). **The time rule's removals:** in the aged soup 16, and the 15 decided all descend from the dominant group's lineages detected
 before them; shuffled 8 of 9; fresh 1 earlier lineage, 1 birth, 2 undecided. **World 7046's burst** (the seven appearances at epoch 16,000)
-descends from the one lineage of that world detected before it, the appearance at 15,750, which is one birth; so do 7049's and 7058's
-later appearances. **The births:** 16 distinct, none with any byte from a heritable holder, 1 to 19 of their 64 bytes made by mutations, 12 to
+descends from the one lineage of that world detected before it, the appearance at 15,750, which is one birth; so does 7049's later
+appearance, and two of the four cells of 7058's later one (mixed; the other two unresolved). **The births:** 16 distinct, none with any byte from a heritable holder, 1 to 19 of their 64 bytes made by mutations, 12 to
 262 epochs before the census. Undecided, 7 of 55 (chains past 64 hops); none older than its window. With K = 4 every class is the same.
 
 **The recount.** Every failed appearance (for reference): 33, 14 and 8, aged/fresh 4.41 [1.45, 15.15]. **New origins (Ro): 7, 4 and 5,
 1.50 [0.36, 6.34]; with the 7 undecided as births (Ro+): 11, 5 and 7, 1.68 [0.54, 6.46].** Both contain 1.
 
-**Auditor 1's coverage:** of the 23 appearances with the dominant group of the continuity note's records it calls 11 copies, 2 long pieces
+**Auditor 1's coverage:** of the 23 appearances with the dominant group of the continuity note's records it calls 11 copies, 3 long pieces
 and 9 pieces; by the events all 23 descend from an earlier lineage (but 7054's, unresolved), the pieces too. A measure of material at one
 alignment does not separate descent from its absence, as the test worlds' variants already showed.
 
