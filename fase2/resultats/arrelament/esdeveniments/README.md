@@ -152,6 +152,90 @@ counting the bytes with the same origin; the threshold, the 10th percentile of t
 long piece, ordered but below; pieces; none), an appearance a copy if half or more of its cells are. Printed against the events' classes. The
 shuffled soup's seven had not been measured this way (auditor 1 kept them blind). Read only as agreement or disagreement with the events.
 
+## How it went
+
+- **The note and its code** went into git at `68bd256`. `prova-sortida.txt`, from that commit, passes every check of the six sections.
+  The short test (`7014-continue-natural`, from 68bd256e, 75 minutes) was valid against the list, the pilot's record and the commit, with
+  its evidence tested again (`prova/curta-sortida.txt`). Both went in at `48a0cff`.
+- **The full run** from `48a0cff0`, launched from the app on 27-11-2026 at 15.02, 6 at a time at low priority, ended on 28-11-2026 at
+  16.52: 25 h 50 min, 33 of 33 with exit code 0 and the final line, the consoles empty, no relaunch (`llanca.log`, `consola/`). **The budget
+  said 4 to 8 hours:** the real chains needed far more segments run again than the test world (38,909 in all; about 34 minutes of one core
+  per cell). It stayed within the two days. The records (1.1 MB) went into git before anything was read (`c0e91a3`).
+- **The short test against the full run's record of the same branch** (`compara.mjs`): the same but for the commit, the Node version, the
+  seconds and the memory, exit code 0 (`prova/comparacio.txt`).
+- **`analisi.mjs --code 48a0cff0 --check`**: every record valid, exit code 0; the 2,087 measures and the 33 final fingerprints, those of the
+  pilot's records; every segment run again ended in its checkpoint; the 7,573 states of the evidence, each not heritable before and
+  heritable after by the census's test (`check-sortida.txt`). Then **`analisi.mjs --code 48a0cff0`** (16.55.18 to 16.58.22, exit code 0,
+  stderr empty), its output into git as it came out, before it was read (`94d8341`, SHA-256 `5e427b3f54f51405…61f7`).
+
+## What came out (exploratory; `analisi-sortida.txt`)
+
+**The classes of the 55 failed appearances** (the main rule, K = 2; the end of more than half of each one's cells):
+
+| soup | appearances | birth | earlier lineage | older | unresolved | mixed |
+|---|---|---|---|---|---|---|
+| aged (continue) | 33 | 7 | 22 | 0 | 3 | 1 |
+| shuffled | 14 | 4 | 9 | 0 | 1 | 0 |
+| fresh (reinit) | 8 | 5 | 1 | 0 | 1 | 1 |
+
+- **The time rule's removals:** aged 16 (15 earlier lineage, 1 unresolved); shuffled 9 (8 earlier lineage, 1 birth); fresh 4 (1 birth, 1
+  earlier lineage, 1 unresolved, 1 mixed). **The rest:** aged 17 (7 births, 7 earlier lineage, 2 unresolved, 1 mixed); shuffled 5 (3
+  births, 1 earlier lineage, 1 unresolved); fresh 4 (4 births).
+- **The earlier lineages:** the time rule's removals end at a carrier of the dominant group's lineages detected before them, after 1 to 21
+  hops. **World 7046's burst** (the 7 appearances at epoch 16,000) ends at carriers of the one lineage of that world detected before them,
+  the appearance detected at 15,750, whose 16 cells all reach one birth (cell 124,915 at epoch 15,618). Likewise 7049's appearance at 16,000
+  descends from its appearance at 15,750, and two cells of 7058's second from its first. Three chains end
+  at the birth of a reference lineage (the origin rule): 7018's shuffled appearance and the two cells of 7054's fresh one.
+- **The births:** 16 distinct (7 aged, 4 shuffled, 5 fresh), one per appearance classed birth. Every one with **no byte from a heritable
+  holder** (H = 0), 1 to 19 of their 64 bytes made by mutations; 12 to 262 epochs before the census, 1 to 40 cells away from the
+  appearance's cells, after 3 to 61 hops.
+- **Not decided:** 7 of 55. The unresolved go past 64 hops (every cell of 7054's aged appearance, of both of 7061's, of 7068's fresh and of
+  7075's shuffled); the mixed, 7025 (a birth and an unresolved) and 7058's second (two earlier lineage, two unresolved). None is older than
+  its window.
+- **The sensitivity, K = 4** (not read): the same class for every appearance, and the same births.
+
+**The recount** (counts per 1,000 world-epochs of the earlier notes' exposure, aged / shuffled / fresh; aged/fresh, the world the unit of
+the bootstrap):
+
+| | aged, shuffled, fresh | aged/fresh |
+|---|---|---|
+| R0, every failed appearance (for reference) | 33, 14, 8 | 4.41 [1.45; 15.15] |
+| **Ro, the distinct births** | 7, 4, 5 | **1.50 [0.36; 6.34]** (contains 1) |
+| **Ro+, with the 7 not decided as births** | 11, 5, 7 | **1.68 [0.54; 6.46]** (contains 1) |
+
+**Auditor 1's coverage against the events** (§6; the 23 appearances with the dominant group of the continuity note's records): of the 16
+aged, 9 copies, 2 long pieces, 5 pieces; of the 7 shuffled, 2 copies, 1 long piece, 4 pieces. **By the events, every one of the 23 is a
+descendant of an earlier lineage** (7054's, unresolved, is the only exception): the copies, and the long pieces and the pieces too (7059's
+three, with 30 to 38 bytes of one carrier; 7052's two, with 18 and 19; the shuffled soup's four, with 23 to 30).
+
+## The reading (by the rules fixed in the note)
+
+- **The recount: not shown.** At both ends the interval contains 1: Ro 1.50 [0.36; 6.34], Ro+ 1.68 [0.54; 6.46]. Seven of the 55
+  appearances are not decided, fewer than half, so the recount is read.
+- **The time rule: "mostly descendants of earlier lineages, as the time rule assumed".** Of the aged soup's 16 removals, the 15 decided are
+  all descendants of the dominant group's lineages detected before them.
+- **Together:** the aged soup's excess of failed appearances (33 against 8, R0 4.41) is made of descendants of lineages that were already
+  there: the 15 the time rule removes, and the 7 of 7046's burst, which it keeps (that world has no establishment) but which descend from
+  the appearance detected 250 epochs earlier in the same world. Counted as new origins, the failed appearances are 7, 4 and 5, and the
+  aged/fresh ratio contains 1. **For these failed appearances, an excess of new origins in the aged soup is not shown.** Never "maturation
+  does not act on the appearance": with 7 births against 5, the interval goes from 0.36 to 6.34.
+- **The coverage** agrees with the events for the copies, but its "pieces" (below the 10th percentile of the carriers) are descendants
+  too: a measure of material at one alignment does not separate descent from its absence, as test world d showed (heritable variants that
+  carry none of the lineage's windows).
+
+### What it does not say
+
+- **A birth is not a replicator from nothing:** the first heritable state of material that had not been in a heritable cell within two
+  transfers (here, with no byte from a heritable holder at all). Its material may have come from anywhere, through more transfers or
+  through cells that were never heritable.
+- **The counts are of detected appearances** (an inert census of 4,096 cells every 250 epochs): a birth that reaches no sampled cell, or
+  dies before a census, is not counted; the rate of births in the soup is not measured.
+- **"Earlier lineage"** is descent through heritable cells from a lineage detected before (by its windows, or by its origin), not that its
+  program is that lineage's: the lineage changes as it spreads.
+- **The 7 not decided** could be births or descendants; Ro+ counts them as births, and the interval still contains 1.
+- **Where maturation acts, in general,** is still not known (AUD-184 = AU2-151): this is about the failed appearances of these 60 worlds.
+  Exploratory.
+
 ## Everything tried
 
 Before the note, in `previ/` (each run's output, stderr, exit code, times and the SHA-256 of the code, in `previ/registre.txt`); test worlds
@@ -189,4 +273,5 @@ only, but for the two preparations and one count, which read the pilot's data in
 - **The machine's paths** in three command lines of the registry (the pilot's computation copy, the session's transcript) were replaced by
   a description before the note went into git, and the registry says so.
 
-(After the note, the planned steps, and anything outside them: to be completed.)
+After the note, the planned steps, each once: `prova-sortida.txt`, the short test, the full run, the comparison, `--check` and the
+analysis. None of them failed, was repeated or was discarded. Nothing was run outside the planned steps after the note.
