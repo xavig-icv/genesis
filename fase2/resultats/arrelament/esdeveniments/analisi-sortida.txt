@@ -1,0 +1,252 @@
+A record of copy events (exploratory). The analysis: 65922a47, v16.15.1; the list, SHA-256 eeeb890b15826c31…; the records' commit, 48a0cff0.
+The records: 33 branches, of 48a0cff0, run with v16.15.1; 55 appearances, 137 cells, 524 chains (K = 2 and K = 4); every line the list asks for, once and in order; the seeds, the measures (2087) and the final fingerprints, those of the pilot records; 38909 segments run again, each ending in its checkpoint.
+The evidence: every acquisition and birth's states tested again by the census's test (7573 distinct states): each, not heritable before and heritable after.
+
+==== THE MAIN RULE (K = 2) ====
+
+1. The classes of the failed appearances (the end of more than half of their cells; else mixed). Chains ending at the birth of a lineage detected before: 3
+   soup       all  birth  earlier lineage  older  unresolved  mixed
+   aged        33      7               22      0           3      1
+   shuffled    14      4                9      0           1      0
+   fresh        8      5                1      0           1      1
+   the time rule's removals: aged 16 (birth 0, earlier lineage 15, older 0, unresolved 1, mixed 0); shuffled 9 (birth 1, earlier lineage 8, older 0, unresolved 0, mixed 0); fresh 4 (birth 1, earlier lineage 1, older 0, unresolved 1, mixed 1)
+   the rest: aged 17 (birth 7, earlier lineage 7, older 0, unresolved 2, mixed 1); shuffled 5 (birth 3, earlier lineage 1, older 0, unresolved 1, mixed 0); fresh 4 (birth 4, earlier lineage 0, older 0, unresolved 0, mixed 0)
+
+2. Each appearance: its cells' ends (birth: the cell and epoch, the step, the bytes from heritable holders; earlier lineage: the dominant group's (1), another (2)), the hops, the distance from its cell
+   aged      7014  9000   9000:2    T earlier lineage  earlier lineage 1 at 8760 (1 hop)
+   aged      7014  9000   9000:7    T earlier lineage  earlier lineage 1 at 8747 (2 hops)
+   aged      7016  13250  13250:0   - birth            birth 130133@13200 (interaction; H 0, U 12, mutated 8; 50 epochs before the census, 1 cells away; 19 hops) | birth 130133@13200 (interaction; H 0, U 12, mutated 8; 50 epochs before the census, 6 cells away; 23 hops)
+   aged      7018  14000  14000:0   - birth            birth 52677@13935 (interaction; H 0, U 18, mutated 10; 65 epochs before the census, 8 cells away; 18 hops) | birth 52677@13935 (interaction; H 0, U 18, mutated 10; 65 epochs before the census, 6 cells away; 19 hops) | birth 52677@13935 (interaction; H 0, U 18, mutated 10; 65 epochs before the census, 5 cells away; 20 hops)
+   shuffled  7018  15250  15250:5   T earlier lineage  earlier lineage by origin, the birth 47710@14971 (23 hops)
+   aged      7025  13750  13750:0   - mixed            birth 114270@13566 (interaction; H 0, U 0, mutated 15; 184 epochs before the census, 24 cells away; 59 hops) | unresolved, past 64 hops
+   shuffled  7027  10000  10000:3   T earlier lineage  earlier lineage 1 at 9706 (2 hops)
+   shuffled  7027  10000  10000:8   T earlier lineage  earlier lineage 1 at 9741 (6 hops)
+   fresh     7027  8750   8750:0    - birth            birth 105110@8652 (interaction; H 0, U 0, mutated 14; 98 epochs before the census, 13 cells away; 21 hops)
+   shuffled  7033  8500   8500:0    T birth            birth 48359@8339 (interaction; H 0, U 14, mutated 1; 161 epochs before the census, 26 cells away; 54 hops) | birth 48359@8339 (interaction; H 0, U 14, mutated 1; 161 epochs before the census, 20 cells away; 57 hops)
+   aged      7035  10500  10500:0   - birth            birth 121579@10303 (interaction; H 0, U 8, mutated 12; 197 epochs before the census, 17 cells away; 55 hops) | birth 121579@10303 (interaction; H 0, U 8, mutated 12; 197 epochs before the census, 27 cells away; 59 hops) | birth 121579@10303 (interaction; H 0, U 8, mutated 12; 197 epochs before the census, 18 cells away; 61 hops) | birth 121579@10303 (interaction; H 0, U 8, mutated 12; 197 epochs before the census, 12 cells away; 60 hops)
+   shuffled  7037  11000  11000:1   T earlier lineage  earlier lineage 1 at 10950 (16 hops)
+   shuffled  7041  14000  14000:0   - birth            birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 8 cells away; 18 hops) | birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 7 cells away; 30 hops) | birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 7 cells away; 28 hops) | birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 10 cells away; 26 hops)
+   aged      7046  15750  15750:0   - birth            birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 25 cells away; 39 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 13 cells away; 19 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 16 cells away; 18 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 28 cells away; 32 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 11 cells away; 29 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 14 cells away; 17 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 18 cells away; 29 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 32 cells away; 28 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 31 cells away; 25 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 25 cells away; 32 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 6 cells away; 10 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 19 cells away; 24 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 11 cells away; 21 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 18 cells away; 19 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 24 cells away; 37 hops) | birth 124915@15618 (interaction; H 0, U 10, mutated 12; 132 epochs before the census, 26 cells away; 29 hops)
+   aged      7046  16000  16000:1   - earlier lineage  earlier lineage 2 at 15874 (1 hop)
+   aged      7046  16000  16000:2   - earlier lineage  earlier lineage 2 at 15813 (1 hop)
+   aged      7046  16000  16000:3   - earlier lineage  earlier lineage 2 at 15818 (18 hops)
+   aged      7046  16000  16000:4   - earlier lineage  earlier lineage 2 at 15795 (1 hop)
+   aged      7046  16000  16000:5   - earlier lineage  earlier lineage 2 at 15818 (10 hops)
+   aged      7046  16000  16000:6   - earlier lineage  earlier lineage 2 at 15918 (3 hops)
+   aged      7046  16000  16000:7   - earlier lineage  earlier lineage 2 at 15700 (1 hop)
+   aged      7048  13500  13500:2   T earlier lineage  earlier lineage 1 at 13409 (1 hop)
+   aged      7048  13500  13500:4   T earlier lineage  earlier lineage 1 at 13339 (1 hop)
+   shuffled  7048  10000  10000:1   T earlier lineage  earlier lineage 1 at 9953 (16 hops)
+   shuffled  7049  15750  15750:0   - birth            birth 101081@15577 (interaction; H 0, U 54, mutated 9; 173 epochs before the census, 7 cells away; 15 hops)
+   shuffled  7049  16000  16000:1   - earlier lineage  earlier lineage 2 at 15954 (6 hops)
+   fresh     7050  10000  10000:0   - birth            birth 94752@9894 (interaction; H 0, U 4, mutated 9; 106 epochs before the census, 11 cells away; 26 hops)
+   aged      7052  10000  10000:10  T earlier lineage  earlier lineage 1 at 9600 (1 hop)
+   aged      7052  10000  10000:11  T earlier lineage  earlier lineage 1 at 9692 (7 hops)
+   aged      7052  10000  10000:12  T earlier lineage  earlier lineage 1 at 9822 (5 hops)
+   aged      7052  10000  10000:14  T earlier lineage  earlier lineage 1 at 9829 (4 hops)
+   aged      7052  10000  10000:15  T earlier lineage  earlier lineage 1 at 9977 (1 hop)
+   aged      7052  10000  10000:17  T earlier lineage  earlier lineage 1 at 9858 (9 hops)
+   aged      7052  10000  10000:21  T earlier lineage  earlier lineage 1 at 9879 (1 hop)
+   shuffled  7052  14250  14250:3   T earlier lineage  earlier lineage 1 at 14227 (1 hop)
+   aged      7054  14000  14000:2   T unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   fresh     7054  13500  13500:1   T earlier lineage  earlier lineage by origin, the birth 115634@13327 (13 hops) | earlier lineage by origin, the birth 115634@13327 (20 hops)
+   fresh     7058  14250  14250:0   T birth            birth 14832@14116 (interaction; H 0, U 0, mutated 8; 134 epochs before the census, 20 cells away; 51 hops)
+   fresh     7058  14750  14750:1   T mixed            earlier lineage 2 at 14528 (62 hops) | earlier lineage 2 at 14528 (63 hops) | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7059  13250  13250:3   T earlier lineage  earlier lineage 1 at 13189 (6 hops)
+   aged      7059  13250  13250:4   T earlier lineage  earlier lineage 1 at 13101 (21 hops) | earlier lineage 1 at 13101 (10 hops)
+   aged      7059  13250  13250:5   T earlier lineage  earlier lineage 1 at 13031 (2 hops)
+   aged      7061  11250  11250:0   - unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7061  12500  12500:1   - unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   fresh     7062  16000  16000:0   - birth            birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 30 cells away; 30 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 40 cells away; 41 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 21 cells away; 30 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 35 cells away; 37 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 38 cells away; 37 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 39 cells away; 39 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 32 cells away; 39 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 37 cells away; 37 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 16 cells away; 25 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 25 cells away; 33 hops)
+   fresh     7065  12750  12750:0   - birth            birth 5056@12626 (interaction; H 0, U 4, mutated 19; 124 epochs before the census, 22 cells away; 32 hops) | birth 5056@12626 (interaction; H 0, U 4, mutated 19; 124 epochs before the census, 22 cells away; 32 hops)
+   shuffled  7066  15250  15250:1   T earlier lineage  earlier lineage 1 at 15196 (13 hops) | earlier lineage 1 at 15196 (16 hops) | earlier lineage 1 at 15196 (15 hops) | earlier lineage 1 at 15196 (13 hops)
+   aged      7067  8750   8750:0    - birth            birth 47508@8676 (interaction; H 0, U 0, mutated 6; 74 epochs before the census, 8 cells away; 20 hops)
+   aged      7067  12500  12500:1   - birth            birth 57221@12326 (interaction; H 0, U 4, mutated 14; 174 epochs before the census, 6 cells away; 51 hops)
+   shuffled  7067  14750  14750:5   T earlier lineage  earlier lineage 1 at 14489 (9 hops)
+   shuffled  7068  8500   8500:0    - birth            birth 88290@8488 (interaction; H 0, U 12, mutated 9; 12 epochs before the census, 4 cells away; 3 hops)
+   fresh     7068  13750  13750:1   T unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7074  13250  13250:1   T earlier lineage  earlier lineage 1 at 13214 (13 hops) | earlier lineage 1 at 13214 (15 hops)
+   shuffled  7075  12500  12500:0   - unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7076  15000  15000:0   - birth            birth 72389@14980 (interaction; H 0, U 29, mutated 12; 20 epochs before the census, 1 cells away; 3 hops)
+
+3. The origins: the distinct births the appearances classed birth reach, per branch
+   7014-continue-natural      appearances 2, classed birth 0, their distinct births 0; not decided 0
+   7016-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7018-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7018-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7025-continue-natural      appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7027-shuffle-all-natural   appearances 2, classed birth 0, their distinct births 0; not decided 0
+   7027-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7033-shuffle-all-natural   appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7035-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7037-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7041-shuffle-all-natural   appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7046-continue-natural      appearances 8, classed birth 1, their distinct births 1; not decided 0
+   7048-continue-natural      appearances 2, classed birth 0, their distinct births 0; not decided 0
+   7048-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7049-shuffle-all-natural   appearances 2, classed birth 1, their distinct births 1; not decided 0
+   7050-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7052-continue-natural      appearances 7, classed birth 0, their distinct births 0; not decided 0
+   7052-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7054-continue-natural      appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7054-reinit-natural        appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7058-reinit-natural        appearances 2, classed birth 1, their distinct births 1; not decided 1
+   7059-continue-natural      appearances 3, classed birth 0, their distinct births 0; not decided 0
+   7061-continue-natural      appearances 2, classed birth 0, their distinct births 0; not decided 2
+   7062-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7065-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7066-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7067-continue-natural      appearances 2, classed birth 2, their distinct births 2; not decided 0
+   7067-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7068-shuffle-all-natural   appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7068-reinit-natural        appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7074-continue-natural      appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7075-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7076-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+
+4. The recount (per 1,000 world-epochs; aged / shuffled / fresh, and aged/fresh with the world as the unit; never a ratio of every birth in the soup)
+   R0, every failed appearance (for reference)                                    33, 14, 8    4.41 [1.45; 15.15], above 1
+   Ro, the distinct births of the appearances classed birth                       7, 4, 5      1.50 [0.36; 6.34], contains 1
+   Ro+, Ro with the appearances not decided (older, unresolved, mixed) as births  11, 5, 7     1.68 [0.54; 6.46], contains 1
+   Ra, the appearances classed birth (descriptive)                                7, 4, 5      1.50 [0.36; 6.34], contains 1
+
+5. The reading (by the rule fixed in the note)
+   The recount: not shown: at both ends the interval contains 1 or cannot be computed (7 of 55 appearances not decided).
+   The aged soup's time-rule removals: 16, decided 15: earlier lineage 15, birth 0: mostly descendants of earlier lineages, as the time rule assumed.
+
+==== THE SENSITIVITY (K = 4; not read) ====
+
+1. The classes of the failed appearances (the end of more than half of their cells; else mixed). Chains ending at the birth of a lineage detected before: 3
+   soup       all  birth  earlier lineage  older  unresolved  mixed
+   aged        33      7               22      0           3      1
+   shuffled    14      4                9      0           1      0
+   fresh        8      5                1      0           1      1
+   the time rule's removals: aged 16 (birth 0, earlier lineage 15, older 0, unresolved 1, mixed 0); shuffled 9 (birth 1, earlier lineage 8, older 0, unresolved 0, mixed 0); fresh 4 (birth 1, earlier lineage 1, older 0, unresolved 1, mixed 1)
+   the rest: aged 17 (birth 7, earlier lineage 7, older 0, unresolved 2, mixed 1); shuffled 5 (birth 3, earlier lineage 1, older 0, unresolved 1, mixed 0); fresh 4 (birth 4, earlier lineage 0, older 0, unresolved 0, mixed 0)
+
+2. Each appearance: its cells' ends (birth: the cell and epoch, the step, the bytes from heritable holders; earlier lineage: the dominant group's (1), another (2)), the hops, the distance from its cell
+   aged      7014  9000   9000:2    T earlier lineage  earlier lineage 1 at 8760 (1 hop)
+   aged      7014  9000   9000:7    T earlier lineage  earlier lineage 1 at 8747 (2 hops)
+   aged      7016  13250  13250:0   - birth            birth 130133@13200 (interaction; H 0, U 5, mutated 8; 50 epochs before the census, 1 cells away; 19 hops) | birth 130133@13200 (interaction; H 0, U 5, mutated 8; 50 epochs before the census, 6 cells away; 23 hops)
+   aged      7018  14000  14000:0   - birth            birth 52677@13935 (interaction; H 0, U 18, mutated 10; 65 epochs before the census, 8 cells away; 18 hops) | birth 52677@13935 (interaction; H 0, U 18, mutated 10; 65 epochs before the census, 6 cells away; 19 hops) | birth 52677@13935 (interaction; H 0, U 18, mutated 10; 65 epochs before the census, 5 cells away; 20 hops)
+   shuffled  7018  15250  15250:5   T earlier lineage  earlier lineage by origin, the birth 47710@14971 (23 hops)
+   aged      7025  13750  13750:0   - mixed            birth 114270@13566 (interaction; H 0, U 0, mutated 15; 184 epochs before the census, 24 cells away; 59 hops) | unresolved, past 64 hops
+   shuffled  7027  10000  10000:3   T earlier lineage  earlier lineage 1 at 9706 (2 hops)
+   shuffled  7027  10000  10000:8   T earlier lineage  earlier lineage 1 at 9741 (6 hops)
+   fresh     7027  8750   8750:0    - birth            birth 105110@8652 (interaction; H 0, U 0, mutated 14; 98 epochs before the census, 13 cells away; 21 hops)
+   shuffled  7033  8500   8500:0    T birth            birth 48359@8339 (interaction; H 0, U 6, mutated 1; 161 epochs before the census, 26 cells away; 54 hops) | birth 48359@8339 (interaction; H 0, U 6, mutated 1; 161 epochs before the census, 20 cells away; 57 hops)
+   aged      7035  10500  10500:0   - birth            birth 121579@10303 (interaction; H 0, U 4, mutated 14; 197 epochs before the census, 17 cells away; 55 hops) | birth 121579@10303 (interaction; H 0, U 4, mutated 14; 197 epochs before the census, 27 cells away; 59 hops) | birth 121579@10303 (interaction; H 0, U 4, mutated 14; 197 epochs before the census, 18 cells away; 61 hops) | birth 121579@10303 (interaction; H 0, U 4, mutated 14; 197 epochs before the census, 12 cells away; 60 hops)
+   shuffled  7037  11000  11000:1   T earlier lineage  earlier lineage 1 at 10950 (16 hops)
+   shuffled  7041  14000  14000:0   - birth            birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 8 cells away; 18 hops) | birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 7 cells away; 30 hops) | birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 7 cells away; 28 hops) | birth 25747@13932 (interaction; H 0, U 2, mutated 15; 68 epochs before the census, 10 cells away; 26 hops)
+   aged      7046  15750  15750:0   - birth            birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 25 cells away; 39 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 13 cells away; 19 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 16 cells away; 18 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 28 cells away; 32 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 11 cells away; 29 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 14 cells away; 17 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 18 cells away; 29 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 32 cells away; 28 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 31 cells away; 25 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 25 cells away; 32 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 6 cells away; 10 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 19 cells away; 24 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 11 cells away; 21 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 18 cells away; 19 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 24 cells away; 37 hops) | birth 124915@15618 (interaction; H 0, U 6, mutated 12; 132 epochs before the census, 26 cells away; 29 hops)
+   aged      7046  16000  16000:1   - earlier lineage  earlier lineage 2 at 15874 (1 hop)
+   aged      7046  16000  16000:2   - earlier lineage  earlier lineage 2 at 15813 (1 hop)
+   aged      7046  16000  16000:3   - earlier lineage  earlier lineage 2 at 15818 (18 hops)
+   aged      7046  16000  16000:4   - earlier lineage  earlier lineage 2 at 15795 (1 hop)
+   aged      7046  16000  16000:5   - earlier lineage  earlier lineage 2 at 15818 (10 hops)
+   aged      7046  16000  16000:6   - earlier lineage  earlier lineage 2 at 15918 (3 hops)
+   aged      7046  16000  16000:7   - earlier lineage  earlier lineage 2 at 15700 (1 hop)
+   aged      7048  13500  13500:2   T earlier lineage  earlier lineage 1 at 13409 (1 hop)
+   aged      7048  13500  13500:4   T earlier lineage  earlier lineage 1 at 13339 (1 hop)
+   shuffled  7048  10000  10000:1   T earlier lineage  earlier lineage 1 at 9953 (16 hops)
+   shuffled  7049  15750  15750:0   - birth            birth 101081@15577 (interaction; H 0, U 46, mutated 14; 173 epochs before the census, 7 cells away; 15 hops)
+   shuffled  7049  16000  16000:1   - earlier lineage  earlier lineage 2 at 15954 (6 hops)
+   fresh     7050  10000  10000:0   - birth            birth 94752@9894 (interaction; H 0, U 4, mutated 9; 106 epochs before the census, 11 cells away; 26 hops)
+   aged      7052  10000  10000:10  T earlier lineage  earlier lineage 1 at 9600 (1 hop)
+   aged      7052  10000  10000:11  T earlier lineage  earlier lineage 1 at 9692 (7 hops)
+   aged      7052  10000  10000:12  T earlier lineage  earlier lineage 1 at 9822 (5 hops)
+   aged      7052  10000  10000:14  T earlier lineage  earlier lineage 1 at 9829 (4 hops)
+   aged      7052  10000  10000:15  T earlier lineage  earlier lineage 1 at 9977 (1 hop)
+   aged      7052  10000  10000:17  T earlier lineage  earlier lineage 1 at 9858 (9 hops)
+   aged      7052  10000  10000:21  T earlier lineage  earlier lineage 1 at 9879 (1 hop)
+   shuffled  7052  14250  14250:3   T earlier lineage  earlier lineage 1 at 14227 (1 hop)
+   aged      7054  14000  14000:2   T unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   fresh     7054  13500  13500:1   T earlier lineage  earlier lineage by origin, the birth 115634@13327 (13 hops) | earlier lineage by origin, the birth 115634@13327 (20 hops)
+   fresh     7058  14250  14250:0   T birth            birth 14832@14116 (interaction; H 0, U 0, mutated 8; 134 epochs before the census, 20 cells away; 51 hops)
+   fresh     7058  14750  14750:1   T mixed            earlier lineage 2 at 14528 (62 hops) | earlier lineage 2 at 14528 (63 hops) | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7059  13250  13250:3   T earlier lineage  earlier lineage 1 at 13189 (6 hops)
+   aged      7059  13250  13250:4   T earlier lineage  earlier lineage 1 at 13101 (21 hops) | earlier lineage 1 at 13101 (10 hops)
+   aged      7059  13250  13250:5   T earlier lineage  earlier lineage 1 at 13031 (2 hops)
+   aged      7061  11250  11250:0   - unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7061  12500  12500:1   - unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   fresh     7062  16000  16000:0   - birth            birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 30 cells away; 30 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 40 cells away; 41 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 21 cells away; 30 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 35 cells away; 37 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 38 cells away; 37 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 39 cells away; 39 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 32 cells away; 39 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 37 cells away; 37 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 16 cells away; 25 hops) | birth 64293@15738 (interaction; H 0, U 1, mutated 7; 262 epochs before the census, 25 cells away; 33 hops)
+   fresh     7065  12750  12750:0   - birth            birth 5056@12626 (interaction; H 0, U 0, mutated 19; 124 epochs before the census, 22 cells away; 32 hops) | birth 5056@12626 (interaction; H 0, U 0, mutated 19; 124 epochs before the census, 22 cells away; 32 hops)
+   shuffled  7066  15250  15250:1   T earlier lineage  earlier lineage 1 at 15196 (13 hops) | earlier lineage 1 at 15196 (16 hops) | earlier lineage 1 at 15196 (15 hops) | earlier lineage 1 at 15196 (13 hops)
+   aged      7067  8750   8750:0    - birth            birth 47508@8676 (interaction; H 0, U 0, mutated 6; 74 epochs before the census, 8 cells away; 20 hops)
+   aged      7067  12500  12500:1   - birth            birth 57221@12326 (interaction; H 0, U 4, mutated 14; 174 epochs before the census, 6 cells away; 51 hops)
+   shuffled  7067  14750  14750:5   T earlier lineage  earlier lineage 1 at 14489 (9 hops)
+   shuffled  7068  8500   8500:0    - birth            birth 88290@8488 (interaction; H 0, U 6, mutated 9; 12 epochs before the census, 4 cells away; 3 hops)
+   fresh     7068  13750  13750:1   T unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7074  13250  13250:1   T earlier lineage  earlier lineage 1 at 13214 (13 hops) | earlier lineage 1 at 13214 (15 hops)
+   shuffled  7075  12500  12500:0   - unresolved       unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7076  15000  15000:0   - birth            birth 72389@14980 (interaction; H 0, U 3, mutated 27; 20 epochs before the census, 1 cells away; 3 hops)
+
+3. The origins: the distinct births the appearances classed birth reach, per branch
+   7014-continue-natural      appearances 2, classed birth 0, their distinct births 0; not decided 0
+   7016-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7018-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7018-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7025-continue-natural      appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7027-shuffle-all-natural   appearances 2, classed birth 0, their distinct births 0; not decided 0
+   7027-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7033-shuffle-all-natural   appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7035-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7037-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7041-shuffle-all-natural   appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7046-continue-natural      appearances 8, classed birth 1, their distinct births 1; not decided 0
+   7048-continue-natural      appearances 2, classed birth 0, their distinct births 0; not decided 0
+   7048-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7049-shuffle-all-natural   appearances 2, classed birth 1, their distinct births 1; not decided 0
+   7050-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7052-continue-natural      appearances 7, classed birth 0, their distinct births 0; not decided 0
+   7052-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7054-continue-natural      appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7054-reinit-natural        appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7058-reinit-natural        appearances 2, classed birth 1, their distinct births 1; not decided 1
+   7059-continue-natural      appearances 3, classed birth 0, their distinct births 0; not decided 0
+   7061-continue-natural      appearances 2, classed birth 0, their distinct births 0; not decided 2
+   7062-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7065-reinit-natural        appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7066-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7067-continue-natural      appearances 2, classed birth 2, their distinct births 2; not decided 0
+   7067-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7068-shuffle-all-natural   appearances 1, classed birth 1, their distinct births 1; not decided 0
+   7068-reinit-natural        appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7074-continue-natural      appearances 1, classed birth 0, their distinct births 0; not decided 0
+   7075-shuffle-all-natural   appearances 1, classed birth 0, their distinct births 0; not decided 1
+   7076-continue-natural      appearances 1, classed birth 1, their distinct births 1; not decided 0
+
+4. The recount (per 1,000 world-epochs; aged / shuffled / fresh, and aged/fresh with the world as the unit; never a ratio of every birth in the soup)
+   R0, every failed appearance (for reference)                                    33, 14, 8    4.41 [1.45; 15.15], above 1
+   Ro, the distinct births of the appearances classed birth                       7, 4, 5      1.50 [0.36; 6.34], contains 1
+   Ro+, Ro with the appearances not decided (older, unresolved, mixed) as births  11, 5, 7     1.68 [0.54; 6.46], contains 1
+   Ra, the appearances classed birth (descriptive)                                7, 4, 5      1.50 [0.36; 6.34], contains 1
+
+6. Auditor 1's coverage (cobertura.mjs: copy, long piece, pieces, none; the threshold, the 10th percentile of 200 cells of half B) against the events (the main rule), for the appearances with D of the continuity note's records
+   aged      7014  9000   9000:2    threshold 35 (median 50); cells 49/43 -> copy       events: earlier lineage
+   aged      7014  9000   9000:7    threshold 35 (median 50); cells 37/11 -> copy       events: earlier lineage
+   shuffled  7027  10000  10000:3   threshold 34 (median 45); cells 40/34 -> copy       events: earlier lineage
+   shuffled  7027  10000  10000:8   threshold 34 (median 45); cells 32/20 -> long piece events: earlier lineage
+   shuffled  7037  11000  11000:1   threshold 39 (median 58); cells 29/11 -> pieces     events: earlier lineage
+   aged      7048  13500  13500:2   threshold 45 (median 63); cells 49/42 -> copy       events: earlier lineage
+   aged      7048  13500  13500:4   threshold 45 (median 63); cells 50/50 -> copy       events: earlier lineage
+   shuffled  7048  10000  10000:1   threshold 31 (median 60); cells 23/13 -> pieces     events: earlier lineage
+   aged      7052  10000  10000:10  threshold 34 (median 48); cells 42/34 -> copy       events: earlier lineage
+   aged      7052  10000  10000:11  threshold 34 (median 48); cells 18/14 -> pieces     events: earlier lineage
+   aged      7052  10000  10000:12  threshold 34 (median 48); cells 43/44 -> copy       events: earlier lineage
+   aged      7052  10000  10000:14  threshold 34 (median 48); cells 31/25 -> long piece events: earlier lineage
+   aged      7052  10000  10000:15  threshold 34 (median 48); cells 44/40 -> copy       events: earlier lineage
+   aged      7052  10000  10000:17  threshold 34 (median 48); cells 19/12 -> pieces     events: earlier lineage
+   aged      7052  10000  10000:21  threshold 34 (median 48); cells 47/27 -> copy       events: earlier lineage
+   shuffled  7052  14250  14250:3   threshold 34 (median 49); cells 48/39 -> copy       events: earlier lineage
+   aged      7054  14000  14000:2   threshold 43 (median 64); cells 28/21, 28/22, 29/21 -> long piece events: unresolved
+   aged      7059  13250  13250:3   threshold 39 (median 51); cells 35/11 -> pieces     events: earlier lineage
+   aged      7059  13250  13250:4   threshold 39 (median 51); cells 30/5, 33/6 -> pieces     events: earlier lineage
+   aged      7059  13250  13250:5   threshold 39 (median 51); cells 38/9 -> pieces     events: earlier lineage
+   shuffled  7066  15250  15250:1   threshold 44 (median 59); cells 29/12, 30/13, 28/12, 30/13 -> pieces     events: earlier lineage
+   shuffled  7067  14750  14750:5   threshold 35 (median 51); cells 29/7 -> pieces     events: earlier lineage
+   aged      7074  13250  13250:1   threshold 55 (median 62); cells 58/63, 58/63 -> copy       events: earlier lineage
+   aged: 16 appearances; coverage × events: copy (birth 0, earlier lineage 9, older 0, unresolved 0, mixed 0); long piece (birth 0, earlier lineage 1, older 0, unresolved 1, mixed 0); pieces (birth 0, earlier lineage 5, older 0, unresolved 0, mixed 0); none (birth 0, earlier lineage 0, older 0, unresolved 0, mixed 0)
+   shuffled: 7 appearances; coverage × events: copy (birth 0, earlier lineage 2, older 0, unresolved 0, mixed 0); long piece (birth 0, earlier lineage 1, older 0, unresolved 0, mixed 0); pieces (birth 0, earlier lineage 4, older 0, unresolved 0, mixed 0); none (birth 0, earlier lineage 0, older 0, unresolved 0, mixed 0)
+
+(429659 s of computation in all, 377565 heritability tests; at most 932 MB)
