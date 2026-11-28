@@ -474,6 +474,23 @@ dominant del seu material**, tant com aquests controls ho proven.
 
 Vegeu l'[entrada 29](quadern/index.html#entrada-29).
 
+### D'on ve l'herència (exploratori)
+
+Un registre dels esdeveniments de còpia, la proposta de l'auditor 2 a l'auditoria 46: per a cada cel·la de les 55 aparicions fallides de la
+part B, la seva herència resseguida enrere, pas a pas, per les còpies, fins a un naixement, fins a un llinatge detectat abans o fins a
+l'inici de la finestra, amb un instrument provat abans en mons de prova on la genealogia se sap (sense plantar res al pilot ni tocar el
+simulador; cada branca tornada a fer dona les mesures i l'empremta del pilot):
+- **Les aparicions fallides de més de la sopa vella descendeixen de llinatges que ja hi eren:** les 15 decidides de les 16 que treu la
+  regla del temps, totes, com suposava la regla; i les set de la ràfega del 7046, que descendeixen d'una aparició del mateix món 250
+  èpoques abans.
+- **Comptades com a orígens nous, les aparicions fallides són 7, 4 i 5** (la vella, la barrejada i la nova): la vella amb la nova, 1,50
+  [0,36; 6,34], i 1,68 [0,54; 6,46] amb les 7 sense decidir com a naixements. **Un excés d'orígens nous a la sopa vella no es mostra;** mai
+  «la maduració no actua sobre l'aparició» (7 contra 5).
+- La cobertura de l'auditor 1 en diu «trossos» de 9 d'aquestes aparicions, però pels esdeveniments també descendeixen del grup dominant:
+  una mesura del material no separa la descendència de la seva absència.
+
+Vegeu l'[entrada 30](quadern/index.html#entrada-30).
+
 ### El que estudiem ara
 
 - **La sopa abans de la vida:** la síntesi (l'entrada 25) tanca la línia dels replicadors plantats; el nul dins del món (l'entrada 26)
@@ -481,12 +498,10 @@ Vegeu l'[entrada 29](quadern/index.html#entrada-29).
   del temps han passat per les cel·les del grup dominant, com els del seu veïnat, i això no mostra que siguin trossos; una mesura de
   descendència (l'entrada 28) no pot dir si són còpies: és específica del material del grup dominant, no del seu ordre; i una mesura de la
   continuïtat (l'entrada 29), que sí que separa l'ordre del material, les troba mixtes: 10 de 16 amb 16 bytes o més en l'ordre del grup
-  dominant, i 6 sense; si són còpies del programa o trossos llargs, no se sap. On actua la maduració, encara no ho sabem. El que ho podria
-  respondre ho tria el responsable, després de l'auditoria 46: una nota curta, sense fer córrer cap branca, que fixi abans com se separa una
-  còpia d'un tros llarg (l'auditor 1); un registre dels esdeveniments de còpia, provat primer amb genealogies conegudes i aplicat després a
-  les aparicions que la regla del temps es queda, amb una definició d'aparició nova fixada abans (l'auditor 2); una intervenció sobre els
-  primers bytes de la sopa vella; plantar els llinatges naturals mateixos; o una sèrie confirmatòria, després del registre. Tornar a plantar
-  demana una decisió nova i l'acord dels tres.
+  dominant, i 6 sense; si són còpies del programa o trossos llargs, no se sap. Un registre dels esdeveniments de còpia (l'entrada 30)
+  segueix per fi l'herència mateixa: les aparicions fallides de més de la sopa vella descendeixen de llinatges que ja hi eren, i comptades
+  com a orígens nous (7, 4 i 5) un excés a la sopa vella no es mostra. On actua la maduració, en general, encara no ho sabem. El pas següent
+  el tria el responsable, després de l'auditoria de l'entrada 30. Tornar a plantar demana una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 

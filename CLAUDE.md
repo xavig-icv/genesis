@@ -503,5 +503,21 @@ Llegeix-los abans de proposar canvis.
         sopa barrejada com a primera prova cega); l'auditor 2, un registre dels esdeveniments de còpia (la font, el destí, el material, les
         mutacions, l'adquisició de l'herència), provat primer amb genealogies conegudes, i després les 17 aparicions que la regla del temps es
         queda. Ho tria el responsable.
+    - **El registre dels esdeveniments** (28-11-2026, l'entrada 30, exploratori; `fase2/resultats/arrelament/esdeveniments/`, amb `previ/`, el
+      que es va fer córrer abans de la nota, amb les SHA-256 del codi tal com el desa git, també dels mòduls importats): per a cada cel·la de
+      les 55 aparicions fallides de la part B (33 branques), l'herència resseguida enrere per les còpies. A cada adquisició, cada byte, fins a
+      2 traspassos, fins a una cel·la hereditària que el portés: **heretada** si n'hi ha la meitat del programa; si no, **un naixement**
+      (l'herència muntada amb material que no havia estat en cap cel·la hereditària en 2 traspassos); **un llinatge anterior** per les
+      finestres d'un llinatge detectat abans o **per l'origen** (69 llinatges de referència, 4 cel·les com a molt cadascun); més antiga que
+      la finestra; sense resoldre (més de 64 salts). Un món amb punts desats cada 50 èpoques (els trams tornats a fer han d'acabar al punt
+      desat, byte a byte). Les comprovacions, en mons de prova amb la genealogia coneguda; la primera regla (l'adquisició pel seu pas sol) feia
+      naixements falsos i es va canviar abans de la nota (declarat). La tirada, 25 h 50 min (`48a0cff0`).
+      - **Les aparicions fallides de més de la sopa vella descendeixen de llinatges que ja hi eren:** de les 16 que treu la regla del temps,
+        les 15 decidides («com suposava la regla del temps»); la ràfega de set del 7046, de l'aparició del mateix món de la 15.750.
+      - **Orígens nous: 7, 4 i 5;** la vella amb la nova, 1,50 [0,36; 6,34], i 1,68 [0,54; 6,46] amb les 7 no decidides com a naixements:
+        **«un excés d'orígens nous no es mostra»**, mai «la maduració no actua sobre l'aparició». Amb K = 4, les mateixes classes.
+      - **Un naixement no és un replicador del no-res;** «llinatge anterior» és descendència per cel·les hereditàries, no que el programa sigui
+        el del llinatge (els llinatges canvien mentre s'escampen, també sense mutacions); es compten les aparicions detectades, no el ritme
+        de naixements. La cobertura de l'auditor 1: els seus «trossos» també descendeixen, pels esdeveniments.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).

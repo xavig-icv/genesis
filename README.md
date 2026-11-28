@@ -472,6 +472,22 @@ those controls test it.
 
 See notebook [entry 29](quadern/index.html#entrada-29), in Catalan, or its [English text](quadern/resum.en.md#entry-29).
 
+### Where the heredity comes from (exploratory)
+
+A record of copy events, auditor 2's proposal at audit 46: for every cell of the 55 failed appearances of part B, its heredity traced back
+step by step, through the copies, to a birth, to a lineage detected before it, or to the window's start, with an instrument first tested in
+test worlds where the genealogy is known (nothing planted in the pilot; the simulator untouched; every branch run again gives the pilot's
+measures and fingerprint):
+- **The aged soup's extra failed appearances descend from lineages already there:** the 15 decided of the 16 the time rule removes, all of
+  them, as the time rule assumed; and the seven of world 7046's burst, which descend from that world's appearance 250 epochs earlier.
+- **Counted as new origins, the failed appearances are 7, 4 and 5** (aged, shuffled, fresh): aged/fresh 1.50 [0.36, 6.34], and 1.68 [0.54,
+  6.46] with the 7 undecided as births. **An excess of new origins in the aged soup is not shown;** never "maturation does not act on the
+  appearance" (7 against 5).
+- Auditor 1's coverage calls 9 of these appearances "pieces", but by the events they descend from the dominant group too: a measure of
+  material does not separate descent from its absence.
+
+See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [English text](quadern/resum.en.md#entry-30).
+
 ### What we study now
 
 - **The soup before life:** the synthesis (entry 25) closes the line of planted replicators; the within-world null (entry 26) left the
@@ -479,11 +495,10 @@ See notebook [entry 29](quadern/index.html#entrada-29), in Catalan, or its [Engl
   the dominant group's cells, like their neighbourhood's, which does not show fragments; a measure of descent (entry 28) cannot tell
   whether they are copies: it is specific to the dominant group's material, not to its order; and a measure of continuity (entry 29), which
   does separate the order from the material, finds them mixed: 10 of 16 with 16 bytes or more in the dominant group's order, 6 without;
-  whether copies of the program or long pieces, not known. Where maturation acts is still not known. What could answer it is the owner's
-  choice, after audit 46: a short note, with no branch run, that fixes in advance how to tell a copy from a long piece (auditor 1); a record
-  of copy events, tested first on known genealogies and then applied to the appearances the time rule keeps, with a definition of a new
-  appearance fixed before (auditor 2); an intervention on the aged soup's first bytes; planting the natural lineages themselves; or a
-  confirmatory series, after the record. Planting again needs a new decision and the agreement of the three.
+  whether copies of the program or long pieces, not known. A record of copy events (entry 30) finally follows the heredity itself: the aged
+  soup's extra failed appearances descend from lineages already there, and counted as new origins (7, 4 and 5) an excess in the aged soup
+  is not shown. Where maturation acts, in general, is still not known. The next step is the owner's choice, after the audit of entry 30.
+  Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.
 

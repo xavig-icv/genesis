@@ -866,3 +866,64 @@ carriers than appearance cells, a ring cell far from its appearance and a ring t
 like the earlier notes' (AUD-239, AU2-235). And details of the lane (auditor 1, N-1 to N-3; auditor 2): what changed in the analysis before
 the last run before the note (two checks added, two strings repaired, nothing else), the modules imported from other folders (not hashed,
 unchanged), and "nothing failed" meaning the planned steps after the note.
+
+<a id="entry-30"></a>
+## Entry 30 · 28 November 2026 · The soup before life, part thirteen: where the heredity comes from (exploratory)
+
+Since entry 26 the question was whether the aged soup's excess of failed appearances were new replicators or pieces and copies of the
+lineages already there; the measures made from the bytes' origins could not tell. At audit 46 both auditors agreed that no measure made
+from the saved origins is a genealogy; auditor 2 proposed a record of the effective events, tested first with known genealogies. The owner
+chose it on 27-11-2026, with auditor 1's coverage as a descriptive companion. The note (`fase2/resultats/arrelament/esdeveniments/`) was
+written before anything was computed on the pilot's branches; everything run before it is in `previ/`, with the SHA-256 of the code as git
+keeps it, the modules it imports from other folders included (the practice agreed by the three at audit 46). Nothing is planted and no
+simulator is touched.
+
+**The record.** A copy of the world's epoch as `sim.mjs` does it whose state can be saved and restored: a checkpoint every 50 epochs inside
+each window, and any segment run again must end in the next one, byte for byte; each branch run again from its start capture must give every
+measure and the final fingerprint of the pilot's record. For followed cells, at each epoch: their state, the positions mutated, the partner
+and its state, and where each byte came from in the interaction. Heritable is the inert census's test, as the pilot applied it. **The
+chain** of a cell, from its census back while its states stay heritable: at an acquisition (a step that makes a state heritable that was
+not), every byte is traced back, through the cell's history and through at most 2 transfers between cells, to a cell that held it while
+heritable; if half the program or more comes from such holders the heredity is inherited and the chain moves to the one that gave most,
+else it is a birth (heredity assembled there from material that had not been in a heritable cell within 2 transfers). When the chain reaches
+a holder carrying a window of a lineage detected before, it ends there (an earlier lineage); still heritable at the window's start, older;
+past 64 hops, unresolved. **The origin rule:** a lineage changes as it spreads (even with no mutation, the '+' and '-' of its copies make
+heritable variants that carry none of its detected windows), so the chains of 69 reference lineages are traced too, and a birth they also
+reach is an earlier lineage's origin. **The recount:** the distinct births of the appearances classed birth (Ro), and with the undecided
+counted as births (Ro+), per 1,000 world-epochs, the world as the unit of the bootstrap.
+
+**The checks, before use**, in test worlds where the genealogy is known by construction (the Phase 1 replicator planted by the test): one
+planting (every chain ends at it); the same program planted twice far apart (each chain at its own side's); a planting before the window
+(older); a loss and a re-acquisition; a broken program repaired in place (the repair); the variant replaced by the replicator; an earlier
+lineage's origin; with mutations, 150 of 150 at the planting. Also the rules one by one, the validator with impossible records and the
+analysis on synthetic records of every branch. **The first rule did not pass them:** it classified an acquisition by its own step only and
+made hundreds of false births (cells that received part of a copy and completed it later). The note says so, with every run before it, the
+stopped ones included.
+
+**How it went.** The short test was valid. The full run took 25 h 50 min (the note expected 4 to 8: the real chains need far more segments
+run again than the test worlds), 33 of 33 branches with exit code 0; the records went into git before anything was read. The 2,087
+measures and the 33 fingerprints are the pilot's; the 38,909 segments run again end in their checkpoints; the 7,573 states of the evidence,
+tested again, are not heritable before and heritable after. The analysis was kept as it came out, before it was read.
+
+**The appearances** (the main rule): aged 33 (7 births, 22 earlier lineage, 3 unresolved, 1 mixed); shuffled 14 (4, 9, 1, 0); fresh 8 (5,
+1, 1, 1). **The time rule's removals:** in the aged soup 16, and the 15 decided all descend from the dominant group's lineages detected
+before them; shuffled 8 of 9; fresh 1 earlier lineage, 1 birth, 2 undecided. **World 7046's burst** (the seven appearances at epoch 16,000)
+descends from the one lineage of that world detected before it, the appearance at 15,750, which is one birth; so do 7049's and 7058's
+later appearances. **The births:** 16 distinct, none with any byte from a heritable holder, 1 to 19 of their 64 bytes made by mutations, 12 to
+262 epochs before the census. Undecided, 7 of 55 (chains past 64 hops); none older than its window. With K = 4 every class is the same.
+
+**The recount.** Every failed appearance (for reference): 33, 14 and 8, aged/fresh 4.41 [1.45, 15.15]. **New origins (Ro): 7, 4 and 5,
+1.50 [0.36, 6.34]; with the 7 undecided as births (Ro+): 11, 5 and 7, 1.68 [0.54, 6.46].** Both contain 1.
+
+**Auditor 1's coverage:** of the 23 appearances with the dominant group of the continuity note's records it calls 11 copies, 2 long pieces
+and 9 pieces; by the events all 23 descend from an earlier lineage (but 7054's, unresolved), the pieces too. A measure of material at one
+alignment does not separate descent from its absence, as the test worlds' variants already showed.
+
+**The reading.** By the rule fixed in the note, **the recount shows no excess of new origins in the aged soup** (both ends contain 1);
+never "maturation does not act on appearance": with 7 births against 5 the interval runs from 0.36 to 6.34. **The time rule: "mostly
+descendants of earlier lineages, as the time rule assumed"** (15 of 15). The aged soup's excess of failed appearances (33 against 8) is made
+of descendants of lineages already there: the 15 the time rule removes and the seven of 7046's burst, which it keeps. A birth is not a
+replicator from nothing but the first heritable state of material that had not been in a heritable cell within 2 transfers; the counts are
+of detected appearances (an inert census of 4,096 cells every 250 epochs), not the rate of births in the soup; "earlier lineage" is descent
+through heritable cells, not that the program is the lineage's. Exploratory; where maturation acts, in general, is still not known (AUD-184
+= AU2-151). Next: one audit round (47); then the owner's choice.
