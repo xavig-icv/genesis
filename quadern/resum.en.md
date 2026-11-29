@@ -883,9 +883,11 @@ each window, and any segment run again must end in the next one, byte for byte; 
 measure and the final fingerprint of the pilot's record. For followed cells, at each epoch: their state, the positions mutated, the partner
 and its state, and where each byte came from in the interaction. Heritable is the inert census's test, as the pilot applied it. **The
 chain** of a cell, from its census back while its states stay heritable: at an acquisition (a step that makes a state heritable that was
-not), every byte is traced back, through the cell's history and through at most 2 transfers between cells, to a cell that held it while
-heritable; if half the program or more comes from such holders the heredity is inherited and the chain moves to the one that gave most,
-else it is a birth (heredity assembled there from material that had not been in a heritable cell within 2 transfers). When the chain reaches
+not), every byte is traced back, through the cell's history and through at most 2 transfers before the one that brings it into the cell (up
+to three cells away; the note said "at most 2 transfers between cells", and the code counts 2 before the interaction's own: corrected after
+audit 47), to a cell that held it while heritable; if half the program or more comes from such holders the heredity is inherited and the
+chain moves to the one that gave most, else it is a birth (heredity assembled there from material that had not been in a heritable cell
+within those transfers). When the chain reaches
 a holder carrying a window of a lineage detected before, it ends there (an earlier lineage); still heritable at the window's start, older;
 past 64 hops, unresolved. **The origin rule:** a lineage changes as it spreads (even with no mutation, the '+' and '-' of its copies make
 heritable variants that carry none of its detected windows), so the chains of 69 reference lineages are traced too, and a birth they also
@@ -909,21 +911,49 @@ tested again, are not heritable before and heritable after. The analysis was kep
 1, 1, 1). **The time rule's removals:** in the aged soup 16, and the 15 decided all descend from the dominant group's lineages detected
 before them; shuffled 8 of 9; fresh 1 earlier lineage, 1 birth, 2 undecided. **World 7046's burst** (the seven appearances at epoch 16,000)
 descends from the one lineage of that world detected before it, the appearance at 15,750, which is one birth; so does 7049's later
-appearance, and two of the four cells of 7058's later one (mixed; the other two unresolved). **The births:** 16 distinct, none with any byte from a heritable holder, 1 to 19 of their 64 bytes made by mutations, 12 to
-262 epochs before the census. Undecided, 7 of 55 (chains past 64 hops); none older than its window. With K = 4 every class is the same.
+appearance, and two of the four cells of 7058's later one (mixed; the other two unresolved). **The births:** 16 distinct, none with any byte from a heritable holder within the rule's transfers, 1 to 19 of their 64 bytes made by
+mutations, 12 to 262 epochs before the census; traced back with no limit of transfers (auditor 1, audit 47), no byte of the 19 births the
+chains reach had been in a heritable cell since the window's start (37 to 63 were at the start in cells that were not heritable, 1 to 27
+were made by mutations). Undecided, 7 of 55 (chains past 64 hops); no chain reaches the window's start (the unresolved stop 151 to 228
+epochs before the census), so whether they are older is not known. With K = 4 every class is the same. **The class follows the order of
+detection** (auditor 1, audit 47, after the fact): where the dominant group had been detected before or at the same census, the 24 decided
+appearances are descendants; where no lineage had been detected, the 15 decided are births, and 15 of the 16 births are their branch's
+first lineage.
 
 **The recount.** Every failed appearance (for reference): 33, 14 and 8, aged/fresh 4.41 [1.45, 15.15]. **New origins (Ro): 7, 4 and 5,
-1.50 [0.36, 6.34]; with the 7 undecided as births (Ro+): 11, 5 and 7, 1.68 [0.54, 6.46].** Both contain 1.
+1.50 [0.36, 6.34]; with the 7 undecided as births (Ro+): 11, 5 and 7, 1.68 [0.54, 6.46].** Both contain 1. Ro and Ro+ are two ways of
+counting the detected appearances, not the ends of a range of births (auditor 2). With no instrument, counting the appearances in censuses
+with no lineage detected before nor at the census gives 8, 5 and 5, 1.71 [0.53, 7.13] (auditor 1, after the fact): almost Ro.
 
 **Auditor 1's coverage:** of the 23 appearances with the dominant group of the continuity note's records it calls 11 copies, 3 long pieces
-and 9 pieces; by the events all 23 descend from an earlier lineage (but 7054's, unresolved), the pieces too. A measure of material at one
-alignment does not separate descent from its absence, as the test worlds' variants already showed.
+and 9 pieces; by the events all 23 descend from an earlier lineage (but 7054's, unresolved), the pieces too. A low coverage does not mean no
+descent; whether a high coverage means descent cannot be told here, since none of the 23 lacks it (corrected after audit 47).
 
-**The reading.** By the rule fixed in the note, **the recount shows no excess of new origins in the aged soup** (both ends contain 1);
-never "maturation does not act on appearance": with 7 births against 5 the interval runs from 0.36 to 6.34. **The time rule: "mostly
-descendants of earlier lineages, as the time rule assumed"** (15 of 15). The aged soup's excess of failed appearances (33 against 8) is made
-of descendants of lineages already there: the 15 the time rule removes and the seven of 7046's burst, which it keeps. A birth is not a
-replicator from nothing but the first heritable state of material that had not been in a heritable cell within 2 transfers; the counts are
-of detected appearances (an inert census of 4,096 cells every 250 epochs), not the rate of births in the soup; "earlier lineage" is descent
-through heritable cells, not that the program is the lineage's. Exploratory; where maturation acts, in general, is still not known (AUD-184
-= AU2-151). Next: one audit round (47); then the owner's choice.
+**The reading.** By the rule fixed in the note, **the recount does not show an excess of new origins in the aged soup** (both counts'
+intervals contain 1); never "maturation does not act on appearance": with 7 births against 5 the estimate is 1.50 and the interval runs
+from 0.36 to 6.34. **The time rule: "mostly descendants of earlier lineages, as the time rule assumed"** (15 of 15). Of the difference of
+failed appearances between the aged and the fresh soup (33 against 8, 25), by the instrument's rule 21 are in the earlier-lineage class, 2
+are births and 2 are undecided (auditor 2): among them the 15 the time rule removes and the seven of 7046's burst, which it keeps. A
+description of the classes, not a causal attribution: they are appearances that come after another lineage in the same world. What the
+record adds is the evidence, chain by chain: 32 bytes or more from heritable holders at each hop, and at the births no byte from any
+heritable holder, even with no limit. A birth is not a replicator from nothing but the first heritable state of material that had not been
+in a heritable cell within the rule's transfers (for these 19, not since the window's start), and it can only happen in a cell that was not
+heritable. **The chain's rule, as computed, has three gaps found at audit 47,** and the classes are that rule's: K counts the transfers
+before the one into the acquiring cell (AU2-237; no test of the note checked it; for the 19 births it changes nothing, and how many
+inherited acquisitions would change is not known); what enters a cell while it stays heritable is not looked at, so a new program made
+inside a cell already heritable comes out as a descendant (AUD-242, AU2-239; auditor 1's test B: 150 of 150 births when the cells were not
+heritable, 13 of 19 "earlier lineage" when 23 of 36 were), and the aged soup with the dominant group has more heritable cells, so "not
+shown" is not quite symmetric; bytes past the transfers count as not heritable (AU2-238; settled for these 19 births by the trace with no
+limit). Each hop has one source, and "earlier lineage" is a match of a 16-byte window, by origin including the dominant group's lineages
+first detected at the same census (AU2-240). The counts are of detected appearances (an inert census of 4,096 cells every 250 epochs), not
+the rate of births in the soup; "earlier lineage" is descent through heritable cells by the chain's rule, not that the program is the
+lineage's. Exploratory; where maturation acts, in general, is still not known (AUD-184 = AU2-151); for auditor 2, the genealogical
+classification is not validated as an instrument for confirmation.
+
+*Corrected after audit 47 (29 November 2026).* Both auditors reproduced the note (auditor 1 re-ran two branches, rebuilt the 19 births with
+a tracer of their own and traced them back with no limit of transfers; auditor 2 re-ran the analysis and recounted the classes), accept it
+as exploratory, and ask for nothing to be computed again or planted. The outputs do not change; the text above is the corrected one. The
+class follows the order of detection (AUD-241); the chain's rule as computed has three gaps (AU2-237, AUD-242 with AU2-239, AU2-238); "is
+made of descendants of lineages already there" and "the recount shows no excess" said too much (AUD-243, AU2-241). Before the instrument is
+used for anything else, a short note corrects the rule and tests it with known answers (both auditors); the next step is the owner's
+choice.

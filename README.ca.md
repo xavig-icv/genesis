@@ -480,14 +480,18 @@ Un registre dels esdeveniments de còpia, la proposta de l'auditor 2 a l'auditor
 part B, la seva herència resseguida enrere, pas a pas, per les còpies, fins a un naixement, fins a un llinatge detectat abans o fins a
 l'inici de la finestra, amb un instrument provat abans en mons de prova on la genealogia se sap (sense plantar res al pilot ni tocar el
 simulador; cada branca tornada a fer dona les mesures i l'empremta del pilot):
-- **Les aparicions fallides de més de la sopa vella descendeixen de llinatges que ja hi eren:** les 15 decidides de les 16 que treu la
-  regla del temps, totes, com suposava la regla; i les set de la ràfega del 7046, que descendeixen d'una aparició del mateix món 250
-  èpoques abans.
+- **Per la regla de l'instrument, la major part de les aparicions fallides de més de la sopa vella són a la classe «llinatge anterior»**
+  (21 de les 25 de diferència amb la sopa nova): les 15 decidides de les 16 que treu la regla del temps, com suposava la regla, i les set
+  de la ràfega del 7046, que descendeixen d'una aparició del mateix món 250 èpoques abans. La classe segueix l'ordre de detecció: on el grup
+  dominant s'havia detectat, totes les decidides són descendents; on no s'havia detectat cap llinatge, són naixements (l'auditoria 47).
 - **Comptades com a orígens nous, les aparicions fallides són 7, 4 i 5** (la vella, la barrejada i la nova): la vella amb la nova, 1,50
-  [0,36; 6,34], i 1,68 [0,54; 6,46] amb les 7 sense decidir com a naixements. **Un excés d'orígens nous a la sopa vella no es mostra;** mai
-  «la maduració no actua sobre l'aparició» (7 contra 5).
+  [0,36; 6,34], i 1,68 [0,54; 6,46] amb les 7 sense decidir com a naixements. **El recompte no mostra un excés d'orígens nous a la sopa
+  vella;** mai «la maduració no actua sobre l'aparició» (7 contra 5).
 - La cobertura de l'auditor 1 en diu «trossos» de 9 d'aquestes aparicions, però pels esdeveniments també descendeixen del grup dominant:
-  una mesura del material no separa la descendència de la seva absència.
+  una cobertura baixa no vol dir que no hi hagi descendència.
+- **L'auditoria 47** va trobar tres forats a la regla de la cadena tal com es va calcular (els traspassos que compta, el que entra en una
+  cel·la que ja és hereditària i els bytes sense resoldre): les classes són les d'aquesta regla, i l'instrument encara no està validat per a
+  una confirmació. Abans de tornar-lo a fer servir, una nota curta corregeix la regla i la prova amb casos de resposta coneguda.
 
 Vegeu l'[entrada 30](quadern/index.html#entrada-30).
 
@@ -499,9 +503,10 @@ Vegeu l'[entrada 30](quadern/index.html#entrada-30).
   descendència (l'entrada 28) no pot dir si són còpies: és específica del material del grup dominant, no del seu ordre; i una mesura de la
   continuïtat (l'entrada 29), que sí que separa l'ordre del material, les troba mixtes: 10 de 16 amb 16 bytes o més en l'ordre del grup
   dominant, i 6 sense; si són còpies del programa o trossos llargs, no se sap. Un registre dels esdeveniments de còpia (l'entrada 30)
-  segueix per fi l'herència mateixa: les aparicions fallides de més de la sopa vella descendeixen de llinatges que ja hi eren, i comptades
-  com a orígens nous (7, 4 i 5) un excés a la sopa vella no es mostra. On actua la maduració, en general, encara no ho sabem. El pas següent
-  el tria el responsable, després de l'auditoria de l'entrada 30. Tornar a plantar demana una decisió nova i l'acord dels tres.
+  segueix l'herència mateixa: per la seva regla, la major part de les aparicions fallides de més de la sopa vella arriben després d'un altre
+  llinatge al mateix món i en descendeixen, i comptades com a orígens nous (7, 4 i 5) el recompte no mostra un excés a la sopa vella;
+  l'auditoria 47 va trobar forats a la regla, que s'han de corregir i provar abans de tornar a fer servir l'instrument. On actua la
+  maduració, en general, encara no ho sabem. El pas següent el tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 

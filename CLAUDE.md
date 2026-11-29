@@ -519,5 +519,21 @@ Llegeix-los abans de proposar canvis.
       - **Un naixement no és un replicador del no-res;** «llinatge anterior» és descendència per cel·les hereditàries, no que el programa sigui
         el del llinatge (els llinatges canvien mentre s'escampen, també sense mutacions); es compten les aparicions detectades, no el ritme
         de naixements. La cobertura de l'auditor 1: els seus «trossos» també descendeixen, pels esdeveniments.
+      - **L'auditoria 47** (29-11-2026; tots dos l'accepten com a exploratòria, cap càlcul nou; les correccions, de lectura; per a l'auditor 2,
+        la classificació genealògica no està validada com a instrument per a una confirmació):
+        - **La classe segueix l'ordre de detecció** (AUD-241): on el grup dominant s'havia detectat abans o al mateix cens, les 24 decidides
+          són descendents; on no s'havia detectat cap llinatge, les 15 decidides són naixements, i 15 dels 16 naixements són el primer
+          llinatge de la branca. Sense l'instrument, 1,71 [0,53; 7,13]: gairebé l'Ro. El que hi afegeix el registre és la prova, cadena a cadena.
+        - **La regla de la cadena tal com es va calcular té tres forats:** K compta els traspassos abans del que porta el byte a la cel·la, no
+          «fins a 2 traspassos entre cel·les» com diu la nota (AU2-237); el que entra en una cel·la mentre és hereditària no es mira, tampoc un
+          reemplaçament amb bytes iguals (AUD-242, AU2-239: la prova B de l'auditor 1); els bytes sense resoldre compten com a no hereditaris
+          (AU2-238; per als 19 naixements, resseguits sense límit, cap byte no havia estat en cap cel·la hereditària des de l'inici de la
+          finestra). **«Per la regla de l'instrument, 21 de les 25 de diferència són a la classe "llinatge anterior"»,** mai «l'excés són
+          descendents»; **«el recompte no mostra un excés»,** mai «no mostra cap excés»; l'Ro i l'Ro+, dos recomptes, no un interval; de la
+          cobertura, «una cobertura baixa no vol dir que no hi hagi descendència» (AUD-243, AU2-241).
+        - **El validador** accepta registres impossibles que no són a les dades (AUD-244, AU2-242): oberta, com les de les notes d'abans; es
+          corregeix abans de tornar a fer servir el codi, i el final «llinatge anterior» ha de desar l'estat del portador.
+        - **Abans de tornar a fer servir l'instrument,** una nota curta que corregeixi la regla i la provi amb casos de resposta coneguda (tots
+          dos auditors), sense cap branca del pilot. El pressupost de qualsevol pas, amb una branca de debò, no amb un món de prova.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).

@@ -2906,7 +2906,7 @@
     <header>
       <p class="date">Entrada 30 · 28 de novembre de 2026 · exploratori</p>
       <h1>La sopa abans de la vida, tretzena part: d'on ve l'herència</h1>
-      <p class="lede">Des de l'<a href="#entrada-26">entrada 26</a>, la pregunta era si l'excés d'aparicions que no s'estableixen a la sopa vella eren replicadors nous o trossos i còpies dels llinatges que ja hi havia. Les mesures fetes amb els orígens dels bytes no ho podien dir. Ara hem registrat els esdeveniments: per a cada cel·la de cadascuna de les 55 aparicions fallides de la part B, la seva herència resseguida enrere, pas a pas, fins a un naixement, un llinatge anterior o l'inici de la finestra, amb un instrument provat abans en mons de prova on la genealogia se sap. Les aparicions de més de la sopa vella són descendents de llinatges que ja hi eren: les 15 decidides de les que treu la regla del temps, totes, i les set de la ràfega del 7046, que descendeixen d'una aparició anterior del mateix món. Comptats com a orígens nous, són 7, 4 i 5, i el quocient de la vella amb la nova conté 1: un excés d'orígens nous no es mostra. És exploratori.</p>
+      <p class="lede">Des de l'<a href="#entrada-26">entrada 26</a>, la pregunta era si l'excés d'aparicions que no s'estableixen a la sopa vella eren replicadors nous o trossos i còpies dels llinatges que ja hi havia. Les mesures fetes amb els orígens dels bytes no ho podien dir. Ara hem registrat els esdeveniments: per a cada cel·la de cadascuna de les 55 aparicions fallides de la part B, la seva herència resseguida enrere, pas a pas, fins a un naixement, un llinatge anterior o l'inici de la finestra, amb un instrument provat abans en mons de prova on la genealogia se sap. Per la regla de l'instrument, la major part de la diferència d'aparicions entre la sopa vella i la nova queda a la classe «llinatge anterior» (21 de 25): les 15 decidides de les que treu la regla del temps, i les set de la ràfega del 7046, que descendeixen d'una aparició anterior del mateix món. Però la classe segueix l'ordre de detecció, i la regla, tal com es va calcular, té forats que va trobar l'auditoria 47 (a sota). Comptats com a orígens nous, són 7, 4 i 5, i el quocient de la vella amb la nova conté 1: el recompte no mostra un excés d'orígens nous. És exploratori.</p>
     </header>
 
     <h2>D'on surt</h2>
@@ -2919,7 +2919,7 @@
       <li><strong>Hereditari</strong> vol dir el mateix que per al cens inert del pilot, amb les seves tres condicions: és el que va detectar les aparicions.</li>
       <li><strong>La cadena</strong> d'una cel·la, des del seu cens enrere, mentre els seus estats són hereditaris:
         <ul>
-          <li>a una <strong>adquisició</strong> (un pas que fa hereditari un estat que no ho era), cada byte es ressegueix enrere, per la història de la cel·la i fins a 2 traspassos entre cel·les, fins a una cel·la que el portés quan era hereditària. Si en ve la meitat del programa o més, l'herència és <strong>heretada</strong>, i la cadena passa a la cel·la que n'ha donat més. Si no, és un <strong>naixement</strong>: l'herència s'ha muntat en aquella cel·la amb material que no havia estat en cap cel·la hereditària en 2 traspassos;</li>
+          <li>a una <strong>adquisició</strong> (un pas que fa hereditari un estat que no ho era), cada byte es ressegueix enrere, per la història de la cel·la i fins a 2 traspassos abans del que el porta a la cel·la (fins a tres cel·les enrere; corregit després de l'auditoria 47: la nota deia «fins a 2 traspassos entre cel·les», i el codi en compta 2 abans del de la interacció), fins a una cel·la que el portés quan era hereditària. Si en ve la meitat del programa o més, l'herència és <strong>heretada</strong>, i la cadena passa a la cel·la que n'ha donat més. Si no, és un <strong>naixement</strong>: l'herència s'ha muntat en aquella cel·la amb material que no havia estat en cap cel·la hereditària en aquests traspassos;</li>
           <li>quan la cadena passa a una cel·la que porta una finestra d'un llinatge detectat abans, s'acaba: <strong>un llinatge anterior</strong>;</li>
           <li>a l'inici de la finestra encara hereditària, <strong>més antiga que la finestra</strong>; passats 64 salts, <strong>sense resoldre</strong>.</li>
         </ul>
@@ -2948,9 +2948,10 @@
     <ul>
       <li><strong>Les que treu la regla del temps:</strong> a la vella, 16, i les 15 decidides descendeixen totes dels llinatges del grup dominant detectats abans; a la barrejada, 8 de 9; a la nova, 1 llinatge anterior, 1 naixement i 2 sense decidir.</li>
       <li><strong>La ràfega del 7046</strong> (les set aparicions de l'època 16.000) descendeix de l'únic llinatge del món detectat abans, l'aparició de la 15.750, que és un sol naixement. El mateix passa amb l'aparició posterior del 7049, i amb dues de les quatre cel·les de la posterior del 7058 (mixta; les altres dues, sense resoldre).</li>
-      <li><strong>Els naixements,</strong> 16 de diferents, cap amb cap byte que vingui d'una cel·la hereditària, d'1 a 19 dels seus 64 bytes fets per mutacions, de 12 a 262 èpoques abans del cens.</li>
-      <li><strong>Sense decidir,</strong> 7 de 55: les cadenes que passen de 64 salts. Cap no és més antiga que la seva finestra.</li>
+      <li><strong>Els naixements,</strong> 16 de diferents, cap amb cap byte d'una cel·la hereditària als traspassos de la regla, d'1 a 19 dels seus 64 bytes fets per mutacions, de 12 a 262 èpoques abans del cens. <strong>Resseguits sense límit de traspassos</strong> (l'auditor 1, a l'auditoria 47, amb un traçador seu), cap byte dels 19 naixements on arriben les cadenes no havia estat en cap cel·la hereditària des de l'inici de la finestra: de 37 a 63 hi eren, en cel·les que no ho eren, i d'1 a 27 són de mutacions.</li>
+      <li><strong>Sense decidir,</strong> 7 de 55: les cadenes que passen de 64 salts. Cap cadena no arriba a l'inici de la finestra: les sense resoldre s'aturen als 64 salts, de 151 a 228 èpoques abans del cens, i no se sap si serien més antigues.</li>
       <li><strong>Amb K = 4</strong> (la sensibilitat), totes les classes surten iguals.</li>
+      <li><strong>La classe segueix l'ordre de detecció</strong> (l'auditor 1, a l'auditoria 47, a posteriori): on el grup dominant s'havia detectat abans o al mateix cens, les 24 aparicions decidides són descendents; on no s'havia detectat cap llinatge, les 15 decidides són naixements, i 15 dels 16 naixements són el primer llinatge de la seva branca.</li>
     </ul>
 
     <h2>El recompte</h2>
@@ -2958,31 +2959,43 @@
       <li><strong>Totes les aparicions fallides</strong> (per referència): 33, 14 i 8; la vella amb la nova, 4,41 [1,45; 15,15].</li>
       <li><strong>Els orígens nous (Ro):</strong> 7, 4 i 5; 1,50 [0,36; 6,34]. Conté 1.</li>
       <li><strong>Amb les 7 sense decidir com a naixements (Ro+):</strong> 11, 5 i 7; 1,68 [0,54; 6,46]. Conté 1.</li>
+      <li>L'Ro i l'Ro+ són dues maneres de comptar les aparicions detectades, no els extrems d'un interval de naixements (l'auditor 2). <strong>Sense l'instrument,</strong> comptant les aparicions dels censos sense cap llinatge detectat abans ni al cens, surt 8, 5 i 5, i 1,71 [0,53; 7,13] (l'auditor 1, a posteriori): gairebé l'Ro.</li>
     </ul>
 
     <h2>La cobertura de l'auditor 1</h2>
-    <p>De les 23 aparicions amb el grup dominant dels registres de la continuïtat, la cobertura en diu 11 còpies, 3 trossos llargs i 9 «trossos». Pels esdeveniments, totes 23 descendeixen d'un llinatge anterior, llevat de la del 7054, que queda sense resoldre: també els «trossos». Una mesura del material a una alineació no separa la descendència de la seva absència, com ja mostraven les variants dels mons de prova.</p>
+    <p>De les 23 aparicions amb el grup dominant dels registres de la continuïtat, la cobertura en diu 11 còpies, 3 trossos llargs i 9 «trossos». Pels esdeveniments, totes 23 descendeixen d'un llinatge anterior, llevat de la del 7054, que queda sense resoldre: també els «trossos». Una cobertura baixa no vol dir que no hi hagi descendència; si una cobertura alta en vol dir, aquí no es pot saber, perquè no n'hi ha cap que no en descendeixi (corregit després de l'auditoria 47).</p>
 
     <h2>Què en traiem</h2>
     <ul>
-      <li><strong>Per la regla fixada, el recompte no mostra cap excés d'orígens nous a la sopa vella</strong> (tots dos extrems contenen 1). Mai «la maduració no actua sobre l'aparició»: amb 7 naixements contra 5, l'interval va de 0,36 a 6,34.</li>
+      <li><strong>Per la regla fixada, el recompte no mostra un excés d'orígens nous a la sopa vella</strong> (tots dos recomptes contenen 1). Mai «la maduració no actua sobre l'aparició»: amb 7 naixements contra 5, l'estimació és 1,50 i l'interval va de 0,36 a 6,34.</li>
       <li><strong>La regla del temps:</strong> «sobretot descendents de llinatges anteriors, com suposava la regla del temps» (15 de 15).</li>
-      <li><strong>L'excés d'aparicions fallides de la sopa vella</strong> (33 contra 8) són descendents de llinatges que ja hi eren: les 15 que treu la regla del temps, i les set de la ràfega del 7046, que es queda.</li>
+      <li><strong>De la diferència d'aparicions fallides entre la sopa vella i la nova</strong> (33 contra 8, 25), per la regla de l'instrument, 21 són a la classe «llinatge anterior», 2 són naixements i 2 queden sense decidir (l'auditor 2): entre elles, les 15 que treu la regla del temps i les set de la ràfega del 7046, que es queda. És una descripció de les classes, no una atribució causal: són aparicions que arriben després d'un altre llinatge al mateix món. El que hi afegeix el registre és la prova, cadena a cadena: 32 bytes o més de cel·les hereditàries a cada salt, i als naixements cap byte de cap cel·la hereditària, ni sense límit.</li>
     </ul>
 
     <h2>Els límits</h2>
     <ul>
-      <li><strong>Un naixement no és un replicador del no-res:</strong> és el primer estat hereditari d'un material que no havia estat en cap cel·la hereditària en 2 traspassos. El material pot venir de qualsevol lloc, també del grup dominant, per més traspassos o per cel·les que mai no han estat hereditàries.</li>
+      <li><strong>Un naixement no és un replicador del no-res:</strong> és el primer estat hereditari d'un material que no havia estat en cap cel·la hereditària als traspassos de la regla (per a aquests 19, resseguits sense límit, des de l'inici de la finestra). El material pot venir d'abans de la finestra o de cel·les que mai no han estat hereditàries. I un naixement només pot passar en una cel·la que no era hereditària (a sota).</li>
+      <li><strong>La regla de la cadena, tal com es va calcular, té tres forats</strong> (l'auditoria 47), i les classes són les d'aquesta regla:
+        <ul>
+          <li><strong>K compta els traspassos abans del que porta el byte a la cel·la</strong> (l'AU2-237): la nota deia «fins a 2 traspassos entre cel·les», i el codi en permet 2 abans del de la interacció; cap prova de la nota no ho mirava. Als 19 naixements no hi fa res. En una adquisició heretada, el recompte escrit pot fer-ne un naixement o portar la cadena a una altra cel·la, i no se sap quantes classes canviarien.</li>
+          <li><strong>El que entra en una cel·la mentre continua sent hereditària no es mira</strong> (l'AUD-242 i l'AU2-239): ni les mutacions, ni els <code>+</code> i <code>-</code>, ni els bytes d'una parella que no és hereditària, ni menys de 32 d'una que ho és, ni els d'una parella hereditària iguals als de la cel·la. Un programa nou que es fa dins d'una cel·la que ja era hereditària surt com a descendent del que hi havia: a la prova B de l'auditor 1, el mateix programa a les mateixes 36 cel·les dona 150 de 150 naixements quan no eren hereditàries, i 13 de 19 «llinatge anterior» quan 23 ho eren. A la sopa vella amb el grup dominant hi ha més cel·les hereditàries: si l'instrument perd naixements així, en perd més a la vella, i «no es mostra» no és del tot simètric.</li>
+          <li><strong>Els bytes que passen dels traspassos compten com a no hereditaris</strong> (l'AU2-238): per a aquests 19 naixements, el seguiment sense límit ho resol.</li>
+        </ul>
+      </li>
+      <li><strong>Una sola font a cada salt, i una coincidència de material</strong> (l'AU2-240): la cadena va al portador que n'ha donat més, no a tots els pares; «llinatge anterior» és un portador amb una finestra de 16 bytes d'un llinatge detectat abans, i per l'origen hi entren els llinatges del grup dominant detectats al mateix cens.</li>
       <li><strong>Es compten les aparicions detectades,</strong> amb un cens de 4.096 cel·les cada 250 èpoques: un naixement que no arriba a cap cel·la de la mostra no es compta, i no es mesura el ritme de naixements de la sopa.</li>
-      <li><strong>«Llinatge anterior»</strong> és descendència a través de cel·les hereditàries, no que el programa sigui el del llinatge.</li>
-      <li><strong>Exploratori.</strong> On actua la maduració, en general, encara no ho sabem (AUD-184 = AU2-151): això parla de les aparicions fallides d'aquests 60 mons.</li>
+      <li><strong>«Llinatge anterior»</strong> és descendència a través de cel·les hereditàries, per la regla de la cadena, no que el programa sigui el del llinatge.</li>
+      <li><strong>Exploratori.</strong> On actua la maduració, en general, encara no ho sabem (AUD-184 = AU2-151): això parla de les aparicions fallides d'aquests 60 mons. Per a l'auditor 2, la classificació genealògica no està validada com a instrument per a una confirmació.</li>
     </ul>
 
     <h2>El que ve</h2>
     <ul>
-      <li><strong>Una ronda d'auditoria</strong> d'aquesta nota, amb tots dos auditors (la 47).</li>
-      <li><strong>El pas següent</strong> el tria el responsable, després de l'auditoria.</li>
+      <li><strong>L'auditoria 47</strong> (29-11-2026): tots dos auditors reprodueixen la nota i l'accepten com a exploratòria (el requadre de sota).</li>
+      <li><strong>Abans de fer servir l'instrument per a res més,</strong> una nota curta que corregeixi la regla i la provi amb casos de resposta coneguda (tots dos auditors). El pas següent el tria el responsable.</li>
     </ul>
+    <div class="pending">
+      <p><strong>Correcció de l'auditoria 47 (29-11-2026).</strong> Tots dos auditors reprodueixen la nota (l'auditor 1 hi ha tornat a fer dues branques, ha refet els 19 naixements amb un traçador seu i els ha resseguit sense límit de traspassos; l'auditor 2 ha refet l'anàlisi i el recompte) i l'accepten com a exploratòria; cap no demana tornar a calcular res ni plantar. Les sortides no canvien; el text de dalt és el corregit. La classe segueix l'ordre de detecció (AUD-241); la regla de la cadena tal com es va calcular té tres forats (AU2-237, AUD-242 amb AU2-239, AU2-238); «l'excés són descendents de llinatges que ja hi eren» i «el recompte no mostra cap excés» deien massa (AUD-243, AU2-241): per la regla, 21 de les 25 de diferència són a la classe «llinatge anterior», i el recompte no mostra un excés; de la cobertura, «una cobertura baixa no vol dir que no hi hagi descendència».</p>
+    </div>
   </article>
 
   <script type="module" src="quadern.js"></script>

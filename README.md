@@ -478,13 +478,18 @@ A record of copy events, auditor 2's proposal at audit 46: for every cell of the
 step by step, through the copies, to a birth, to a lineage detected before it, or to the window's start, with an instrument first tested in
 test worlds where the genealogy is known (nothing planted in the pilot; the simulator untouched; every branch run again gives the pilot's
 measures and fingerprint):
-- **The aged soup's extra failed appearances descend from lineages already there:** the 15 decided of the 16 the time rule removes, all of
-  them, as the time rule assumed; and the seven of world 7046's burst, which descend from that world's appearance 250 epochs earlier.
+- **By the instrument's rule, most of the aged soup's extra failed appearances are in the earlier-lineage class** (21 of the difference of
+  25 with the fresh soup): the 15 decided of the 16 the time rule removes, as the time rule assumed, and the seven of world 7046's burst,
+  which descend from that world's appearance 250 epochs earlier. The class follows the order of detection: where the dominant group had
+  been detected, every decided appearance is a descendant; where no lineage had, they are births (audit 47).
 - **Counted as new origins, the failed appearances are 7, 4 and 5** (aged, shuffled, fresh): aged/fresh 1.50 [0.36, 6.34], and 1.68 [0.54,
-  6.46] with the 7 undecided as births. **An excess of new origins in the aged soup is not shown;** never "maturation does not act on the
-  appearance" (7 against 5).
-- Auditor 1's coverage calls 9 of these appearances "pieces", but by the events they descend from the dominant group too: a measure of
-  material does not separate descent from its absence.
+  6.46] with the 7 undecided as births. **The recount does not show an excess of new origins in the aged soup;** never "maturation does not
+  act on the appearance" (7 against 5).
+- Auditor 1's coverage calls 9 of these appearances "pieces", but by the events they descend from the dominant group too: a low coverage
+  does not mean no descent.
+- **Audit 47** found three gaps in the chain's rule as it was computed (the transfers it counts, what enters a cell that is already
+  heritable, and bytes not resolved): the classes are that rule's, and the instrument is not yet validated for a confirmation. Before it is
+  used again, a short note corrects the rule and tests it with known answers.
 
 See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [English text](quadern/resum.en.md#entry-30).
 
@@ -495,9 +500,10 @@ See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [Engl
   the dominant group's cells, like their neighbourhood's, which does not show fragments; a measure of descent (entry 28) cannot tell
   whether they are copies: it is specific to the dominant group's material, not to its order; and a measure of continuity (entry 29), which
   does separate the order from the material, finds them mixed: 10 of 16 with 16 bytes or more in the dominant group's order, 6 without;
-  whether copies of the program or long pieces, not known. A record of copy events (entry 30) finally follows the heredity itself: the aged
-  soup's extra failed appearances descend from lineages already there, and counted as new origins (7, 4 and 5) an excess in the aged soup
-  is not shown. Where maturation acts, in general, is still not known. The next step is the owner's choice, after the audit of entry 30.
+  whether copies of the program or long pieces, not known. A record of copy events (entry 30) follows the heredity itself: by its rule, most
+  of the aged soup's extra failed appearances come after another lineage in the same world and descend from it, and counted as new origins
+  (7, 4 and 5) the recount does not show an excess in the aged soup; audit 47 found gaps in the rule, to be corrected and tested before the
+  instrument is used again. Where maturation acts, in general, is still not known. The next step is the owner's choice.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.
