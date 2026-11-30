@@ -1,0 +1,37 @@
+cell 3554 at 300: carries R1 no, R2 yes
+  hop: cell 3554, step interaction at 81, acquisition, entered 64, point 81M; H 64, N 0 (start 0, mutation 0), maxHops 1; to 3426@81M
+       holders: 3426@81M:58 3680@293M:2 3492@237M:1 3426@197M:1 3427@167M:1 3684@130M:1
+  hop: cell 3426, step interaction at 74, acquisition, entered 63, point 74M; H 63, N 1 (start 1, mutation 0), maxHops 1; to 3298@74M
+       holders: 3298@74M:63
+  hop: cell 3298, step interaction at 68, acquisition, entered 62, point 68M; H 62, N 2 (start 2, mutation 0), maxHops 2; to 3170@68M
+       holders: 3170@68M:60 3170@70M:2
+  hop: cell 3170, step interaction at 61, acquisition, entered 62, point 61M; H 59, N 5 (start 5, mutation 0), maxHops 2; to 3107@61M
+       holders: 3107@61M:59
+  hop: cell 3107, step interaction at 60, acquisition, entered 62, point 60M; H 62, N 2 (start 2, mutation 0), maxHops 1; to 2981@60M
+       holders: 2981@60M:62
+  hop: cell 2981, step interaction at 57, acquisition, entered 62, point 57M; H 62, N 2 (start 2, mutation 0), maxHops 1; to 2855@57M
+       holders: 2855@57M:62
+  hop: cell 2855, step interaction at 54, acquisition, entered 62, point 54M; H 62, N 2 (start 2, mutation 0), maxHops 2; to 2856@54M
+       holders: 2856@54M:62
+  hop: cell 2856, step interaction at 53, acquisition, entered 61, point 53M; H 61, N 3 (start 3, mutation 0), maxHops 3; to 2793@53M
+       holders: 2793@53M:61
+  hop: cell 2793, step interaction at 50, acquisition, entered 62, point 50M; H 60, N 4 (start 4, mutation 0), maxHops 1; to 2729@50M
+       holders: 2729@50M:60
+  hop: cell 2729, step interaction at 42, acquisition, entered 64, point 42M; H 64, N 0 (start 0, mutation 0), maxHops 1; to 2603@42M
+       holders: 2603@42M:60 2600@49M:4
+  hop: cell 2603, step interaction at 38, acquisition, entered 62, point 38M; H 61, N 3 (start 3, mutation 0), maxHops 1; to 2475@38M
+       holders: 2475@38M:61
+  hop: cell 2475, step interaction at 32, acquisition, entered 62, point 32M; H 62, N 2 (start 2, mutation 0), maxHops 1; to 2413@32M
+       holders: 2413@32M:59 2346@37M:2 2541@34M:1
+  end: {"end":"birth","cell":2413,"epoch":30,"step":"mutation","kind":"acquisition","entered":64,"point":{"e":29,"ph":"I"},"material":{"H":0,"N":64,"start":0,"mutation":64,"Hk":0,"Uk":0,"maxHops":0,"sources":[]},"sensitivity":null}
+  3554@300I heritable yes; bits 2; acc36f891400e350a57f216a7f4faef2…
+  3554@250I heritable yes; bits 2; c0c36f891400e350a57f216a7f4faef2…
+  3554@200I heritable yes; bits 2; 8dc36f891400e350a57f216a7f4faef2…
+  3554@197I heritable yes; bits 2; 8ec36f891400e350a57f216a7f4faef2…
+  3554@150I heritable yes; bits 2; a2c36f891400e350a57f216a7f4faef2…
+  3554@100I heritable yes; bits 2; bac36f891400e350a57f216a7f4faef2…
+  3554@81I heritable yes; bits 2; bec36f891400e350a57f216a7f4faef2…
+  3554@80I heritable no; bits 0; bebe65ff5fb1c0b2322e6eab213d1e24…
+  3554@50I heritable no; bits 0; c0c165ff5fb1c0b2322e6eab213d1e24…
+  3554@30I heritable no; bits 0; c1c165ff5fb1c0b2322e6eab213d1e24…
+  3554@29I heritable no; bits 0; c1c165ff5fb1c0b2322e6eab213d1e24…
