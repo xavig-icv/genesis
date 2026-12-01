@@ -163,3 +163,142 @@ per chain, with every holder kept: not a genealogy with several parents. **"Earl
 rule, or the match of a window, not that the program is the lineage's. The counts are of detected appearances (an inert census of 4,096
 cells every 250 epochs), not the rate of births in the soup, and only the failed appearances. Not where maturation acts in general
 (AUD-184 = AU2-151).
+
+## How it went
+
+- **The note and its code** went into git at `b4d1217`. `prova-sortida.txt`, from that commit (30-11-2026, 15.10 to 16.43), passes every
+  check, stderr empty: auditor 1's A (450 of 450 chains at the variant's planting, three worlds) and B (every chain at the writing, none at
+  the earlier lineage, in every arrangement that left carriers: at the 36 cells with the replicator there, 19 of 19, 13 of them births by
+  renewal; entry 30's rule gave 13 of 19 wrong), auditor 2's cases (the transfers at K and K + 1, a replacement by identical bytes, the threshold at 31, 32 and
+  33 bytes, 64 arbitrary values marked as changed), and 53 of 53 impossible records rejected by the validator. The short test
+  (`7014-continue-natural`, from b4d12175, 16.43 to 17.20 at low priority) was valid against the list, the pilot's record and the commit,
+  with its evidence tested again (`prova/curta-sortida.txt`): 2,224 s against entry 30's 4,524 on the same branch. Both went in at `5955027`.
+- **The full run** from `59550278`, launched from the app on 30-11-2026 at 17.21, 6 at a time at low priority, ended on 01-12-2026 at
+  10.03: 16 h 41 min, 33 of 33 with exit code 0 and the final line, the consoles empty, no relaunch (`llanca.log`, `consola/`). **The
+  projection** from the short test was about 12.7 hours (2,224 / 4,524 of entry 30's 25 h 50 min); the run took a third longer, within the
+  two days. 312,518 s of computation in all, 25,573 segments run again (entry 30: 38,909), at most 904 MB. The records (832 KB) went into
+  git before anything was read (`29be001`).
+- **The short test against the full run's record of the same branch** (`../esdeveniments/compara.mjs`, as it is): the same but for the
+  commit, the Node version, the seconds and the memory, exit code 0 (`prova/comparacio.txt`).
+- **`analisi.mjs --code 59550278 --check`** (11.27.12 to 11.27.34): every record valid, exit code 0, stderr empty; the 2,087 measures and the
+  33 final fingerprints, those of the pilot's records; every segment run again ended in its checkpoint; the 7,795 states of the evidence,
+  each as its kind says; every earlier lineage's window found again in the state and the bytes saved (`check-sortida.txt`). Both went in at
+  `fc8a49f`. Then **`analisi.mjs --code 59550278`** (11.27.49 to 11.29.30, exit code 0, stderr empty), its output into git as it came
+  out, before it was read (`7798384`, SHA-256 `73d92bb785ec7460…e66a`).
+
+## What came out (exploratory; `analisi-sortida.txt`)
+
+**The classes of the 55 failed appearances** (the corrected rule; the end of more than half of each one's cells):
+
+| soup | appearances | birth | earlier lineage | older | unresolved | mixed |
+|---|---|---|---|---|---|---|
+| aged (continue) | 33 | 6 | 22 | 0 | 4 | 1 |
+| shuffled | 14 | 5 | 8 | 0 | 1 | 0 |
+| fresh (reinit) | 8 | 5 | 1 | 0 | 2 | 0 |
+
+- **Against entry 30, 3 of 55 change** (§3), one in each soup:
+  - **7035, aged** (epoch 10,500): a birth in entry 30, **unresolved** now: three of its four cells go past 64 hops, the fourth reaches a
+    birth at the 64th.
+  - **7037, shuffled** (11,000, a time-rule removal): an earlier lineage in entry 30, **a birth by renewal** now: its one cell's chain, after
+    15 hops, reaches a cell (87,124, at epoch 10,951, 49 epochs before the census, 10 cells away) that was already heritable and in which
+    more than half the bytes followed entered while it stayed so; of that state's 64 bytes, 22 reach heritable holders, 8 were made by
+    mutations and 34 reach the window's start in cells that were not heritable. Entry 30's rule did not look at what entered a heritable cell
+    (AUD-242), and went past it.
+  - **7058's second, fresh** (14,750): mixed in entry 30 (two earlier lineage, two unresolved), **unresolved** now: one cell ends at an
+    earlier lineage at the 64th hop, three go past 64 hops.
+- **The time rule's removals:** aged 16 (15 earlier lineage, 1 unresolved: entry 30's); shuffled 9 (7 earlier lineage, 2 births: 7033's,
+  as in entry 30, and 7037's); fresh 4 (1 birth, 1 earlier lineage, 2 unresolved). **The rest:** aged 17 (6 births, 7 earlier lineage, 3
+  unresolved, 1 mixed); shuffled 5 (3 births, 1 earlier lineage, 1 unresolved); fresh 4 (4 births).
+- **The earlier lineages** are entry 30's: the time rule's removals end at a carrier of the dominant group's lineages detected before them,
+  after 1 to 21 hops (but for the two by origin, below); 7046's burst, at 1 to 18 hops, the appearance detected 250 epochs earlier in the same world, whose 16 cells all reach one birth
+  (124,915 at 15,618, as in entry 30); 7049's appearance at 16,000, its appearance at 15,750. Three chains end at the birth of a reference
+  lineage (the origin rule), entry 30's three: 7018's shuffled appearance and the two cells of 7054's fresh one.
+- **The births:** 16 distinct, one per appearance classed birth (6 aged, 5 shuffled, 5 fresh). **15 by acquisition, with no byte from a
+  heritable holder** (H = 0, now with no limit of transfers): 37 to 63 of their 64 bytes reach the window's start in cells that were not
+  heritable, and 1 to 27 were made by mutations. **One by renewal,** 7037's, with H = 22 (above). The births are 12 to 262 epochs before the
+  census, 1 to 40 cells away from the appearance's cells, after 3 to 62 hops. On all the chains, 3,842 acquisitions and 1,226 renewals were
+  examined; 49 chain ends are births by acquisition and 1 by renewal.
+- **Not decided:** 8 of 55 (aged 5, shuffled 1, fresh 2): entry 30's 7, with 7035 instead of a birth, and 7058's second unresolved instead
+  of mixed. The unresolved go past 64 hops; the mixed is 7025 (a birth and an unresolved), as in entry 30. No chain reaches the window's
+  start (older: 0).
+- **The sensitivity** (along the same chains, counting only the bytes that reach a heritable holder within 2 transfers between cells, the
+  entry included; not read): the same class for every appearance, and the same recount.
+- **The reference lineages:** of 69, their birth reached by 29, an earlier lineage by 37, neither by 3 (every cell followed older or
+  unresolved); 101 cells followed of 267 (entry 30 followed at most 4 cells of each, and 39 reached no birth).
+
+**The recount** (counts per 1,000 world-epochs, aged / shuffled / fresh; aged/fresh, the world the unit of the bootstrap):
+
+| | aged, shuffled, fresh | aged/fresh |
+|---|---|---|
+| R0, every failed appearance (for reference) | 33, 14, 8 | 4.41 [1.45; 15.15] |
+| **Ro, the distinct births** | 6, 5, 5 | **1.28 [0.26; 5.45]** (contains 1) |
+| **Ro+, with the 8 not decided as births** | 11, 6, 7 | **1.68 [0.54; 6.46]** (contains 1) |
+| entry 30, for reference: Ro | 7, 4, 5 | 1.50 [0.36; 6.34] |
+| entry 30, for reference: Ro+ | 11, 5, 7 | 1.68 [0.54; 6.46] |
+
+Ro+ is entry 30's to the last digit: the two aged and fresh appearances that change (7035, 7058's second) count in Ro+ either way, world by
+world, and the shuffled soup is not in the ratio.
+
+**The class against what the tracking had detected in the branch before the census** (§4; entry 30's in brackets):
+
+| before the census, in the branch | appearances | birth | earlier lineage | not decided |
+|---|---|---|---|---|
+| the dominant group's lineages | 23 (aged 16, shuffled 7) | 1 (0) | 21 (22) | 1 |
+| the dominant group, detected at the same census | 3 (shuffled 1, fresh 2) | 0 (0) | 2 (2) | 1 |
+| only other lineages | 11 (aged 9, shuffled 1, fresh 1) | 1 (1) | 8 (8) | 2 |
+| no lineage | 18 (aged 8, shuffled 5, fresh 5) | 14 (15) | 0 (0) | 4 |
+
+## The reading (by the rules fixed in the note)
+
+1. **The corrected rule gives the known answers** (question 1): every check of `prova.mjs`, from the note's commit, auditor 1's A and B and
+   auditor 2's cases included.
+2. **The recount: "not shown".** Both intervals contain 1: Ro 1.28 [0.26; 5.45], Ro+ 1.68 [0.54; 6.46]. Eight of the 55 appearances are not
+   decided, fewer than half, so the recount is read. As in entry 30, Ro and Ro+ are two ways of counting the detected appearances, not the
+   ends of a range of births.
+3. **The time rule: "mostly descendants of earlier lineages, as the time rule assumed".** Of the aged soup's 16 removals, the 15 decided are
+   all earlier lineage, with the corrected rule too.
+4. **Where the dominant group had been detected** (before or at the census): **"the class does not follow only the order of detection"**,
+   by the rule fixed in the note: **1 birth of 26, in the shuffled soup** (7037's, by renewal), none in the aged soup nor the fresh one.
+5. **Against entry 30:** 3 of 55 classes change (one in each soup), and the recount's reading is entry 30's.
+
+**Together:** entry 30's reading stands with the corrected rule. The gaps found at audit 47 change three appearances, and the recount, the
+time rule and the comparison of soups say what they said. The exception to the order of detection is one appearance, and it is the case the
+corrected rule was made to see (a new program inside a cell that was already heritable): of the chains' ends, one birth by renewal against
+49 by acquisition.
+
+### What it does not say
+
+- **One case is not a frequency.** 7037's birth by renewal makes the reading's fourth rule say "not only the order of detection", but it is
+  one appearance of 26, with 22 bytes from heritable holders where 32 would have made it inherited. Where the dominant group had been
+  detected, the other 23 decided are earlier lineage; where no lineage had been, the 14 decided are births. The class still follows the
+  order of detection in almost every case. How often a new program is made inside the dominant group's cells, these 55 appearances cannot
+  say.
+- **A birth is not a replicator from nothing,** as the note says: the first heritable state of material that had not been in a heritable cell
+  since the window's start. 7037's renewal assembled 22 bytes from heritable holders, 8 made by mutations and 34 that were at the window's
+  start in cells that were not heritable, in a cell that was already heritable: the rule counts material, not function.
+- **The not decided grow with the rule:** each renewal is a hop, and two appearances that entry 30 decided (in part) go past 64 hops now.
+  Following them further would take more hops; Ro+ counts them as births, and its interval still contains 1.
+- **The counts are of detected appearances** (an inert census of 4,096 cells every 250 epochs), and only the failed ones: not the rate of
+  births in the soup.
+- **"Earlier lineage"** is descent through heritable cells by this rule, or a window's match, not that the program is the lineage's.
+- **The tests calibrate the rule on planted genealogies,** not on a natural one: a known answer exists only where the test made it.
+- **Where maturation acts, in general,** is still not known (AUD-184 = AU2-151): this is about the failed appearances of these 60 worlds.
+  Exploratory.
+
+## Everything tried
+
+Before the note, in `previ/` (each run's output, stderr, exit code, times and the SHA-256 of the code as git keeps it, the modules imported
+from other folders included, in `previ/registre.txt`, whose final block holds the hashes as they enter the note's commit: nothing changed
+after the last run); test worlds only, but for the preparation, which read the pilot's data in git and copied the start captures, with no
+branch run:
+- **prepara-1** (10.16): the list, rebuilt from the data, its 55 appearances the same as entry 30's list, with 69 reference lineages and 267
+  cells (entry 30: 125); the start captures copied. The machine's path in its command line is replaced by a description, declared in the registry.
+- **prova-1** (10.28 to 11.58, exit code 1): two failures, above (§ "What the first run of the checks found"): the holders merged by cell,
+  and a construction error of the validator's synthetic record.
+- **diag-1** (11.59) and **diag-2** (12.05): the chain of prova-1's failure, before and after the correction.
+- **prova-2** (12.05 to 13.35, exit code 1): one failure, made by that correction (§ "What the second run found"): the move to the cell that
+  gave most, all its points together.
+- **prova-3** (13.39 to 15.09, exit code 0): every check passes.
+
+After the note, the planned steps, each once: `prova-sortida.txt`, the short test, the full run, the comparison, `--check` and the
+analysis. None of them failed, was repeated or was discarded. Nothing was run outside the planned steps after the note.
