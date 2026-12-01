@@ -1,0 +1,96 @@
+The chain's rule, corrected: the instrument's checks (exploratory). The code: 46febf4b+canvis, v16.15.1.
+
+1. This world against entry 30's, and the records' own check
+   ok   this world and entry 30's, 300 epochs of a 64 × 64 test world with mutations: the same soup and operations at every epoch, and the same records of a fifth of the cells (246000)
+   ok   every record keeps its own check, now on every byte (48405 bytes changed by '+' or '-' among them)
+   ok   a byte changed by '+' or '-' given a wrong value: this check catches it, entry 30's did not (AU2-242)
+   ok   a net change on a byte not marked as changed by '+' or '-': caught
+   ok   auditor 2's case: 64 arbitrary values, all marked as changed by '+' or '-': caught (entry 30's check gave 0)
+   ok   a segment run again from its checkpoint ends in the next checkpoint, byte for byte, and gives the records of its cells
+   ok   the replay does not fail
+   ok   a checkpoint with one bit changed: the replay fails
+
+2. The rules, one case at a time, with synthetic histories
+   ok   the census test: the replicator and its variant are heritable, random bytes are not
+   ok   the replicator has a byte whose change kills its heredity (21)
+   ok   a copy of a heritable partner over random bytes: an acquisition, to the partner at its state before the interaction; then older
+   ok   a broken copy, never heritable, repaired by the cell's own '+': a birth at that interaction (every byte at the window's start in a cell that was not heritable)
+   ok   heredity lost by a mutation and repaired: inherited from the cell itself before the loss (63 bytes), then older
+   d. the holder 1 transfer away: traced H (1); within K = 0, 1, 2, 4: 0, 64, 64, 64; the holder 2 transfers away: traced H (2); within K = 0, 1, 2, 4: 0, 0, 64, 64; the holder 3 transfers away: traced H (3); within K = 0, 1, 2, 4: 0, 0, 0, 64; the holder 4 transfers away: traced H (4); within K = 0, 1, 2, 4: 0, 0, 0, 64
+   ok   every byte reaches its heritable holder with no limit, and its transfers count the one into the cell (1 to 4)
+   ok   within K transfers: a holder exactly K transfers away counts, one K + 1 away does not, for K = 0, 1, 2 and 4
+   ok   a holder 3 transfers away: the main rule inherits from it; the sensitivity (within 2) ends in a birth at that acquisition
+   ok   a byte of a cell traced through its own history and then two transfers: 2 transfers (no entry counted at a mutation)
+   ok   there and back to the same cell: 2 transfers
+   e. 31 bytes in: older; 32 bytes in: older; 33 bytes in: birth (renewal, H 31)
+   ok   a heritable cell with 31 or 32 of the bytes followed from a partner that is not heritable stays on its own line (older); with 33, a renewal: 31 bytes from a heritable holder, a birth
+   ok   a heritable partner writes 64 bytes identical to the cell's: a renewal, the chain moves to the partner (entry 30's rule saw nothing)
+   ok   bytes entering over several steps (20 at epoch 3, 22 at epoch 2): the renewal is the step where more than half of those followed have entered (epoch 2, 42), to the partner, which gave most at its two points together (3@2M:22 9@2M:22 9@3M:20), at the point where it gave most
+   ok   one cell that gave bytes at two points is two holders (9@1M:54 9@3M:10): the chain moves to the one that gave most, at its own point, before the step
+   ok   three holders (24, 20 and 20 bytes): inherited, every holder kept with its count, the chain moves to the one that gave most
+   g. 31 bytes from a heritable holder: birth (H 31); 32 bytes from a heritable holder: inherited (H 32); 33 bytes from a heritable holder: inherited (H 33)
+   ok   the threshold: 31 bytes from heritable holders, a birth; 32 or 33, inherited
+   ok   the window of a lineage detected before in the bytes followed, one step back in the cell's own history: an earlier lineage, on the walk
+   ok   the same window, but in bytes that entered the cell later (not followed back): not an earlier lineage
+   ok   the class of an appearance: the end of more than half of its cells, else mixed
+   ok   a birth that an earlier lineage's chains also reach is that lineage's origin; another birth stays
+
+3. The chains in test worlds whose genealogy is known by construction
+   a. one planting of the replicator at cell 1300, epoch 10; 1371 heritable cells at 200 (150 followed); 469 replays; ends: birth 1300@10 (mutation, acquisition): 150
+   ok   every heritable cell's chain ends at the planting (its cell, its epoch, a change in place)
+   b. the same program planted twice, at cells 6192 and 6480, epoch 10; 2778 heritable carriers at 150, 150 followed; ends: birth 6192@10 (mutation, acquisition): 82; birth 6480@10 (mutation, acquisition): 68
+   ok   two origins: every chain ends at the planting on its own side (equal programs, two ancestries)
+   c. a planting at epoch 5, the window from 50; 1635 heritable cells at 200, 150 followed; ends: older: 150
+   ok   every chain ends older than the window
+   d. the replicator, a lineage detected before; 1828 heritable cells at 200, 150 followed; ends: earlier lineage: 150
+   ok   every chain ends as an earlier lineage (where the bytes it follows, or a holder, carry one of its windows)
+   e. the planting at 3120; at 120 the cells of columns 40 to 55 replaced by random bytes; 609 of them heritable again at 200, 150 followed; ends: birth 3120@10 (mutation, acquisition): 150
+   ok   every wiped cell heritable again took it after the wipe (its first hop at epoch 120 or later)
+   ok   and every chain still ends at the planting
+   f. a broken replicator planted at 2080, epoch 10, repaired at 30; 1760 heritable cells at 200, 150 followed; ends: birth 2080@30 (mutation, acquisition): 150
+   ok   every chain ends at the repair (epoch 30)
+   g. the variant at 2072 and the replicator at 2088, epoch 10; heritable carriers at 200: 77 of the replicator, 73 of the variant; ends: birth 2088@10 (mutation, acquisition): 77; birth 2072@10 (mutation, acquisition): 73
+   ok   every carrier of the replicator ends at its planting
+   ok   every carrier of the variant ends at its planting
+   i. the planting at 2580, epoch 10; a lineage detected at 100 (4 cells: birth 2580@10:mutation, birth 2580@10:mutation, birth 2580@10:mutation, birth 2580@10:mutation); an appearance at 200 (40 cells)
+   ok   the origin rule: the earlier lineage's chains end at the planting, and every chain of the appearance at that birth, its origin
+   h. with mutations (0.0005): one planting at 1324, epoch 10; 1349 heritable cells at 200, 150 followed; ends: birth 1324@10 (mutation, acquisition): 150
+   ok   with mutations, 150 of 150 chains end at the planting (95 % or more)
+   A (auditor 1), no mutations, 200 epochs: the variant beside the replicator, which is a lineage detected before; carriers of the variant: 891 (150 followed); ends: birth 2072@10 (mutation, acquisition): 150
+   ok   every chain of the variant's carriers ends at its planting, none at the earlier lineage
+   A (auditor 1), the pilot's mutations (0.00024), 400 epochs: the variant beside the replicator, which is a lineage detected before; carriers of the variant: 165 (150 followed); ends: birth 2072@10 (mutation, acquisition): 150
+   ok   every chain of the variant's carriers ends at its planting, none at the earlier lineage
+   A (auditor 1), the pilot's mutations, 400 epochs, another seed: the variant beside the replicator, which is a lineage detected before; carriers of the variant: 204 (150 followed); ends: birth 2072@10 (mutation, acquisition): 150
+   ok   every chain of the variant's carriers ends at its planting, none at the earlier lineage
+   B (auditor 1), no mutations; 4 cells (2 × 2) beside the replicator's planting, at epoch 150: of the 4 cells, heritable just before: 1; carriers of the variant at 300: 5 (5 followed); ends: birth 2136@150 (mutation, renewal): 2; birth 2071@150 (mutation, acquisition): 1; birth 2072@150 (mutation, acquisition): 1; birth 2135@150 (mutation, acquisition): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+   B (auditor 1), no mutations; 4 cells far from it, at 150: of the 4 cells, heritable just before: 4; carriers of the variant at 300: 4 (4 followed); ends: birth 2088@150 (mutation, renewal): 1; birth 2089@150 (mutation, renewal): 1; birth 2152@150 (mutation, renewal): 1; birth 2153@150 (mutation, renewal): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+   B (auditor 1), the pilot's mutations; 4 cells beside, at 150: of the 4 cells, heritable just before: 2; carriers of the variant at 300: 0 (0 followed); ends: 
+      (no carrier of the variant at 300: nothing to check)
+   B (auditor 1), no mutations; 36 cells (6 × 6) far, at 150, when the replicator is there: of the 36 cells, heritable just before: 23; carriers of the variant at 300: 19 (19 followed); ends: birth 2346@150 (mutation, renewal): 3; birth 2220@150 (mutation, renewal): 2; birth 2089@150 (mutation, renewal): 1; birth 2216@150 (mutation, acquisition): 1; birth 2217@150 (mutation, acquisition): 1; birth 2218@150 (mutation, acquisition): 1; birth 2219@150 (mutation, renewal): 1; birth 2221@150 (mutation, renewal): 1; birth 2280@150 (mutation, renewal): 1; birth 2282@150 (mutation, acquisition): 1; birth 2283@150 (mutation, acquisition): 1; birth 2345@150 (mutation, renewal): 1; birth 2347@150 (mutation, renewal): 1; birth 2409@150 (mutation, acquisition): 1; birth 2410@150 (mutation, renewal): 1; birth 2411@150 (mutation, renewal): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+   B (auditor 1), the control: the same 36 cells, at 30, before the replicator reaches them: of the 36 cells, heritable just before: 0; carriers of the variant at 300: 489 (150 followed); ends: birth 2413@30 (mutation, acquisition): 66; birth 2157@30 (mutation, acquisition): 50; birth 2090@30 (mutation, acquisition): 21; birth 2412@30 (mutation, acquisition): 3; birth 2091@30 (mutation, acquisition): 2; birth 2285@30 (mutation, acquisition): 2; birth 2216@30 (mutation, acquisition): 2; birth 2089@30 (mutation, acquisition): 1; birth 2219@30 (mutation, acquisition): 1; birth 2344@30 (mutation, acquisition): 1; birth 2347@30 (mutation, acquisition): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+   j. the same program planted at 2074 and 2086, side by side, epoch 10; 1254 heritable cells at 200, 150 followed; 170 renewals on the chains; ends: birth 2086@10 (mutation, acquisition): 84; birth 2074@10 (mutation, acquisition): 66
+   ok   every chain ends at one of the two plantings
+
+4. The validator fails closed (valida.mjs), with a synthetic record and impossible variants of it
+   ok   the synthetic earlier lineage's window is in its state
+   ok   the synthetic record is valid (no problems)
+   ok   53 of 53 impossible records rejected (the 14 cases of auditor 1 and the 5 of auditor 2 among them)
+   ok   holders after the step's point that can be, and a cell that gave most at two points: accepted
+   ok   a move to another holder than the cell that gave most, at its point that gave most: rejected
+   ok   holders after the step's point that cannot be: each rejected for its own reason
+   ok   no record: rejected
+   ok   a file more in the folder: rejected
+
+5. The analysis (analisi.mjs), on synthetic records of every branch of the list, with a known answer
+   the classes' table: aged 33 33 0 0 0 0; shuffled 14 0 0 14 0 0; fresh 8 6 2 0 0 0 (exit code 0)
+   ok   the analysis runs, and counts the 33, 14 and 8 failed appearances
+   ok   the aged soup's are births, the shuffled soup's older
+   ok   the fresh soup's reach the births its censuses' reference lineages also reach (earlier lineage, by origin, where there is a reference lineage)
+   ok   the reading is printed, with the aged soup's 16 time-rule removals; the comparison with entry 30, skipped
+   ok   with another commit, the analysis reads nothing (exit code 1)
+
+every check passes
