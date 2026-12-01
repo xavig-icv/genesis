@@ -493,6 +493,20 @@ measures and fingerprint):
 
 See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [English text](quadern/resum.en.md#entry-30).
 
+### The chain's rule, corrected (exploratory)
+
+The short note audit 47 asked for: the chain's rule corrected (every byte traced back with no limit of transfers, the transfer into the
+cell counted, and what enters a cell while it stays heritable looked at, so a new program made inside a heritable cell is a birth by
+renewal), tested first with known answers, both auditors' tests included, and the 55 failed appearances run again with it:
+- **3 of 55 classes change, one in each soup,** and entry 30's reading stands: the aged soup's 15 decided time-rule removals descend from
+  earlier lineages; counted as new origins, 6, 5 and 5, aged/fresh 1.28 [0.26, 5.45], and 1.68 [0.54, 6.46] with the 8 undecided as births:
+  **the recount does not show an excess of new origins.**
+- **One birth where the dominant group had been detected** (1 of 26, in the shuffled soup): a new program made inside a cell that was
+  already heritable, the case entry 30's rule could not see. By the rule fixed in the note, the class does not follow only the order of
+  detection; but it is one case, not a frequency.
+
+See notebook [entry 31](quadern/index.html#entrada-31), in Catalan, or its [English text](quadern/resum.en.md#entry-31).
+
 ### What we study now
 
 - **The soup before life:** the synthesis (entry 25) closes the line of planted replicators; the within-world null (entry 26) left the
@@ -502,8 +516,9 @@ See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [Engl
   does separate the order from the material, finds them mixed: 10 of 16 with 16 bytes or more in the dominant group's order, 6 without;
   whether copies of the program or long pieces, not known. A record of copy events (entry 30) follows the heredity itself: by its rule, most
   of the aged soup's extra failed appearances come after another lineage in the same world and descend from it, and counted as new origins
-  (7, 4 and 5) the recount does not show an excess in the aged soup; audit 47 found gaps in the rule, to be corrected and tested before the
-  instrument is used again. Where maturation acts, in general, is still not known. The next step is the owner's choice.
+  (7, 4 and 5) the recount does not show an excess in the aged soup; audit 47 found gaps in the rule, and the corrected rule (entry 31),
+  tested with known answers, changes 3 of 55 classes and leaves that reading as it was (6, 5 and 5). Where maturation acts, in general, is
+  still not known. The next step is the owner's choice, after audit 48.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.

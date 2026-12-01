@@ -956,4 +956,62 @@ as exploratory, and ask for nothing to be computed again or planted. The outputs
 class follows the order of detection (AUD-241); the chain's rule as computed has three gaps (AU2-237, AUD-242 with AU2-239, AU2-238); "is
 made of descendants of lineages already there" and "the recount shows no excess" said too much (AUD-243, AU2-241). Before the instrument is
 used for anything else, a short note corrects the rule and tests it with known answers (both auditors); the next step is the owner's
-choice.
+choice (done: [entry 31](#entry-31)).
+
+<a id="entry-31"></a>
+## Entry 31 · 1 December 2026 · The soup before life, part fourteen: the chain's rule, corrected (exploratory)
+
+Entry 30's rule, which traces back the heredity of the failed appearances, had three gaps found at audit 47: it counted the transfers
+wrongly, did not look at what entered a cell while it stayed heritable, and counted the bytes it did not trace as not heritable. All three
+agreed that a short note should correct it and test it with known answers before the instrument is used again; the owner chose on
+30-11-2026 to run the 55 appearances again with it inside the same note (auditor 2's proposal: which classes change, entry 30's records
+untouched). The note (`fase2/resultats/arrelament/regla-corregida/`) was written before anything was computed on the pilot's branches, with
+everything run before it in `previ/` and the SHA-256 of the code as git keeps it. Nothing is planted and no simulator is touched.
+
+**The corrected rule.** The chain follows the 64 bytes of a heritable state back through the cell's own history (at an interaction the
+partner's bytes leave it, at a mutation the bytes made there), and stops at **an acquisition** (the state before is not heritable) or **a
+renewal** (more than half the bytes followed entered while the cell stayed heritable: a replacement, by identical bytes or not, or a new
+program written in place). There, **every byte is traced back with no limit of transfers**, to a holder that was heritable while it held
+it, to the mutation that made it, or to the window's start in a cell that was not heritable. 32 bytes or more from heritable holders:
+inherited, and the chain moves to the cell that gave most; else **a birth**, by acquisition or by renewal. Every holder is kept, and the
+validator rejects every impossible record the auditors found accepted at audit 47. The list, the replayed world, "heritable", the 32-byte
+threshold, the 64-hop cap, the origin rule, the classes and the recount are entry 30's.
+
+**The checks**, from the note's commit, all pass: the transfers at K and K + 1, an identical replacement, the threshold and a renewal at
+31, 32 and 33 bytes, and auditor 2's cases; auditor 1's test A (a variant beside the replicator: 450 of 450 chains at its planting) and
+test B (the variant written at cells that were or were not heritable just before: every chain at the writing, none at the earlier lineage;
+at the 36 cells with the replicator there, 19 of 19, where entry 30's rule had 13 wrong); and 53 of 53 impossible records rejected. **The
+first two runs did not pass:** the holders were merged by cell, as in entry 30's rule, and one ended up at a point after the step; then an
+effect of that correction. The note says so, with every run.
+
+**How it went.** The short test (entry 30's branch) was valid in 37 minutes, against entry 30's 75. The full run took 16 h 41 min (about
+12.7 h projected), 33 of 33 branches with exit code 0; the records went into git before anything was read. The short test matches the
+full run; the measures and fingerprints are the pilot's; the 25,573 segments run again end in their checkpoints; the 7,795 states of the
+evidence, tested again, are what their kind says. The analysis was kept as it came out, before it was read.
+
+**The appearances:** aged 33 (6 births, 22 earlier lineage, 4 unresolved, 1 mixed); shuffled 14 (5, 8, 1, 0); fresh 8 (5, 1, 2, 0).
+**3 of 55 change, one in each soup:** 7035's (aged), a birth, is now unresolved (three of its four cells pass 64 hops); 7058's second
+(fresh), mixed, is now unresolved; and 7037's (shuffled), an earlier lineage, is now **a birth by renewal**: a cell already heritable, 49
+epochs before the census, into which most of the bytes entered; of its 64 bytes, 22 come from heritable holders, 8 were made by mutations
+and 34 were at the window's start in cells that were not heritable. Entry 30's rule did not look at what entered a heritable cell, and went
+past it. The aged soup's 16 time-rule removals: the 15 decided all descend from the dominant group's lineages detected before them, as in
+entry 30. The births: 16 distinct, 15 by acquisition with no byte from a heritable holder (now with no limit of transfers), and 7037's by
+renewal. Undecided, 8 of 55: each renewal is one more hop, and the chains reach 64 sooner. **The class follows the order of detection in
+almost every case:** where the dominant group had been detected before or at the census, of the 24 decided, 23 are descendants and 1 is
+7037's birth; where no lineage had been detected, the 14 decided are births.
+
+**The recount.** Every failed appearance (for reference): 33, 14 and 8, aged/fresh 4.41 [1.45, 15.15]. **New origins (Ro): 6, 5 and 5,
+1.28 [0.26, 5.45]** (entry 30: 1.50 [0.36, 6.34]); **with the 8 undecided as births (Ro+): 11, 6 and 7, 1.68 [0.54, 6.46]**, entry 30's to
+the last digit (the aged and fresh appearances that change count in Ro+ either way, and the shuffled soup is not in the ratio). Both
+contain 1.
+
+**The reading** (by the rules fixed in the note). The corrected rule gives the known answers. The recount: "not shown". The time rule:
+"mostly descendants of earlier lineages, as the time rule assumed" (15 of 15). Where the dominant group had been detected, 1 birth of 26,
+in the shuffled soup: "the class does not follow only the order of detection". Against entry 30, 3 of 55 classes change, and the recount's
+reading is the same. **Entry 30's reading stands with the corrected rule;** the exception to the order of detection is one appearance, the
+case the corrected rule was made to see. One case is not a frequency: 7037's birth has 22 bytes from heritable holders where 32 would have
+made it inherited, and how often a new program is made inside the dominant group's cells these 55 appearances cannot say. A birth is not a
+replicator from nothing but the first heritable state of material that had not been in a heritable cell since the window's start; the rule
+counts material, not function, and the checks calibrate it on planted genealogies, not on a natural one. The counts are of detected
+appearances, and only the failed ones. Exploratory; where maturation acts, in general, is still not known (AUD-184 = AU2-151). Next: a
+single audit round (audit 48); the next step is the owner's choice.

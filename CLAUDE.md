@@ -535,5 +535,17 @@ Llegeix-los abans de proposar canvis.
           corregeix abans de tornar a fer servir el codi, i el final «llinatge anterior» ha de desar l'estat del portador.
         - **Abans de tornar a fer servir l'instrument,** una nota curta que corregeixi la regla i la provi amb casos de resposta coneguda (tots
           dos auditors), sense cap branca del pilot. El pressupost de qualsevol pas, amb una branca de debò, no amb un món de prova.
+    - **La regla corregida** (01-12-2026, l'entrada 31, exploratori; `fase2/resultats/arrelament/regla-corregida/`, amb `previ/`; els
+      registres de l'entrada 30, intactes): la cadena segueix els 64 bytes per la història de la cel·la i s'atura a una adquisició o a una
+      **renovació** (més de la meitat dels bytes que segueix hi han entrat mentre era hereditària, també amb bytes iguals); cada byte,
+      resseguit sense límit de traspassos, comptant el que el porta a la cel·la; 32 o més de portadors hereditaris, heretada; si no, un
+      naixement, per adquisició o per renovació; cada portador desat. Les proves amb casos coneguts passen totes (les A i B de l'auditor 1, els
+      casos de l'auditor 2, 53 de 53 registres impossibles rebutjats); les dues primeres passades no (declarat). La tirada, 16 h 41 min
+      (`59550278`).
+      - **Canvien 3 classes de 55, i la lectura de l'entrada 30 es manté:** orígens nous 6, 5 i 5, Ro 1,28 [0,26; 5,45], Ro+ 1,68 [0,54;
+        6,46]: «no es mostra»; les 15 decidides de les 16 que treu la regla del temps, llinatge anterior.
+      - **On el grup dominant s'havia detectat, 1 naixement de 26** (el 7037, barrejada, per renovació, amb 22 bytes de portadors
+        hereditaris): «la classe no segueix només l'ordre de detecció», per la regla fixada; **un cas, no una freqüència.**
+      - **El que ve:** l'auditoria 48, una sola ronda; després, el pas següent el tria el responsable.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).
