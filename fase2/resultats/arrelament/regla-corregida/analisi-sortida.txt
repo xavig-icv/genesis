@@ -1,0 +1,107 @@
+The chain's rule, corrected (exploratory). The analysis: fc8a49f1, v16.15.1; the list, SHA-256 8ac1c9aee0ed4856…; the records' commit, 59550278.
+The records: 33 branches, of 59550278, run with v16.15.1; 55 appearances, 137 cells; 101 cells of reference lineages followed; 238 chains; every line the list asks for, once and in order; the seeds, the measures (2087) and the final fingerprints, those of the pilot records; 25573 segments run again, each ending in its checkpoint.
+The evidence: every hop's and birth's states tested again by the census's test (7795 distinct states), each as its kind says (an acquisition: not heritable before; a renewal: heritable before, and more than half the bytes entered), heritable after; every earlier lineage's window found again in the state and the bytes saved.
+
+1. The classes of the failed appearances, the corrected rule (the end of more than half of their cells; else mixed). Chains ending at the birth of a lineage detected before: 3
+   soup       all  birth  earlier lineage  older  unresolved  mixed
+   aged        33      6               22      0           4      1
+   shuffled    14      5                8      0           1      0
+   fresh        8      5                1      0           2      0
+   the time rule's removals: aged 16 (birth 0, earlier lineage 15, older 0, unresolved 1, mixed 0); shuffled 9 (birth 2, earlier lineage 7, older 0, unresolved 0, mixed 0); fresh 4 (birth 1, earlier lineage 1, older 0, unresolved 2, mixed 0)
+   the rest: aged 17 (birth 6, earlier lineage 7, older 0, unresolved 3, mixed 1); shuffled 5 (birth 3, earlier lineage 1, older 0, unresolved 1, mixed 0); fresh 4 (birth 4, earlier lineage 0, older 0, unresolved 0, mixed 0)
+   the steps examined on the chains: acquisition 3842, renewal 1226, birth by acquisition 49, birth by renewal 1
+
+2. Each appearance: its cells' ends (birth: cell@epoch, the step and its kind, the bytes from heritable holders; earlier lineage: the dominant group's (1), another (2), where; the hops), and entry 30's class
+   aged      7014  9000   9000:2    T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 8760 (holder; 1 hop)
+   aged      7014  9000   9000:7    T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 8747 (holder; 2 hops)
+   aged      7016  13250  13250:0   - birth            (entry 30: birth) birth 130133@13200 (interaction, acquisition; H 0, mutated 9, start 55; 50 epochs before, 1 cells away; 21 hops) | birth 130133@13200 (interaction, acquisition; H 0, mutated 9, start 55; 50 epochs before, 6 cells away; 25 hops)
+   aged      7018  14000  14000:0   - birth            (entry 30: birth) birth 52677@13935 (interaction, acquisition; H 0, mutated 13, start 51; 65 epochs before, 8 cells away; 18 hops) | birth 52677@13935 (interaction, acquisition; H 0, mutated 13, start 51; 65 epochs before, 6 cells away; 21 hops) | birth 52677@13935 (interaction, acquisition; H 0, mutated 13, start 51; 65 epochs before, 5 cells away; 20 hops)
+   shuffled  7018  15250  15250:5   T earlier lineage  (entry 30: earlier lineage) earlier lineage by origin, the birth 47710@14971:interaction (25 hops)
+   aged      7025  13750  13750:0   - mixed            (entry 30: mixed) birth 114270@13566 (interaction, acquisition; H 0, mutated 16, start 48; 184 epochs before, 24 cells away; 63 hops) | unresolved, past 64 hops
+   shuffled  7027  10000  10000:3   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9706 (holder; 2 hops)
+   shuffled  7027  10000  10000:8   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9741 (holder; 6 hops)
+   fresh     7027  8750   8750:0    - birth            (entry 30: birth) birth 105110@8652 (interaction, acquisition; H 0, mutated 14, start 50; 98 epochs before, 13 cells away; 21 hops)
+   shuffled  7033  8500   8500:0    T birth            (entry 30: birth) birth 48359@8339 (interaction, acquisition; H 0, mutated 1, start 63; 161 epochs before, 26 cells away; 60 hops) | birth 48359@8339 (interaction, acquisition; H 0, mutated 1, start 63; 161 epochs before, 20 cells away; 62 hops)
+   aged      7035  10500  10500:0   - unresolved       (entry 30: birth) unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | birth 121579@10303 (interaction, acquisition; H 0, mutated 14, start 50; 197 epochs before, 12 cells away; 64 hops)
+   shuffled  7037  11000  11000:1   T birth            (entry 30: earlier lineage) birth 87124@10951 (interaction, renewal; H 22, mutated 8, start 34; 49 epochs before, 10 cells away; 15 hops)
+   shuffled  7041  14000  14000:0   - birth            (entry 30: birth) birth 25747@13932 (interaction, acquisition; H 0, mutated 15, start 49; 68 epochs before, 8 cells away; 20 hops) | birth 25747@13932 (interaction, acquisition; H 0, mutated 15, start 49; 68 epochs before, 7 cells away; 30 hops) | birth 25747@13932 (interaction, acquisition; H 0, mutated 15, start 49; 68 epochs before, 7 cells away; 30 hops) | birth 25747@13932 (interaction, acquisition; H 0, mutated 15, start 49; 68 epochs before, 10 cells away; 28 hops)
+   aged      7046  15750  15750:0   - birth            (entry 30: birth) birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 25 cells away; 39 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 13 cells away; 19 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 16 cells away; 18 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 28 cells away; 32 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 11 cells away; 29 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 14 cells away; 17 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 18 cells away; 29 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 32 cells away; 28 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 31 cells away; 25 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 25 cells away; 32 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 6 cells away; 10 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 19 cells away; 24 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 11 cells away; 21 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 18 cells away; 19 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 24 cells away; 37 hops) | birth 124915@15618 (interaction, acquisition; H 0, mutated 13, start 51; 132 epochs before, 26 cells away; 29 hops)
+   aged      7046  16000  16000:1   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15874 (holder; 1 hop)
+   aged      7046  16000  16000:2   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15813 (holder; 1 hop)
+   aged      7046  16000  16000:3   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15818 (holder; 18 hops)
+   aged      7046  16000  16000:4   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15795 (holder; 1 hop)
+   aged      7046  16000  16000:5   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15818 (holder; 10 hops)
+   aged      7046  16000  16000:6   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15918 (holder; 3 hops)
+   aged      7046  16000  16000:7   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15700 (holder; 1 hop)
+   aged      7048  13500  13500:2   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 13409 (holder; 1 hop)
+   aged      7048  13500  13500:4   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 13339 (holder; 1 hop)
+   shuffled  7048  10000  10000:1   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9956 (holder; 16 hops)
+   shuffled  7049  15750  15750:0   - birth            (entry 30: birth) birth 101081@15577 (interaction, acquisition; H 0, mutated 17, start 47; 173 epochs before, 7 cells away; 15 hops)
+   shuffled  7049  16000  16000:1   - earlier lineage  (entry 30: earlier lineage) earlier lineage 2 at 15954 (holder; 6 hops)
+   fresh     7050  10000  10000:0   - birth            (entry 30: birth) birth 94752@9894 (interaction, acquisition; H 0, mutated 9, start 55; 106 epochs before, 11 cells away; 28 hops)
+   aged      7052  10000  10000:10  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9600 (holder; 1 hop)
+   aged      7052  10000  10000:11  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9702 (holder; 7 hops)
+   aged      7052  10000  10000:12  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9822 (holder; 5 hops)
+   aged      7052  10000  10000:14  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9829 (holder; 4 hops)
+   aged      7052  10000  10000:15  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9977 (holder; 1 hop)
+   aged      7052  10000  10000:17  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9858 (holder; 9 hops)
+   aged      7052  10000  10000:21  T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 9879 (holder; 1 hop)
+   shuffled  7052  14250  14250:3   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 14227 (holder; 1 hop)
+   aged      7054  14000  14000:2   T unresolved       (entry 30: unresolved) unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   fresh     7054  13500  13500:1   T earlier lineage  (entry 30: earlier lineage) earlier lineage by origin, the birth 115634@13327:interaction (13 hops) | earlier lineage by origin, the birth 115634@13327:interaction (20 hops)
+   fresh     7058  14250  14250:0   T birth            (entry 30: birth) birth 14832@14116 (interaction, acquisition; H 0, mutated 8, start 56; 134 epochs before, 20 cells away; 53 hops)
+   fresh     7058  14750  14750:1   T unresolved       (entry 30: mixed) earlier lineage 2 at 14528 (holder; 64 hops) | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7059  13250  13250:3   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 13189 (holder; 6 hops)
+   aged      7059  13250  13250:4   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 13101 (holder; 21 hops) | earlier lineage 1 at 13101 (holder; 10 hops)
+   aged      7059  13250  13250:5   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 13031 (holder; 2 hops)
+   aged      7061  11250  11250:0   - unresolved       (entry 30: unresolved) unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7061  12500  12500:1   - unresolved       (entry 30: unresolved) unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   fresh     7062  16000  16000:0   - birth            (entry 30: birth) birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 30 cells away; 30 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 40 cells away; 41 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 21 cells away; 30 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 35 cells away; 37 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 38 cells away; 37 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 39 cells away; 39 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 32 cells away; 39 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 37 cells away; 37 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 16 cells away; 25 hops) | birth 64293@15738 (interaction, acquisition; H 0, mutated 8, start 56; 262 epochs before, 25 cells away; 33 hops)
+   fresh     7065  12750  12750:0   - birth            (entry 30: birth) birth 5056@12626 (interaction, acquisition; H 0, mutated 19, start 45; 124 epochs before, 22 cells away; 46 hops) | birth 5056@12626 (interaction, acquisition; H 0, mutated 19, start 45; 124 epochs before, 22 cells away; 46 hops)
+   shuffled  7066  15250  15250:1   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 15196 (holder; 15 hops) | earlier lineage 1 at 15196 (holder; 16 hops) | earlier lineage 1 at 15196 (holder; 15 hops) | earlier lineage 1 at 15196 (holder; 15 hops)
+   aged      7067  8750   8750:0    - birth            (entry 30: birth) birth 47508@8676 (interaction, acquisition; H 0, mutated 6, start 58; 74 epochs before, 8 cells away; 22 hops)
+   aged      7067  12500  12500:1   - birth            (entry 30: birth) birth 57221@12326 (interaction, acquisition; H 0, mutated 14, start 50; 174 epochs before, 6 cells away; 55 hops)
+   shuffled  7067  14750  14750:5   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 14489 (holder; 9 hops)
+   shuffled  7068  8500   8500:0    - birth            (entry 30: birth) birth 88290@8488 (interaction, acquisition; H 0, mutated 9, start 55; 12 epochs before, 4 cells away; 3 hops)
+   fresh     7068  13750  13750:1   T unresolved       (entry 30: unresolved) unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7074  13250  13250:1   T earlier lineage  (entry 30: earlier lineage) earlier lineage 1 at 13214 (holder; 13 hops) | earlier lineage 1 at 13214 (holder; 15 hops)
+   shuffled  7075  12500  12500:0   - unresolved       (entry 30: unresolved) unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops | unresolved, past 64 hops
+   aged      7076  15000  15000:0   - birth            (entry 30: birth) birth 72389@14980 (interaction, acquisition; H 0, mutated 27, start 37; 20 epochs before, 1 cells away; 3 hops)
+
+3. Against entry 30's classes (its records, read as they are): old class -> new class
+   aged      earlier lineage -> earlier lineage: 22; birth -> birth: 6; unresolved -> unresolved: 3; mixed -> mixed: 1; birth -> unresolved: 1
+   shuffled  earlier lineage -> earlier lineage: 8; birth -> birth: 4; earlier lineage -> birth: 1; unresolved -> unresolved: 1
+   fresh     birth -> birth: 5; earlier lineage -> earlier lineage: 1; mixed -> unresolved: 1; unresolved -> unresolved: 1
+   changed: 3 of 55 (aged 1, shuffled 1, fresh 1): 7035 aged 10500:0, 7037 shuffled 11000:1, 7058 fresh 14750:1
+
+4. The class against what the tracking had detected in the branch before the census (or at it, the dominant group)
+   A the dominant group's lineages before      23 (aged 16, shuffled 7, fresh 0): birth 1, earlier lineage 21, not decided 1; entry 30: birth 0, earlier lineage 22
+   B the dominant group, at the same census     3 (aged 0, shuffled 1, fresh 2): birth 0, earlier lineage 2, not decided 1; entry 30: birth 0, earlier lineage 2
+   C only other lineages before                11 (aged 9, shuffled 1, fresh 1): birth 1, earlier lineage 8, not decided 2; entry 30: birth 1, earlier lineage 8
+   D no lineage before nor at the census       18 (aged 8, shuffled 5, fresh 5): birth 14, earlier lineage 0, not decided 4; entry 30: birth 15, earlier lineage 0
+
+5. The recount (per 1,000 world-epochs; aged / shuffled / fresh, and aged/fresh with the world as the unit; two ways of counting the detected appearances, never a ratio of every birth in the soup nor the ends of a range)
+   R0, every failed appearance (for reference)                                33, 14, 8    4.41 [1.45; 15.15], above 1
+   Ro, the distinct births of the appearances classed birth (the corrected rule) 6, 5, 5      1.28 [0.26; 5.45], contains 1
+   Ro+, Ro with the appearances not decided as births (the corrected rule)    11, 6, 7     1.68 [0.54; 6.46], contains 1
+   the sensitivity (within 2 transfers): Ro                                   6, 5, 5      1.28 [0.26; 5.45], contains 1
+   the sensitivity (within 2 transfers): Ro+                                  11, 6, 7     1.68 [0.54; 6.46], contains 1
+   entry 30, for reference: Ro                                                7, 4, 5      1.50 [0.36; 6.34], contains 1
+   entry 30, for reference: Ro+                                               11, 5, 7     1.68 [0.54; 6.46], contains 1
+
+6. The sensitivity's classes (along the same chains, counting only bytes that reach a heritable holder within 2 transfers between cells, the entry included; not read)
+   soup       all  birth  earlier lineage  older  unresolved  mixed
+   aged        33      6               22      0           4      1
+   shuffled    14      5                8      0           1      0
+   fresh        8      5                1      0           2      0
+
+7. The reference lineages (their cells at the first census, followed one after another until one reaches a birth or an earlier lineage)
+   69 lineages (per census): their birth known 29; an earlier lineage 37; neither (every cell older or unresolved) 3; cells followed 101
+
+8. The reading (by the rules fixed in the note)
+   The recount: not shown: both intervals contain 1 or cannot be computed (8 of 55 not decided).
+   The aged soup's time-rule removals: 16, decided 15: earlier lineage 15, birth 0: mostly descendants of earlier lineages, as the time rule assumed.
+   Where the dominant group had been detected (before or at the census): the corrected rule finds births, 1 of 26 (aged 0, shuffled 1, fresh 0): the class does not follow only the order of detection.
+   Against entry 30: 3 of 55 classes change; the recount's reading is the same as entry 30's.
+
+(312518 s of computation in all, 536078 heritability tests; at most 904 MB)
