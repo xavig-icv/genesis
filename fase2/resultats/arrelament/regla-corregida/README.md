@@ -176,8 +176,11 @@ cells every 250 epochs), not the rate of births in the soup, and only the failed
 - **The full run** from `59550278`, launched from the app on 30-11-2026 at 17.21, 6 at a time at low priority, ended on 01-12-2026 at
   10.03: 16 h 41 min, 33 of 33 with exit code 0 and the final line, the consoles empty, no relaunch (`llanca.log`, `consola/`). **The
   projection** from the short test was about 12.7 hours (2,224 / 4,524 of entry 30's 25 h 50 min); the run took a third longer, within the
-  two days. 312,518 s of computation in all, 25,573 segments run again (entry 30: 38,909), at most 904 MB. The records (832 KB) went into
-  git before anything was read (`29be001`).
+  two days. One branch does not make a good projection (auditor 1, audit 48): branch by branch the corrected rule took 0.30 to 3.01 times
+  entry 30's time (7014, 0.58: among those that got cheaper the most), and the wall clock cannot go below the longest branch's
+  (`7062-reinit-natural`, about 12 hours with either rule). 312,518 s of computation in all, 25,573 segments run again (entry 30: 38,909).
+  "At most 904 MB" is the memory measured after each census's chains, once the history is cleared, not the peak: 7037, alone, reached
+  3.3 GB while making its chains (auditor 1). The records (832 KB) went into git before anything was read (`29be001`).
 - **The short test against the full run's record of the same branch** (`../esdeveniments/compara.mjs`, as it is): the same but for the
   commit, the Node version, the seconds and the memory, exit code 0 (`prova/comparacio.txt`).
 - **`analisi.mjs --code 59550278 --check`** (11.27.12 to 11.27.34): every record valid, exit code 0, stderr empty; the 2,087 measures and the
@@ -203,7 +206,12 @@ cells every 250 epochs), not the rate of births in the soup, and only the failed
     15 hops, reaches a cell (87,124, at epoch 10,951, 49 epochs before the census, 10 cells away) that was already heritable and in which
     more than half the bytes followed entered while it stayed so; of that state's 64 bytes, 22 reach heritable holders, 8 were made by
     mutations and 34 reach the window's start in cells that were not heritable. Entry 30's rule did not look at what entered a heritable cell
-    (AUD-242), and went past it.
+    (AUD-242), and went past it. **A posteriori** (auditor 1, audit 48; AUD-245): the heredity of that state is in the 22 bytes the cell
+    already had, not in the 42 that entered. With the 42 replaced by inert random bytes it is heritable 200 times of 200; with the 22
+    replaced, 0 of 200. The note's own rule, from the cell's state before the renewal (heritable), reaches the dominant group's lineages at the
+    first step back. The 22 are positions 0 to 10, as they were, and their mirror at 11 to 21, written at that step from the cell's own
+    bytes (before it, an imperfect mirror at 24 to 34, 9 of 11 the same; Claude's check at audit 48). Material the cell had, and a new
+    payload: not a new program made from material that had not been heritable.
   - **7058's second, fresh** (14,750): mixed in entry 30 (two earlier lineage, two unresolved), **unresolved** now: one cell ends at an
     earlier lineage at the 64th hop, three go past 64 hops.
 - **The time rule's removals:** aged 16 (15 earlier lineage, 1 unresolved: entry 30's); shuffled 9 (7 earlier lineage, 2 births: 7033's,
@@ -248,6 +256,9 @@ world, and the shuffled soup is not in the ratio.
 | only other lineages | 11 (aged 9, shuffled 1, fresh 1) | 1 (1) | 8 (8) | 2 |
 | no lineage | 18 (aged 8, shuffled 5, fresh 5) | 14 (15) | 0 (0) | 4 |
 
+By heredity (auditor 1's functional test, a posteriori, above), 7037's appearance is an earlier lineage: in the first row, 0 births, 22
+earlier lineage and 1 not decided, as in entry 30.
+
 ## The reading (by the rules fixed in the note)
 
 1. **The corrected rule gives the known answers** (question 1): every check of `prova.mjs`, from the note's commit, auditor 1's A and B and
@@ -259,25 +270,58 @@ world, and the shuffled soup is not in the ratio.
    all earlier lineage, with the corrected rule too.
 4. **Where the dominant group had been detected** (before or at the census): **"the class does not follow only the order of detection"**,
    by the rule fixed in the note: **1 birth of 26, in the shuffled soup** (7037's, by renewal), none in the aged soup nor the fresh one.
+   That birth keeps the cell's inherited core (auditor 1, audit 48, a posteriori: 200 of 200 with the bytes that entered replaced, 0 of 200
+   with the inherited ones), which the same rule takes to the dominant group: **by heredity there is no birth where the dominant group had
+   been detected** (0 of 26), as in entry 30 (AUD-245).
 5. **Against entry 30:** 3 of 55 classes change (one in each soup), and the recount's reading is entry 30's.
 
 **Together:** entry 30's reading stands with the corrected rule. The gaps found at audit 47 change three appearances, and the recount, the
-time rule and the comparison of soups say what they said. The exception to the order of detection is one appearance, and it is the case the
-corrected rule was made to see (a new program inside a cell that was already heritable): of the chains' ends, one birth by renewal against
-49 by acquisition.
+time rule and the comparison of soups say what they said. The one exception to the order of detection comes from the threshold of 32
+bytes, not from a new program: the cell kept the material that carries its heredity and took a new payload (auditor 1, audit 48, a
+posteriori). The rule counts material, and heredity sits in about 10 bytes (below).
 
 ### What it does not say
 
-- **One case is not a frequency.** 7037's birth by renewal makes the reading's fourth rule say "not only the order of detection", but it is
-  one appearance of 26, with 22 bytes from heritable holders where 32 would have made it inherited. Where the dominant group had been
-  detected, the other 23 decided are earlier lineage; where no lineage had been, the 14 decided are births. The class still follows the
-  order of detection in almost every case. How often a new program is made inside the dominant group's cells, these 55 appearances cannot
-  say.
+- **The rule counts material, and heredity sits in about 10 bytes** (AUD-245, auditor 1, audit 48). At each acquisition and renewal it
+  says inherited if 32 bytes or more reach heritable holders. But the Phase 1 replicator of the tests is heritable with 9 positions (199
+  of 200 with the other 55 random, inert bytes), and 7037's with 10 (193 of 200). So the rule errs both ways, in known-answer cases built
+  with the note's own `chain()` and census test (auditor 1, `prova-a1`):
+  - a new payload in a heritable cell, its core kept, comes out a birth by renewal;
+  - a core alone, received from a heritable partner, comes out a birth by acquisition;
+  - a new core with an inherited payload comes out inherited;
+  - and the note's own case "e" (33 identical bytes from a partner that is not heritable), where the program does not change at all, comes
+    out a birth by renewal. A renewal is "more than half the bytes followed entered while the cell stayed heritable", not a new program.
+
+  In the data: **7037's birth by renewal is the first kind** (above). **The 15 births by acquisition are untouched:** no byte of theirs, the
+  core included, comes from a heritable holder. **The inverse** is possible only where enough bytes from cells that were not heritable enter
+  to carry a core, at 149 of the appearances' 5,068 hops (16 of the 300 on chains that end at an earlier lineage); the records cannot say
+  whether it happened, since they keep how many bytes each holder gave, not which positions. Where the dominant group had been detected,
+  the other 23 decided are earlier lineage, and where no lineage had been, the 14 decided are births: by heredity, the class follows the
+  order of detection.
+- **"Earlier lineage" is a window in the holder's whole state** (AU2-244, auditor 2). Each of the 35 chains of the appearances that end at
+  an earlier lineage ends at a holder, none inside a walk (Claude's check at audit 48). The window is looked for in the holder's 64 bytes,
+  not only in those it gave: in a synthetic case (auditor 2) the chain ends at an earlier lineage on a window the cell never received. So it
+  says "the holder's state carries a window of a lineage detected before", not "the window was passed on"; the records do not keep which
+  positions each holder gave.
+- **One path, the largest donor's** (AU2-245, auditor 2; auditor 1's N-1). At 3,650 of the 8,803 hops more than one cell gave bytes, and at
+  17 (10 on the appearances' chains) the cell the chain moved to gave fewer than 32. Four of the appearances' earlier-lineage ends are at a
+  holder that gave 21 to 27 of the last hop's bytes, H 63 or 64 shared among 5 to 9 cells (7014 `9000:7`, 7048 shuffled `10000:1`, 7052
+  `10000:11`, 7058 fresh `14750:1`). It is the dominant donor's path, not a genealogy with several parents.
 - **A birth is not a replicator from nothing,** as the note says: the first heritable state of material that had not been in a heritable cell
   since the window's start. 7037's renewal assembled 22 bytes from heritable holders, 8 made by mutations and 34 that were at the window's
   start in cells that were not heritable, in a cell that was already heritable: the rule counts material, not function.
+- **'+' and '-' are not looked at in a heritable cell** (auditor 1's N-2): a byte they change stays the cell's own, so a new program written
+  in a heritable cell by '+' and '-' alone makes no renewal.
 - **The not decided grow with the rule:** each renewal is a hop, and two appearances that entry 30 decided (in part) go past 64 hops now.
-  Following them further would take more hops; Ro+ counts them as births, and its interval still contains 1.
+  Deciding them would take about 450 hops, to the window's start (auditor 1); a bounded sensitivity at 64, 128 and 256 hops, with its cost
+  measured first, is auditor 2's proposal for a later use that needs them (AU2-248). Ro+ counts them as births, and its interval still
+  contains 1.
+- **The validator** rejects the 19 cases of audit 47, but accepts others that are not in the data (AUD-247 = AU2-246: auditor 1, 9, the
+  renewal's own holder, the points, the transfers and distances, and the holding partner's state; auditor 2, 5, a partner that is the cell
+  itself or outside the world, `maxHops` against the counts, and a missing Node version; and the order of the sources is not checked), and
+  the tests' synthetic valid record carries one (a birth by renewal with 40 bytes entered and H 3). The analysis would print "contains 1"
+  for an interval wholly below 1 (AU2-249; not in these results). Open, like the earlier notes' validators: fixed before this code is used
+  again.
 - **The counts are of detected appearances** (an inert census of 4,096 cells every 250 epochs), and only the failed ones: not the rate of
   births in the soup.
 - **"Earlier lineage"** is descent through heritable cells by this rule, or a window's match, not that the program is the lineage's.
@@ -302,3 +346,36 @@ branch run:
 
 After the note, the planned steps, each once: `prova-sortida.txt`, the short test, the full run, the comparison, `--check` and the
 analysis. None of them failed, was repeated or was discarded. Nothing was run outside the planned steps after the note.
+
+**A module missing from the registry** (AUD-246, auditor 1, audit 48): `previ/registre.txt` does not list `../esdeveniments/cadena.mjs`,
+which `cadena2.mjs` re-exports (the census's test, the records' history, an appearance's class and the origin rule): `previ/moduls.mjs`
+follows `import … from`, not `export … from`. The file has not changed since entry 30's run (`48a0cff`), and it is the only one missing.
+Later notes follow the re-exports too. The two changes of the rule before the note were made so that two given checks passed (auditor 1's B
+and a case of §2): what has to be done before computing, but those checks are no longer a blind validation of the rule.
+
+## Corrections after audit 48 (1 December 2026)
+
+Both auditors reproduced the note and accept it as exploratory; neither asks for anything to be computed again or planted, and for both the
+instrument is not ready for a confirmatory series. Auditor 1 ran `prova.mjs`, the check and the analysis again (the same but for the
+commit), re-ran two branches with `cadenes.mjs` (`7037` and `7035`, two of the three that change class: the records are the note's), read
+the records with code of their own (the 55 classes, the 3 changes and the recount, the same), looked at 7037's birth closely (a functional
+test of each part of the state, and the note's rule from the state before the renewal), and added known-answer tests the note did not have.
+Auditor 2 checked both zips, ran the check and the analysis (106 of 106 lines), sections 1, 2 and 4 of `prova.mjs`, recounted the classes
+in Python, checked the geometry of the 8,884 interactions, and ran counterexamples with the note's functions. Claude ran every script of
+both again from a clean clone (the same) and checked where the chains' earlier-lineage ends are and where 7037's mirror comes from. **The
+outputs do not change.** The text of "How it went", "What came out", "The reading", "What it does not say" and "Everything tried" is the
+corrected one; what the note fixed before computing (the title, "Where it comes from", "The question", "What changes, and what stays", "The
+instrument's checks", "The run", "What would change my mind" and "What it is not") is as it was, and is read with what follows.
+- **The rule counts material, and heredity sits in about 10 bytes** (AUD-245; AU2-247 for 7037): in "What came out", "The reading" and
+  "What it does not say". "A birth by renewal: a new program made inside a cell that was already heritable" ("The chain") said more than the
+  rule does: a renewal is more than half the bytes entering while the cell stays heritable, and 7037's keeps the core it had. The fourth
+  reading, by the rule fixed in the note, is still "1 birth of 26"; by heredity (a posteriori), 0 of 26, as in entry 30. The recount does not
+  depend on it: the shuffled soup is not in the ratio.
+- **The window at the holder, and the largest donor's path** (AU2-244, AU2-245, auditor 1's N-1): in "What it does not say".
+- **The validator, and the interval's wording** (AUD-247 = AU2-246, AU2-249): open, like AU2-205, AU2-216, AU2-219, AU2-223, AUD-234 =
+  AU2-229, AUD-239 = AU2-235 and AUD-244 = AU2-242 (closed for the 19 cases of audit 47, open as a class); fixed, each with an impossible
+  case, before this code is used again.
+- **The cap of 64 hops** (AU2-248) and **'+' and '-' in a heritable cell** (N-2): in "What it does not say".
+- **The budget and the memory** (auditor 1's N-4; auditor 2): in "How it went". A later run projects from its longest branches, and
+  measures the peak memory while the chains are made.
+- **The module missing from the registry** (AUD-246): in "Everything tried".

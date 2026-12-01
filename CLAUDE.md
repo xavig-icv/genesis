@@ -545,7 +545,25 @@ Llegeix-los abans de proposar canvis.
       - **Canvien 3 classes de 55, i la lectura de l'entrada 30 es manté:** orígens nous 6, 5 i 5, Ro 1,28 [0,26; 5,45], Ro+ 1,68 [0,54;
         6,46]: «no es mostra»; les 15 decidides de les 16 que treu la regla del temps, llinatge anterior.
       - **On el grup dominant s'havia detectat, 1 naixement de 26** (el 7037, barrejada, per renovació, amb 22 bytes de portadors
-        hereditaris): «la classe no segueix només l'ordre de detecció», per la regla fixada; **un cas, no una freqüència.**
-      - **El que ve:** l'auditoria 48, una sola ronda; després, el pas següent el tria el responsable.
+        hereditaris): «la classe no segueix només l'ordre de detecció», per la regla fixada. **Per l'herència, cap** (l'auditoria 48, a
+        sota): mai «un programa nou fet dins d'una cel·la hereditària», ni «un cas, no una freqüència».
+      - **L'auditoria 48** (01-12-2026; tots dos l'accepten com a exploratòria, cap càlcul nou; les correccions, de lectura; per a tots dos,
+        l'instrument encara no és a punt per a una sèrie confirmatòria):
+        - **La regla compta material, i l'herència és en uns 10 bytes** (AUD-245; l'AU2-247): el llindar de 32 bytes de 64 no és d'herència
+          (el replicador de la Fase 1, 9 posicions; el del 7037, 10), i s'equivoca en tots dos sentits. **El naixement del 7037 conserva els
+          bytes que porten l'herència de la cel·la** (200 de 200 amb els 42 que hi entren canviats; 0 de 200 amb els 22 heretats), i la mateixa
+          regla, des de l'estat d'abans, arriba al grup dominant: «per la regla fixada, 1 de 26; per l'herència, a posteriori, cap». Els 15
+          naixements per adquisició, intactes; el recompte no hi depèn. **Una renovació** és «més de la meitat dels bytes hi entren mentre és
+          hereditària», no un programa nou.
+        - **«Llinatge anterior» és una finestra a l'estat sencer del portador** (AU2-244; els 35 finals de les aparicions, tots al portador),
+          no «la finestra s'ha transmès»; **la cadena segueix el donant principal** (AU2-245), no una genealogia amb diversos pares.
+        - **El validador** accepta registres impossibles que no són a les dades (AUD-247 = AU2-246), i el text d'un interval per sota d'1
+          diria «contains 1» (AU2-249): obertes, com les de les notes d'abans; es corregeixen abans de tornar a fer servir el codi. El límit de
+          64 salts (AU2-248), als límits. Al registre de `previ/` hi faltava un mòdul reexportat (AUD-246): les notes que vinguin segueixen
+          també els `export … from`.
+        - **El que ve, que tria el responsable:** l'auditor 1, una nota curta que decideixi a cada pas per l'herència (la prova del cens amb
+          els bytes de cada origen sols), provada amb els seus casos, i després el registre de totes les adquisicions d'una finestra;
+          l'auditor 2, tancar l'instrument (el validador, les finestres als bytes donats, diversos donants), els casos informatius i un registre
+          prospectiu de totes les adquisicions de l'herència. Cap sèrie confirmatòria encara.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).

@@ -994,11 +994,14 @@ evidence, tested again, are what their kind says. The analysis was kept as it ca
 (fresh), mixed, is now unresolved; and 7037's (shuffled), an earlier lineage, is now **a birth by renewal**: a cell already heritable, 49
 epochs before the census, into which most of the bytes entered; of its 64 bytes, 22 come from heritable holders, 8 were made by mutations
 and 34 were at the window's start in cells that were not heritable. Entry 30's rule did not look at what entered a heritable cell, and went
-past it. The aged soup's 16 time-rule removals: the 15 decided all descend from the dominant group's lineages detected before them, as in
-entry 30. The births: 16 distinct, 15 by acquisition with no byte from a heritable holder (now with no limit of transfers), and 7037's by
-renewal. Undecided, 8 of 55: each renewal is one more hop, and the chains reach 64 sooner. **The class follows the order of detection in
-almost every case:** where the dominant group had been detected before or at the census, of the 24 decided, 23 are descendants and 1 is
-7037's birth; where no lineage had been detected, the 14 decided are births.
+past it. **A posteriori** (auditor 1, audit 48), that state's heredity is in the 22 bytes the cell already had: with the 42 that entered
+replaced by inert random bytes it is heritable 200 times of 200, with the 22 replaced 0 of 200; and the same rule, from the state before
+the renewal, reaches the dominant group at the first step back. It is the material the cell had, with a new payload: not a new program. The
+aged soup's 16 time-rule removals: the 15 decided all descend from the dominant group's lineages detected before them, as in entry 30. The
+births: 16 distinct, 15 by acquisition with no byte from a heritable holder (now with no limit of transfers), and 7037's by renewal.
+Undecided, 8 of 55: each renewal is one more hop, and the chains reach 64 sooner. **The class follows the order of detection:** where the
+dominant group had been detected before or at the census, of the 24 decided, 23 are descendants by the rule and 1 is 7037's birth, which by
+heredity is one too; where no lineage had been detected, the 14 decided are births.
 
 **The recount.** Every failed appearance (for reference): 33, 14 and 8, aged/fresh 4.41 [1.45, 15.15]. **New origins (Ro): 6, 5 and 5,
 1.28 [0.26, 5.45]** (entry 30: 1.50 [0.36, 6.34]); **with the 8 undecided as births (Ro+): 11, 6 and 7, 1.68 [0.54, 6.46]**, entry 30's to
@@ -1007,11 +1010,23 @@ contain 1.
 
 **The reading** (by the rules fixed in the note). The corrected rule gives the known answers. The recount: "not shown". The time rule:
 "mostly descendants of earlier lineages, as the time rule assumed" (15 of 15). Where the dominant group had been detected, 1 birth of 26,
-in the shuffled soup: "the class does not follow only the order of detection". Against entry 30, 3 of 55 classes change, and the recount's
-reading is the same. **Entry 30's reading stands with the corrected rule;** the exception to the order of detection is one appearance, the
-case the corrected rule was made to see. One case is not a frequency: 7037's birth has 22 bytes from heritable holders where 32 would have
-made it inherited, and how often a new program is made inside the dominant group's cells these 55 appearances cannot say. A birth is not a
-replicator from nothing but the first heritable state of material that had not been in a heritable cell since the window's start; the rule
-counts material, not function, and the checks calibrate it on planted genealogies, not on a natural one. The counts are of detected
-appearances, and only the failed ones. Exploratory; where maturation acts, in general, is still not known (AUD-184 = AU2-151). Next: a
-single audit round (audit 48); the next step is the owner's choice.
+in the shuffled soup: "the class does not follow only the order of detection" (by heredity, a posteriori, none). Against entry 30, 3 of 55
+classes change, and the recount's reading is the same. **Entry 30's reading stands with the corrected rule;** the one exception to the order
+of detection comes from the threshold of 32 bytes, not from a new program. **The rule counts material, and heredity sits in about 10
+bytes** (auditor 1, audit 48): the Phase 1 replicator of the checks is heritable with 9 positions, 7037's with 10, so the threshold of 32
+bytes of 64 errs both ways (a new payload in an old replicator comes out a birth by renewal, a core alone received from a heritable partner a
+birth by acquisition, a new core with an inherited payload inherited). The 15 births by acquisition are untouched (no byte of theirs from a
+heritable holder); the inverse, the records cannot tell. "Earlier lineage" is a window in the holder's whole state, not in the bytes it gave,
+and the chain follows the largest donor's path, not a genealogy with several parents (auditor 2). A birth is not a replicator from nothing
+but the first heritable state of material that had not been in a heritable cell since the window's start, and the checks calibrate the rule
+on planted genealogies, not on a natural one. The counts are of detected appearances, and only the failed ones. Exploratory; where
+maturation acts, in general, is still not known (AUD-184 = AU2-151).
+
+**Audit 48** (1 December 2026): both auditors reproduce the note and accept it as exploratory; neither asks for anything to be computed
+again or planted, and for both the instrument is not ready for a confirmatory series. The text above is the corrected one: it said that
+7037's birth was "a new program made inside a cell that was already heritable, the case entry 30's rule could not see" and that "one case is
+not a frequency", which said too much and too little (AUD-245; AU2-247). By the rule fixed in the note it is still 1 birth of 26; by heredity,
+none, as in entry 30; the recount does not depend on it. The validator accepts impossible records that are not in the data (AUD-247 =
+AU2-246), and an interval wholly below 1 would be printed "contains 1" (AU2-249): open, fixed before this code is used again. The instrument
+is fixed before it is used again (the auditors' proposals: the decision at each step by heredity, not by material; the window looked for in
+the bytes given; the validators). The next step is the owner's choice.

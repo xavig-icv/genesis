@@ -496,14 +496,17 @@ See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [Engl
 ### The chain's rule, corrected (exploratory)
 
 The short note audit 47 asked for: the chain's rule corrected (every byte traced back with no limit of transfers, the transfer into the
-cell counted, and what enters a cell while it stays heritable looked at, so a new program made inside a heritable cell is a birth by
-renewal), tested first with known answers, both auditors' tests included, and the 55 failed appearances run again with it:
+cell counted, and what enters a cell while it stays heritable looked at: a renewal), tested first with known answers, both auditors'
+tests included, and the 55 failed appearances run again with it:
 - **3 of 55 classes change, one in each soup,** and entry 30's reading stands: the aged soup's 15 decided time-rule removals descend from
   earlier lineages; counted as new origins, 6, 5 and 5, aged/fresh 1.28 [0.26, 5.45], and 1.68 [0.54, 6.46] with the 8 undecided as births:
   **the recount does not show an excess of new origins.**
-- **One birth where the dominant group had been detected** (1 of 26, in the shuffled soup): a new program made inside a cell that was
-  already heritable, the case entry 30's rule could not see. By the rule fixed in the note, the class does not follow only the order of
-  detection; but it is one case, not a frequency.
+- **By the rule fixed in the note, one birth where the dominant group had been detected** (1 of 26, in the shuffled soup, by renewal).
+  Audit 48 found that the rule counts material (32 bytes of 64) while these replicators' heredity sits in about 10 bytes, and that this
+  birth keeps the bytes that carry its cell's heredity, with a new payload: by heredity, none, as in entry 30, and the class follows the
+  order of detection. The recount does not depend on it. The instrument is fixed before it is used again (the auditors' proposals: the
+  decision by heredity, not by material; the windows looked for in the bytes given; the validators), and no confirmatory series with it
+  yet (both auditors).
 
 See notebook [entry 31](quadern/index.html#entrada-31), in Catalan, or its [English text](quadern/resum.en.md#entry-31).
 

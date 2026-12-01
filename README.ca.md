@@ -498,15 +498,17 @@ Vegeu l'[entrada 30](quadern/index.html#entrada-30).
 ### La regla de la cadena, corregida (exploratori)
 
 La nota curta que demanava l'auditoria 47: la regla de la cadena corregida (cada byte resseguit enrere sense límit de traspassos, comptant
-el que el porta a la cel·la, i mirant el que entra en una cel·la mentre continua sent hereditària, de manera que un programa nou fet dins
-d'una cel·la hereditària és un naixement per renovació), provada primer amb casos de resposta coneguda, també els dels dos auditors, i les
-55 aparicions fallides tornades a fer amb ella:
+el que el porta a la cel·la, i mirant el que entra en una cel·la mentre continua sent hereditària: una renovació), provada primer amb casos
+de resposta coneguda, també els dels dos auditors, i les 55 aparicions fallides tornades a fer amb ella:
 - **Canvien 3 classes de 55, una a cada sopa,** i la lectura de l'entrada 30 es manté: les 15 decidides de les que treu la regla del temps a
   la sopa vella descendeixen de llinatges anteriors; comptades com a orígens nous, 6, 5 i 5, la vella amb la nova 1,28 [0,26; 5,45], i 1,68
   [0,54; 6,46] amb les 8 sense decidir com a naixements: **el recompte no mostra un excés d'orígens nous.**
-- **Un naixement on el grup dominant ja s'havia detectat** (1 de 26, a la sopa barrejada): un programa nou fet dins d'una cel·la que ja era
-  hereditària, el cas que la regla de l'entrada 30 no podia veure. Per la regla fixada a la nota, la classe no segueix només l'ordre de
-  detecció; però és un cas, no una freqüència.
+- **Per la regla fixada a la nota, un naixement on el grup dominant ja s'havia detectat** (1 de 26, a la sopa barrejada, per renovació).
+  L'auditoria 48 va trobar que la regla compta material (32 bytes de 64) mentre que l'herència d'aquests replicadors és en uns 10 bytes, i
+  que aquest naixement conserva els bytes que porten l'herència de la seva cel·la, amb una càrrega nova: per l'herència, cap, com a
+  l'entrada 30, i la classe segueix l'ordre de detecció. El recompte no hi depèn. L'instrument es corregeix abans de tornar-lo a fer servir
+  (les propostes dels auditors: la decisió per l'herència, no pel material; les finestres buscades als bytes que s'han donat; els
+  validadors), i encara cap sèrie confirmatòria amb ell (tots dos auditors).
 
 Vegeu l'[entrada 31](quadern/index.html#entrada-31).
 
