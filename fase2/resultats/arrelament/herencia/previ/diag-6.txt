@@ -1,0 +1,30 @@
+
+a (one planting, no mutations)
+   cell 339: assembled by renewal at 339@97 (mutation), entered 0, followed 7f7fb7f77ef10000, own ffffffffffffffff (the bytes followed still its own: 0 of 17); 1 hops
+      hop 1 (acquisition@102 -> 339@97M): 48 bytes given; received: 16 of 16; at the holder: 0 of 17 (do not carry); positions moved; the holder heritable? true
+      holder hops whose bytes given do not carry at the holder: 1 of 1
+   8 s
+
+h (one planting, mutations 0.0005)
+   cell 2561: assembled by renewal at 2077@63 (mutation), entered 0, followed 002edfff9e7ffe40, own ffffffffffffffff (the bytes followed still its own: 2 of 19); 33 hops
+      hop 33 (acquisition@63 -> 2077@63M): 39 bytes given; received: 16 of 16; at the holder: 2 of 19 (do not carry); positions moved; the holder heritable? true
+      holder hops whose bytes given do not carry at the holder: 1 of 33
+   cell 2944: assembled by renewal at 2077@63 (mutation), entered 0, followed 002e5fff9f7ffe40, own ffffffffffffffff (the bytes followed still its own: 0 of 17); 28 hops
+      hop 28 (acquisition@63 -> 2077@63M): 39 bytes given; received: 16 of 16; at the holder: 0 of 17 (do not carry); positions moved; the holder heritable? true
+      holder hops whose bytes given do not carry at the holder: 1 of 28
+   20 s
+
+B, the variant, the control (36 cells at 30)
+   cell 3512: assembled by renewal at 3382@78 (mutation), entered 0, followed 01ffffffffffffff, own ffffffffffffffff (the bytes followed still its own: 0 of 17); 1 hops
+      hop 1 (acquisition@78 -> 3382@78M): 57 bytes given; received: 16 of 16; at the holder: 0 of 17 (do not carry); positions moved; the holder heritable? true
+      holder hops whose bytes given do not carry at the holder: 1 of 1
+   35 s
+
+B with R22 beside (4 cells at 150)
+   cell 619: assembled by renewal at 2138@153 (mutation), entered 0, followed 0000004fffffffff, own ffffffffffffffff (the bytes followed still its own: 0 of 17); 42 hops
+      hop 42 (acquisition@153 -> 2138@153M): 37 bytes given; received: 16 of 17; at the holder: 0 of 17 (do not carry); positions moved; the holder heritable? true
+      holder hops whose bytes given do not carry at the holder: 1 of 42
+   cell 2692: assembled by renewal at 2138@153 (mutation), entered 0, followed 00000001ffffffff, own ffffffffffffffff (the bytes followed still its own: 0 of 17); 50 hops
+      hop 50 (acquisition@153 -> 2138@153M): 33 bytes given; received: 16 of 16; at the holder: 0 of 17 (do not carry); positions moved; the holder heritable? true
+      holder hops whose bytes given do not carry at the holder: 1 of 50
+   98 s
