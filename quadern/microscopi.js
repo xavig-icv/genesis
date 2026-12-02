@@ -9,11 +9,57 @@ const familyOf = (v) => FAMILY[String.fromCharCode(v)] ?? (v === 0 ? 'zero' : 'd
 const glyph = (v) => (FAMILY[String.fromCharCode(v)] ? String.fromCharCode(v) : v === 0 ? '0' : '·');
 const where = (p) => (p < 64 ? `A${p}` : `B${p - 64}`);
 
+// The texts in the page's language: the Catalan notebook (quadern/index.html) and its English translation (quadern/en.html).
+const EN = typeof document !== 'undefined' && document.documentElement.lang === 'en';
+const T = EN ? {
+  ready: 'Ready. The pointer (box) and the two heads start at position A0.',
+  readyAt: (pc) => `Ready. The heads start at A0. The pointer has already passed the first data bytes and waits at ${pc}, the first instruction.`,
+  left: (at, c, h, to) => `${at} “${c}”: ${h} moves left, to ${to}.`,
+  right: (at, c, h, to) => `${at} “${c}”: ${h} moves right, to ${to}.`,
+  minus: (at, to) => `${at} “-”: subtracts 1 from the byte at ${to}.`,
+  plus: (at, to) => `${at} “+”: adds 1 to the byte at ${to}.`,
+  dot: (at, a, b) => `${at} “.”: copies the byte at ${a} (head0) to ${b} (head1).`,
+  comma: (at, a, b) => `${at} “,”: copies the byte at ${a} (head1) to ${b} (head0).`,
+  openEnd: (at) => `${at} “[”: the byte under head0 is 0 and the loop has no end. The run stops.`,
+  openSkip: (at, to) => `${at} “[”: the byte under head0 is 0, so the loop is skipped, to ${to}.`,
+  openIn: (at) => `${at} “[”: the byte under head0 is not 0, so it enters the loop.`,
+  closeEnd: (at) => `${at} “]”: it should jump back, but there is no “[”. The run stops.`,
+  closeBack: (at, h) => `${at} “]”: the byte under head0 (${h}) is not 0, so it goes back to the loop's start.`,
+  closeOut: (at) => `${at} “]”: the byte under head0 is 0, so it leaves the loop.`,
+  data: (at) => `${at}: a data byte, it does nothing.`,
+  offTape: ' The pointer leaves the tape: end.',
+  maxSteps: ' The step limit is reached: end.',
+  back: 'Step back', fwd: 'Step forward', play: 'Play', pause: 'Pause', end: 'To the end', partner: 'Another partner',
+  replicator: 'the replicator', mate: 'the partner', pc: 'instruction pointer', rewritten: 'byte rewritten',
+  stats: (steps, ops, w, done) => `Step ${steps.toLocaleString('en')} · ${ops.toLocaleString('en')} instructions run · ${w} of 64 bytes of B rewritten${done ? ' · run over' : ''}`,
+} : {
+  ready: 'Preparat. El punter (requadre) i els dos caps comencen a la posició A0.',
+  readyAt: (pc) => `Preparat. Els caps comencen a A0. El punter ja ha passat els bytes de dades inicials i espera a ${pc}, la primera instrucció.`,
+  left: (at, c, h, to) => `${at} «${c}»: ${h} es mou a l'esquerra, fins a ${to}.`,
+  right: (at, c, h, to) => `${at} «${c}»: ${h} es mou a la dreta, fins a ${to}.`,
+  minus: (at, to) => `${at} «-»: resta 1 al byte de ${to}.`,
+  plus: (at, to) => `${at} «+»: suma 1 al byte de ${to}.`,
+  dot: (at, a, b) => `${at} «.»: copia el byte de ${a} (head0) a ${b} (head1).`,
+  comma: (at, a, b) => `${at} «,»: copia el byte de ${a} (head1) a ${b} (head0).`,
+  openEnd: (at) => `${at} «[»: el byte sota head0 és 0 i el bucle no té final. L'execució s'acaba.`,
+  openSkip: (at, to) => `${at} «[»: el byte sota head0 és 0, així que se salta el bucle fins a ${to}.`,
+  openIn: (at) => `${at} «[»: el byte sota head0 no és 0, així que entra al bucle.`,
+  closeEnd: (at) => `${at} «]»: hauria de tornar enrere, però no hi ha cap «[». L'execució s'acaba.`,
+  closeBack: (at, h) => `${at} «]»: el byte sota head0 (${h}) no és 0, així que torna a l'inici del bucle.`,
+  closeOut: (at) => `${at} «]»: el byte sota head0 és 0, així que surt del bucle.`,
+  data: (at) => `${at}: és un byte de dades, no fa res.`,
+  offTape: ' El punter surt de la cinta: fi.',
+  maxSteps: ' S\'ha arribat al límit de passos: fi.',
+  back: 'Pas enrere', fwd: 'Pas endavant', play: 'Reprodueix', pause: 'Pausa', end: 'Fins al final', partner: 'Un altre company',
+  replicator: 'el replicador', mate: 'el company', pc: 'punter d\'instruccions', rewritten: 'byte reescrit',
+  stats: (steps, ops, w, done) => `Pas ${steps.toLocaleString('ca')} · ${ops.toLocaleString('ca')} instruccions executades · ${w} de 64 bytes de B reescrits${done ? ' · execució acabada' : ''}`,
+};
+
 function initialState(a, b) {
   const tape = new Uint8Array(TAPE_SIZE);
   tape.set(a, 0);
   tape.set(b, 64);
-  return { tape, original: tape.slice(), pc: 0, h0: 0, h1: 0, steps: 0, ops: 0, done: false, note: 'Preparat. El punter (requadre) i els dos caps comencen a la posició A0.' };
+  return { tape, original: tape.slice(), pc: 0, h0: 0, h1: 0, steps: 0, ops: 0, done: false, note: T.ready };
 }
 
 // Executa una instrucció i retorna un estat nou (els anteriors es guarden per poder tornar enrere).
@@ -24,14 +70,14 @@ function step(prev) {
   const c = String.fromCharCode(t[s.pc]);
   const at = where(s.pc);
   switch (c) {
-    case '<': s.h0 = (s.h0 - 1) & MASK; s.note = `${at} «<»: head0 es mou a l'esquerra, fins a ${where(s.h0)}.`; break;
-    case '>': s.h0 = (s.h0 + 1) & MASK; s.note = `${at} «>»: head0 es mou a la dreta, fins a ${where(s.h0)}.`; break;
-    case '{': s.h1 = (s.h1 - 1) & MASK; s.note = `${at} «{»: head1 es mou a l'esquerra, fins a ${where(s.h1)}.`; break;
-    case '}': s.h1 = (s.h1 + 1) & MASK; s.note = `${at} «}»: head1 es mou a la dreta, fins a ${where(s.h1)}.`; break;
-    case '-': t[s.h0]--; s.note = `${at} «-»: resta 1 al byte de ${where(s.h0)}.`; break;
-    case '+': t[s.h0]++; s.note = `${at} «+»: suma 1 al byte de ${where(s.h0)}.`; break;
-    case '.': t[s.h1] = t[s.h0]; s.note = `${at} «.»: copia el byte de ${where(s.h0)} (head0) a ${where(s.h1)} (head1).`; break;
-    case ',': t[s.h0] = t[s.h1]; s.note = `${at} «,»: copia el byte de ${where(s.h1)} (head1) a ${where(s.h0)} (head0).`; break;
+    case '<': s.h0 = (s.h0 - 1) & MASK; s.note = T.left(at, '<', 'head0', where(s.h0)); break;
+    case '>': s.h0 = (s.h0 + 1) & MASK; s.note = T.right(at, '>', 'head0', where(s.h0)); break;
+    case '{': s.h1 = (s.h1 - 1) & MASK; s.note = T.left(at, '{', 'head1', where(s.h1)); break;
+    case '}': s.h1 = (s.h1 + 1) & MASK; s.note = T.right(at, '}', 'head1', where(s.h1)); break;
+    case '-': t[s.h0]--; s.note = T.minus(at, where(s.h0)); break;
+    case '+': t[s.h0]++; s.note = T.plus(at, where(s.h0)); break;
+    case '.': t[s.h1] = t[s.h0]; s.note = T.dot(at, where(s.h0), where(s.h1)); break;
+    case ',': t[s.h0] = t[s.h1]; s.note = T.comma(at, where(s.h1), where(s.h0)); break;
     case '[':
       if (t[s.h0] === 0) {
         let depth = 1, pc = s.pc;
@@ -40,9 +86,9 @@ function step(prev) {
           if (q === '[') depth++;
           else if (q === ']') depth--;
         }
-        if (pc >= TAPE_SIZE) { s.done = true; s.note = `${at} «[»: el byte sota head0 és 0 i el bucle no té final. L'execució s'acaba.`; }
-        else { s.note = `${at} «[»: el byte sota head0 és 0, així que se salta el bucle fins a ${where(pc)}.`; s.pc = pc; }
-      } else s.note = `${at} «[»: el byte sota head0 no és 0, així que entra al bucle.`;
+        if (pc >= TAPE_SIZE) { s.done = true; s.note = T.openEnd(at); }
+        else { s.note = T.openSkip(at, where(pc)); s.pc = pc; }
+      } else s.note = T.openIn(at);
       break;
     case ']':
       if (t[s.h0] !== 0) {
@@ -52,19 +98,19 @@ function step(prev) {
           if (q === ']') depth++;
           else if (q === '[') depth--;
         }
-        if (pc < 0) { s.done = true; s.note = `${at} «]»: hauria de tornar enrere, però no hi ha cap «[». L'execució s'acaba.`; }
-        else { s.note = `${at} «]»: el byte sota head0 (${where(s.h0)}) no és 0, així que torna a l'inici del bucle.`; s.pc = pc; }
-      } else s.note = `${at} «]»: el byte sota head0 és 0, així que surt del bucle.`;
+        if (pc < 0) { s.done = true; s.note = T.closeEnd(at); }
+        else { s.note = T.closeBack(at, where(s.h0)); s.pc = pc; }
+      } else s.note = T.closeOut(at);
       break;
     default:
-      s.note = `${at}: és un byte de dades, no fa res.`;
+      s.note = T.data(at);
   }
   if (FAMILY[c]) s.ops++;
   s.steps++;
   if (!s.done) {
     s.pc++;
-    if (s.pc >= TAPE_SIZE) { s.done = true; s.note += ' El punter surt de la cinta: fi.'; }
-    else if (s.steps >= MAX_STEPS) { s.done = true; s.note += ' S\'ha arribat al límit de passos: fi.'; }
+    if (s.pc >= TAPE_SIZE) { s.done = true; s.note += T.offTape; }
+    else if (s.steps >= MAX_STEPS) { s.done = true; s.note += T.maxSteps; }
   }
   return s;
 }
@@ -91,23 +137,23 @@ export class Microscope {
     r.classList.add('microscope');
     r.innerHTML = `
       <div class="ms-controls">
-        <button type="button" data-a="back" aria-label="Pas enrere">◀</button>
-        <button type="button" data-a="step" aria-label="Pas endavant">▶</button>
-        <button type="button" data-a="play" class="primary">Reprodueix</button>
-        <button type="button" data-a="end">Fins al final</button>
-        <button type="button" data-a="partner">Un altre company</button>
+        <button type="button" data-a="back" aria-label="${T.back}">◀</button>
+        <button type="button" data-a="step" aria-label="${T.fwd}">▶</button>
+        <button type="button" data-a="play" class="primary">${T.play}</button>
+        <button type="button" data-a="end">${T.end}</button>
+        <button type="button" data-a="partner">${T.partner}</button>
       </div>
       <div class="ms-tape">
-        <div class="ms-label">A <span>el replicador</span></div>
+        <div class="ms-label">A <span>${T.replicator}</span></div>
         <div class="ms-row" data-from="0"></div>
-        <div class="ms-label">B <span>el company</span></div>
+        <div class="ms-label">B <span>${T.mate}</span></div>
         <div class="ms-row" data-from="64"></div>
       </div>
       <div class="ms-keys">
-        <span><i class="k-pc"></i>punter d'instruccions</span>
+        <span><i class="k-pc"></i>${T.pc}</span>
         <span><i class="k-h0"></i>head0</span>
         <span><i class="k-h1"></i>head1</span>
-        <span><i class="k-w"></i>byte reescrit</span>
+        <span><i class="k-w"></i>${T.rewritten}</span>
       </div>
       <p class="ms-note" aria-live="polite"></p>
       <p class="ms-stats"></p>`;
@@ -136,7 +182,7 @@ export class Microscope {
     this.stop();
     const b = Uint8Array.from({ length: 64 }, () => (this.rng() * 256) | 0);
     const s = skipData(initialState(this.program, b));
-    this.history = [{ ...s, note: `Preparat. Els caps comencen a A0. El punter ja ha passat els bytes de dades inicials i espera a ${where(s.pc)}, la primera instrucció.` }];
+    this.history = [{ ...s, note: T.readyAt(where(s.pc)) }];
     this.render();
   }
 
@@ -168,7 +214,7 @@ export class Microscope {
 
   play() {
     if (this.state.done) return;
-    this.root.querySelector('[data-a="play"]').textContent = 'Pausa';
+    this.root.querySelector('[data-a="play"]').textContent = T.pause;
     this.timer = setInterval(() => { if (!this.forward()) this.stop(); }, 160);
   }
 
@@ -176,7 +222,7 @@ export class Microscope {
     clearInterval(this.timer);
     this.timer = null;
     const b = this.root.querySelector('[data-a="play"]');
-    if (b) b.textContent = 'Reprodueix';
+    if (b) b.textContent = T.play;
   }
 
   render() {
@@ -191,7 +237,6 @@ export class Microscope {
       cell.className = `ms-cell g ${familyOf(v)}${changed ? ' w' : ''}${p === s.pc && !s.done ? ' pc' : ''}${p === s.h0 ? ' h0' : ''}${p === s.h1 ? ' h1' : ''}`;
     }
     this.root.querySelector('.ms-note').textContent = s.note;
-    this.root.querySelector('.ms-stats').textContent =
-      `Pas ${s.steps.toLocaleString('ca')} · ${s.ops.toLocaleString('ca')} instruccions executades · ${rewritten} de 64 bytes de B reescrits${s.done ? ' · execució acabada' : ''}`;
+    this.root.querySelector('.ms-stats').textContent = T.stats(s.steps, s.ops, rewritten, s.done);
   }
 }
