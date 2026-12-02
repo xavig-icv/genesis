@@ -9,8 +9,9 @@ code of each cell, and run a new world in your browser.
 **Català:** [README.ca.md](README.ca.md) · **Catalan–English glossary:** [docs/glossari.md](docs/glossari.md)
 
 *English is the project's main language since 22 November 2026, and Catalan the second one. The lab notebook and most
-of the documentation were written in Catalan, and the originals stay as they are, with their dates. Each notebook entry
-has an [English summary](quadern/resum.en.md), and the full translations are on their way.*
+of the documentation were written in Catalan, and the originals stay as they are, with their dates. The notebook is
+translated in full: the [English notebook](quadern/en.html), checked entry by entry against the Catalan original, which
+is the record; there is also a shorter [English summary](quadern/resum.en.md) of each entry.*
 
 ![Animation: the world of seed 1006, drawn as a planet, where a colony of replicators appears and spreads over almost the whole continent](docs/imatges/planeta-1006.png)
 
@@ -80,7 +81,7 @@ We reproduced the 2024 result, and followed its history:
 - **Palindromes.** The first three replicators we found are palindromes that copy themselves backwards, with the
   same copy loop. This suggests convergent evolution, but it is a hypothesis.
 
-See notebook [entries 1 and 2](quadern/index.html#entrada-1), in Catalan, or their [English summary](quadern/resum.en.md).
+See notebook [entries 1 and 2](quadern/en.html#entry-1) ([Catalan original](quadern/index.html#entrada-1)).
 
 ### In a world with space
 
@@ -159,7 +160,7 @@ a protocol written and sealed before starting.
 - **What it means:** the series cannot show that the current has an effect, nor rule it out.
 - **The review:** both auditors recomputed the decision on their own.
 
-See notebook [entry 8](quadern/index.html#entrada-8), in Catalan, or its [English summary](quadern/resum.en.md#entry-8).
+See notebook [entry 8](quadern/en.html#entry-8) ([Catalan original](quadern/index.html#entrada-8)).
 
 ### The second preregistered series: established life lasts
 
@@ -179,12 +180,12 @@ two seeds per condition and 5,000 more epochs: 116 branches ([protocol](docs/pro
 - **Whether life lasts less when its world changes condition:** inconclusive (3 worlds for, 3 against and 23 ties).
   Losses are rare and concentrated in a few worlds, and the test had little power, as the protocol warned.
 
-See notebook [entry 10](quadern/index.html#entrada-10), in Catalan, or its [English summary](quadern/resum.en.md#entry-10).
+See notebook [entry 10](quadern/en.html#entry-10) ([Catalan original](quadern/index.html#entrada-10)).
 
 ### The third preregistered series: the zeros
 
 In the worlds where life is lost again, there are many more zero bytes when it becomes established (notebook
-[entry 11](quadern/index.html#entrada-11), in Catalan; [summary](quadern/resum.en.md#entry-11)). In 8 worlds where life
+[entry 11](quadern/en.html#entry-11); [Catalan original](quadern/index.html#entrada-11)). In 8 worlds where life
 drops right after becoming established, we restarted each world from the same instant, in four ways and with the same
 randomness: 132 branches ([protocol](docs/protocol-zeros.md), in Catalan).
 - **Against a placebo, removing the zeros makes life drop less, or grow more:** confirmed, in all 8 worlds (*p* = 0.004,
@@ -201,7 +202,7 @@ randomness: 132 branches ([protocol](docs/protocol-zeros.md), in Catalan).
 - **Not a discovery:** zero poisoning is already in the 2024 paper. What the series adds is the causal test, with an
   intervention from the same snapshot and a control.
 
-See notebook [entry 13](quadern/index.html#entrada-13), in Catalan, or its [English summary](quadern/resum.en.md#entry-13).
+See notebook [entry 13](quadern/en.html#entry-13) ([Catalan original](quadern/index.html#entrada-13)).
 
 ### The fourth preregistered series: how the soup matures
 
@@ -220,7 +221,7 @@ the same snapshot and with the same randomness: 900 branches ([protocol](docs/pr
   search finds the first replicator about 17 times sooner than with uniform bytes. That leads one to expect the result
   for the shuffled soup, but says nothing about the aged soup as it is.
 
-See notebook [entry 14](quadern/index.html#entrada-14), in Catalan, or its [English summary](quadern/resum.en.md#entry-14).
+See notebook [entry 14](quadern/en.html#entry-14) ([Catalan original](quadern/index.html#entrada-14)).
 
 ### The ingredients of the chemistry
 
@@ -241,7 +242,7 @@ they become established in a soup. Everything is descriptive.
   with inert partners, none of the 37 copies, and the copying was done by the test's random partner (the autonomy test,
   12 November 2026). The test also counts those the partner helps.
 
-See notebook [entry 15](quadern/index.html#entrada-15), in Catalan, or its [English summary](quadern/resum.en.md#entry-15).
+See notebook [entry 15](quadern/en.html#entry-15) ([Catalan original](quadern/index.html#entrada-15)).
 
 ### The soup before life (exploratory)
 
@@ -264,7 +265,7 @@ everything in it is exploratory: a lead, not a result.
   rising computation and instruction density before the transition. A specific mechanism in BFF, tested by
   intervention, could be new.
 
-See notebook [entry 16](quadern/index.html#entrada-16), in Catalan, or its [English summary](quadern/resum.en.md#entry-16).
+See notebook [entry 16](quadern/en.html#entry-16) ([Catalan original](quadern/index.html#entrada-16)).
 
 ### Who copies itself (exploratory)
 
@@ -281,7 +282,7 @@ in the programs ([plan](docs/pla-b1.md), in Catalan). Everything is exploratory.
 - **For the soup before life:** the counts made with the census test must be redone with partners that have no
   instructions. That is the next step.
 
-See notebook [entry 17](quadern/index.html#entrada-17), in Catalan, or its [English summary](quadern/resum.en.md#entry-17).
+See notebook [entry 17](quadern/en.html#entry-17) ([Catalan original](quadern/index.html#entrada-17)).
 
 ### Who writes the bytes, and who really copies itself (exploratory)
 
@@ -298,7 +299,7 @@ the figures and corrected how we read them (audit 31).
 - **Some soups already have one at the start:** 11 shuffled soups have a heritable one, and 2 of 16 aged soups a fragile
   one that the scan did not see. Whether maturation acts on their appearance or on their taking root, we do not know yet.
 
-See notebook [entry 18](quadern/index.html#entrada-18), in Catalan, or its [English summary](quadern/resum.en.md#entry-18).
+See notebook [entry 18](quadern/en.html#entry-18) ([Catalan original](quadern/index.html#entrada-18)).
 
 ### How long new replicators live (exploratory)
 
@@ -312,7 +313,7 @@ its life, tested with partners that have no instructions.
   replicator to measure taking root, as the 2024 paper already does in fresh soups (one time in five it takes over), is
   for the project owner to decide.
 
-See notebook [entry 19](quadern/index.html#entrada-19), in Catalan, or its [English summary](quadern/resum.en.md#entry-19).
+See notebook [entry 19](quadern/en.html#entry-19) ([Catalan original](quadern/index.html#entrada-19)).
 
 ### The aged soup does not help planted replicators take root (exploratory)
 
@@ -331,7 +332,7 @@ rule of planting nothing, decided by the project owner for this pilot); in part 
   a demonstration.
 - **Both auditors** have reviewed it: accepted as exploratory, with corrections to the text.
 
-See notebook [entry 20](quadern/index.html#entrada-20), in Catalan, or its [English summary](quadern/resum.en.md#entry-20).
+See notebook [entry 20](quadern/en.html#entry-20) ([Catalan original](quadern/index.html#entrada-20)).
 
 ### Natural families, followed like the planted replicators (exploratory)
 
@@ -347,7 +348,7 @@ pilot line by line), with the natural families followed by the same lineage modu
 - **The neighbour test did not measure what we wanted:** split by order, it gives a first-byte lead, still to be confirmed.
 - **Both auditors** have reviewed it: accepted as exploratory, with corrections to the reading.
 
-See notebook [entry 21](quadern/index.html#entrada-21), in Catalan, or its [English summary](quadern/resum.en.md#entry-21).
+See notebook [entry 21](quadern/en.html#entry-21) ([Catalan original](quadern/index.html#entrada-21)).
 
 ### How the planted replicators die out in the aged soup (exploratory)
 
@@ -360,7 +361,7 @@ From the pilot's records and starting snapshots, with no planting and no simulat
   between worlds is tiny, and within the aged soup the neighbours do not fit. A lead, not a mechanism shown.
 - **Both auditors** have reviewed it (audit 39): the counts reproduce; the reading of the outcomes and of the timing was corrected.
 
-See notebook [entry 22](quadern/index.html#entrada-22), in Catalan, or its [English text](quadern/resum.en.md#entry-22).
+See notebook [entry 22](quadern/en.html#entry-22) ([Catalan original](quadern/index.html#entrada-22)).
 
 ### A test tube that does not work (exploratory)
 
@@ -370,7 +371,7 @@ with partners drawn from the pilot's starting soups, and nothing planted in any 
   to 100% of the conditions). The census's test says whether a program can copy itself, not how often. By the rule fixed before computing,
   nothing else is read, and the hypothesis that the natural replicators fit their own soup stays untested: neither for nor against.
 
-See notebook [entry 23](quadern/index.html#entrada-23), in Catalan, or its [English text](quadern/resum.en.md#entry-23).
+See notebook [entry 23](quadern/en.html#entry-23) ([Catalan original](quadern/index.html#entrada-23)).
 
 ### Two tests without planting (exploratory)
 
@@ -385,7 +386,7 @@ The two auditors' proposals after audit 39, with the notes written before comput
   link (time, sequence and place) agree on which failed appearances are probable fragments of the lineage that becomes established: the
   excess of failed appearances in the aged soup cannot be separated from fragmentation.
 
-See notebook [entry 24](quadern/index.html#entrada-24), in Catalan, or its [English text](quadern/resum.en.md#entry-24).
+See notebook [entry 24](quadern/en.html#entry-24) ([Catalan original](quadern/index.html#entrada-24)).
 
 ### The soup before life: what we learned, and what we did not (synthesis)
 
@@ -403,7 +404,7 @@ what has been shown and what has not.
 - **The line of planted replicators closes here,** with the agreement of both auditors. Both read the synthesis at audit 42, and its
   corrections are in the entry.
 
-See notebook [entry 25](quadern/index.html#entrada-25), in Catalan, or its [English text](quadern/resum.en.md#entry-25).
+See notebook [entry 25](quadern/en.html#entry-25) ([Catalan original](quadern/index.html#entrada-25)).
 
 ### The fragments against a within-world null (exploratory)
 
@@ -419,7 +420,7 @@ world. Compared now with what happens within each world, with the records alread
   (4.55), but its interval reaches 1, with only 4 fresh-soup appearances left; and the count depends on how a burst of same-census
   appearances is counted. Both auditors read it at audit 43, and the corrections are in the entry.
 
-See notebook [entry 26](quadern/index.html#entrada-26), in Catalan, or its [English text](quadern/resum.en.md#entry-26).
+See notebook [entry 26](quadern/en.html#entry-26) ([Catalan original](quadern/index.html#entrada-26)).
 
 ### What the appearances are made of (exploratory)
 
@@ -434,7 +435,7 @@ comes from and which cells it has passed through, checked against the simulator 
   8.64] mixes two rules, and treated alike in both soups it is 4.55 [0.90, 22.91]), which is not to say there is none.
 - **The two bursts of seven same-census appearances are not one origin each,** and not copies of one another.
 
-See notebook [entry 27](quadern/index.html#entrada-27), in Catalan, or its [English text](quadern/resum.en.md#entry-27).
+See notebook [entry 27](quadern/en.html#entry-27) ([Catalan original](quadern/index.html#entrada-27)).
 
 ### Copies or new arrangements (exploratory)
 
@@ -451,7 +452,7 @@ the same program (the exposure bit does not); then the same 18 branches again (n
 - **The excess left is not shown under this rule** (4.55 [0.90, 22.91]). Removing only the four the rule calls copies (3.88 [1.13, 13.41])
   counts the 12 undecided as new; the excess lies between the two depending on what they are, and neither is a ratio of births.
 
-See notebook [entry 28](quadern/index.html#entrada-28), in Catalan, or its [English text](quadern/resum.en.md#entry-28).
+See notebook [entry 28](quadern/en.html#entry-28) ([Catalan original](quadern/index.html#entrada-28)).
 
 ### Sixteen bytes in order (exploratory)
 
@@ -470,7 +471,7 @@ those controls test it.
   11.04]); the pieces as births with the fresh soup's four unclassifiable removed, 6.15 [1.65, 29.51], is above 1 only because it treats
   the two soups differently (audit 46). None is a ratio of births.
 
-See notebook [entry 29](quadern/index.html#entrada-29), in Catalan, or its [English text](quadern/resum.en.md#entry-29).
+See notebook [entry 29](quadern/en.html#entry-29) ([Catalan original](quadern/index.html#entrada-29)).
 
 ### Where the heredity comes from (exploratory)
 
@@ -491,7 +492,7 @@ measures and fingerprint):
   heritable, and bytes not resolved): the classes are that rule's, and the instrument is not yet validated for a confirmation. Before it is
   used again, a short note corrects the rule and tests it with known answers.
 
-See notebook [entry 30](quadern/index.html#entrada-30), in Catalan, or its [English text](quadern/resum.en.md#entry-30).
+See notebook [entry 30](quadern/en.html#entry-30) ([Catalan original](quadern/index.html#entrada-30)).
 
 ### The chain's rule, corrected (exploratory)
 
@@ -508,7 +509,7 @@ tests included, and the 55 failed appearances run again with it:
   decision by heredity, not by material; the windows looked for in the bytes given; the validators), and no confirmatory series with it
   yet (both auditors).
 
-See notebook [entry 31](quadern/index.html#entrada-31), in Catalan, or its [English text](quadern/resum.en.md#entry-31).
+See notebook [entry 31](quadern/en.html#entry-31) ([Catalan original](quadern/index.html#entrada-31)).
 
 ### What we study now
 
@@ -575,7 +576,7 @@ See notebook [entry 31](quadern/index.html#entrada-31), in Catalan, or its [Engl
 - **The former name:** until 30 October 2026 the project was called claude-origins, the name that still appears in
   the experiment records and in the audits.
 - **The language:** until 22 November 2026, Catalan was the main language. The records, the protocols and the notebook
-  originals stay in Catalan, as they were written.
+  originals stay in Catalan, as they were written; the notebook has a full English translation beside them (2 December 2026).
 - **How to cite it:** [`CITATION.cff`](CITATION.cff). **How to take part:** [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## How to run it
@@ -623,7 +624,7 @@ npm test
 
 | Where | What is there |
 |---|---|
-| [`quadern/`](quadern/) | The lab notebook: what we did, what we found and the open questions (in Catalan, with an [English summary](quadern/resum.en.md)). Open it with `node server.mjs`. |
+| [`quadern/`](quadern/) | The lab notebook: what we did, what we found and the open questions ([English](quadern/en.html), the [Catalan original](quadern/index.html) and an [English summary](quadern/resum.en.md)). Open it with `node server.mjs`. |
 | [`docs/`](docs/) | The vision and the decisions ([`disseny.md`](docs/disseny.md)), the [state of the art](docs/estat-questio.md), the statistical protocol, the census calibration, the key snapshots, how to [reproduce the results](docs/reproduce.md), the [glossary](docs/glossari.md) and the images. Mostly in Catalan. |
 | [`fase1/`](fase1/) | The primordial soup: the BFF interpreter, the soup, the random generators and the browser interface. It is the core all phases use. |
 | [`fase2/`](fase2/) | The 2D world and its laws (space, currents, flow), the life census, the family tracker, and the analysis and statistics tools of all the series. The experiment results are in `fase2/resultats/`. |

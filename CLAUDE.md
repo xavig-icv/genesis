@@ -16,6 +16,11 @@ Llegeix-los abans de proposar canvis.
     sortides desades (les eines continuen escrivint el que escrivien), la història de les auditories i els comentaris del codi que ja hi ha.
   - **Les frases fixades a les auditories** tenen la seva versió anglesa: «becomes established», mai «is born»; «a planted replicator takes
     root», mai «life is born there»; «meets the consistency criterion», mai «takes root as often as»; «exploratory».
+  - **El quadern en anglès** (02-12-2026, la T-104): `quadern/en.html`, la traducció sencera, al costat de l'original català
+    (`quadern/index.html`, el registre); el lloc i el README enllacen l'anglès primer. Cada entrada nova, i cada requadre de correcció, va a
+    totes dues pàgines al mateix commit (l'anglès primer). `node eines/quadern-traduccio.mjs` les compara entrada per entrada (l'estructura,
+    els enllaços, el codi i totes les xifres, amb el format de cada llengua), i `test/quadern-traduccio.mjs` ho exigeix. A les entrades 1 a
+    6, la vida «appears» (els criteris d'abans del cens); des de la 7, «becomes established». Com es va fer: `docs/notebook-translation.md`.
 - JavaScript amb mòduls ES, sense dependències ni pas de compilació. Node 16 a Windows: els scripts
   per a Node s'anomenen `.mjs` o depenen del `"type": "module"` del `package.json`.
 - Proves: `npm test` (intèrpret, món i cens, línia d'ordres, lots d'experiments, servidor, estadística,

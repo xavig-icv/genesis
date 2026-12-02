@@ -137,7 +137,7 @@ const TEXTS = {
     'page.view2d.desc': 'A digital world where life arises on its own, seen from above: from the whole world down to the bytes of each program.',
     'page.live.title': 'Your own world, live · Genesis',
     'page.live.desc': 'A new digital world, of random bytes, that runs in your browser with the same simulator and the same laws as the project’s series.',
-    'nav.home': 'Home', 'nav.explorer': '3D explorer', 'nav.notebook': 'Notebook (Catalan)', 'nav.repo': 'Code',
+    'nav.home': 'Home', 'nav.explorer': '3D explorer', 'nav.notebook': 'Notebook', 'nav.repo': 'Code',
     'nav.map': '2D view', 'nav.live': 'Your own world, live',
     // the microscope (web/microscopi/)
     'page.micro.title': 'Microscope · Genesis',

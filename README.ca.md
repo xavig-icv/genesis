@@ -9,7 +9,8 @@ codi de cada cel·la, i fer córrer un món nou al vostre navegador.
 **English (la versió principal):** [README.md](README.md) · **Glossari català–anglès:** [docs/glossari.md](docs/glossari.md)
 
 *Des del 22 de novembre de 2026, l'anglès és la llengua principal del projecte, i el català, la segona. Aquesta és la
-versió catalana del README.*
+versió catalana del README. El quadern de laboratori té una traducció anglesa sencera ([quadern/en.html](quadern/en.html)),
+comprovada entrada per entrada amb l'original català, que és el registre.*
 
 ![Animació: el món de la llavor 1006, dibuixat com un planeta, on una colònia de replicadors apareix i s'escampa per gairebé tot el continent](docs/imatges/planeta-1006.png)
 
@@ -628,7 +629,7 @@ npm test
 
 | On | Què hi ha |
 |---|---|
-| [`quadern/`](quadern/) | El quadern de laboratori: què hem fet, què hem trobat i les preguntes obertes. Es llegeix obrint-lo amb `node server.mjs`. |
+| [`quadern/`](quadern/) | El quadern de laboratori: què hem fet, què hem trobat i les preguntes obertes (l'original català, la [traducció anglesa](quadern/en.html) i un [resum en anglès](quadern/resum.en.md)). Es llegeix obrint-lo amb `node server.mjs`. |
 | [`docs/`](docs/) | La visió i les decisions ([`disseny.md`](docs/disseny.md)), l'[estat de la qüestió](docs/estat-questio.md), el protocol estadístic, el calibratge del cens, les captures clau, com [reproduir els resultats](docs/reproduir.md), el [glossari](docs/glossari.md) i les imatges. |
 | [`fase1/`](fase1/) | La sopa primordial: l'intèrpret BFF, la sopa, els generadors aleatoris i la interfície del navegador. És el nucli que fan servir totes les fases. |
 | [`fase2/`](fase2/) | El món 2D i les seves lleis (espai, corrents, flux), el cens de la vida, el registre de famílies i les eines d'anàlisi i d'estadística de totes les sèries. Els resultats dels experiments són a `fase2/resultats/`. |
