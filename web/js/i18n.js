@@ -65,7 +65,7 @@ const TEXTS = {
     'panel.toggle': 'Mostra o amaga el panell', 'panel.label': 'Panell', 'tab.legend': 'Instruccions',
     'families.none': 'Encara cap família de replicadors: només soroll.',
     'families.note': 'El color marca el territori de cada família: les cel·les que en porten el nucli de codi, no només els replicadors que funcionen. Ho dona el registre de famílies del projecte, sobre una mostra de cel·les a cada fotograma.',
-    'families.born': 'neix a l’època {e}', 'families.died': 'fins a l’època {e}', 'families.share': '{p} del món',
+    'families.born': 'apareix a l’època {e}', 'families.died': 'fins a l’època {e}', 'families.share': '{p} del món',
     'families.focus': 'Clic per ressaltar-la', 'families.clear': 'Mostra-les totes',
     'inspector.cell': 'Cel·la ({x}, {y})', 'inspector.family': 'Família {id}', 'inspector.nofamily': 'Sense família',
     'inspector.instructions': '{k} instruccions de 64', 'inspector.code': 'El codi, a l’època {e}',
@@ -190,7 +190,7 @@ const TEXTS = {
     'panel.toggle': 'Show or hide the panel', 'panel.label': 'Panel', 'tab.legend': 'Instructions',
     'families.none': 'No replicator family yet: only noise.',
     'families.note': 'The colour marks each family’s territory: the cells that carry its core code, not only the replicators that work. It comes from the project’s family tracker, run on a sample of cells at each frame.',
-    'families.born': 'born at epoch {e}', 'families.died': 'until epoch {e}', 'families.share': '{p} of the world',
+    'families.born': 'appears at epoch {e}', 'families.died': 'until epoch {e}', 'families.share': '{p} of the world',
     'families.focus': 'Click to highlight it', 'families.clear': 'Show them all',
     'inspector.cell': 'Cell ({x}, {y})', 'inspector.family': 'Family {id}', 'inspector.nofamily': 'No family',
     'inspector.instructions': '{k} instructions out of 64', 'inspector.code': 'The code, at epoch {e}',
@@ -267,7 +267,7 @@ export let lang = (() => {
 })();
 
 export function t(key, vars = {}) {
-  const s = TEXTS[lang][key] ?? TEXTS.ca[key] ?? key;
+  const s = TEXTS[lang][key] ?? TEXTS.en[key] ?? TEXTS.ca[key] ?? key;
   return s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
 }
 // Els números com a la resta del projecte: 2.250 i 1,9 en català, 2,250 i 1.9 en anglès (també amb quatre xifres,
