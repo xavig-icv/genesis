@@ -579,8 +579,31 @@ Llegeix-los abans de proposar canvis.
       seu** (renovacions on han entrat tots els bytes seguits: la cel·la mateixa no en té cap), trobat llegint només aquests passos (diag-7) i
       corregit abans de llegir res (`bb337e1`, prova-11); la sortida bona, `cost-sortida-2.txt`. **El cost, com el de l'entrada 31** (0,72 i
       0,25; 1,00 contra la prova curta del 7014); **al 7037, el recorregut passa pel pas de la renovació,** «com preveia la prova funcional de
-      l'auditor 1», i acaba en un llinatge anterior als bytes donats: una cadena d'una aparició, no un ritme. El que ve, després de
-      l'auditoria 49: el registre de totes les adquisicions de l'herència d'una finestra (l'acord de l'auditoria 48), amb el pressupost
-      mesurat primer en una finestra de debò.
+      l'auditor 1», i acaba en un llinatge anterior als bytes donats: una cadena d'una aparició, no un ritme.
+      - **L'auditoria 49** (03-12-2026; tots dos l'accepten com a exploratòria en aquestes dues finestres, cap càlcul nou; les correccions, de
+        lectura; per a tots dos, **l'instrument encara no és a punt** ni per al registre de totes les adquisicions ni per a una sèrie
+        confirmatòria):
+        - **«Cada decisió tornada a fer» és «cada decisió de les parades»** (AUD-250): la caminada entre parades, i l'estat dels portadors que
+          no són la parella al pas, els comprova tornar a fer la branca, no el validador.
+        - **Al 7037, la cadena arriba al final per un salt on segueix l'estat sencer d'un portador** (el salt 15, AUD-249), cosa que
+          l'instrument no prova; la prova de necessitat de l'auditor 1, a posteriori, diu que allà és correcte (0 de 200). La previsió, «en la
+          classe, no en el lloc». **El pas de 10.951 és una deleció** (N-1): el replicador del grup dominant sense el seu centre de 13 bytes,
+          que la seva herència no necessita; mai «una càrrega nova» sense dir-ho.
+        - **Obertes, i es corregeixen abans de tornar a fer servir l'instrument:** la finestra d'un llinatge anterior es perd per un byte
+          (AUD-248); l'estat sencer d'un portador, sense prova de necessitat (AUD-249, el cas J); el validador no compara l'estat de la cel·la
+          mateixa al pas ni comprova les SHA-256 del pilot (AUD-250, AU2-250); la classe d'un final no diu si s'hi arriba per un salt
+          recombinat (N-3); un replicador nou fet amb bytes de la mateixa cel·la surt «heretat» per definició (N-2, el cas K). L'AUD-247 =
+          AU2-246 i l'AU2-249, tancades per al codi d'aquesta nota (llevat de l'AUD-250 i l'AU2-250); l'AUD-246, tancada.
+        - **El que ve, que tria el responsable:** una nota curta que tanqui l'instrument (les finestres, els portadors, la classe després d'un
+          salt recombinat i els validadors, amb els casos J i K), als mons de prova d, A i B amb R22 i als dos registres d'ara, sense cap
+          branca del pilot; després, el pressupost en una finestra de debò i el registre de totes les adquisicions. Cap sèrie confirmatòria.
+    - **L'article per a ALIFE 2027** (`docs/paper-plan.md`, la v0.2 després de l'auditoria 49): **tots tres d'acord en el marc**, el nucli
+      confirmatori (C1–C2; la C3, descriptiva) i la paradoxa com a pregunta exploratòria (C4–C5). **La C6 surt dels resultats** (AU2-252,
+      AUD-252): a la discussió, sense recomptes de classes. **La C2 és l'efecte d'una transformació composta:** la barreja fa d'entrada unes
+      700 cel·les per sopa que es repliquen i 1.025 que passen la prova del cens amb companys de soroll, de les quals només 5 són hereditàries
+      amb companys inerts (mai «99 sense l'ajuda del company»: «soles» és «el programa primer», AUD-175). La C5, amb Fisher (*p* = 0,097),
+      exploratòria. La C8, un escenari de planificació amb les suposicions. «Adami i LaBar (2017)» és correcte (Crossref). La pregunta als
+      organitzadors sobre el quadern públic, del responsable (AU2-255); l'esborrany necessita el nom (T-105) i va a l'auditoria 50. El
+      verificador del quadern anglès és estructural (AU2-251): el quadern es llegeix sencer contra l'original abans que l'article hi remeti.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).

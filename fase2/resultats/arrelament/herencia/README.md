@@ -279,8 +279,9 @@ in the working copy (`previ/registre.txt`; `previ/executa.sh`). No branch of the
 
 ## What came out (`cost-sortida-2.txt`)
 
-1. **The records:** both valid, against the list, the pilot's records and the commit, with every decision made again (11 chains; the
-   validator made 657 census tests of states and 11,875 of kept and inert bytes).
+1. **The records:** both valid, against the list, the pilot's records and the commit, with every stop's decision made again (11 chains;
+   the validator made 657 census tests of states and 11,875 of kept and inert bytes). Not the walk between two stops, nor the state of a
+   holder that is not the partner at the step: a re-run of the branch checks those, not the validator (AUD-250).
 2. **The cost:**
    - **7014-continue-natural:** the chains 2,042 s, **0.72 times entry 31's** (its full run's total less its world, 6 branches at a time)
      and **1.00 times its short test's** (alone); in all 2,219 s against 3,061 s; 297 segments run again (entry 31: 308); 4,615 census tests
@@ -292,27 +293,39 @@ in the working copy (`previ/registre.txt`; `previ/executa.sh`). No branch of the
 3. **7037 (11000:1):** the chain of its one cell (83530) reaches cell 87124, and **its walk goes past the step of epoch 10,951 without
    stopping**; it ends at **an earlier lineage in the bytes given** (cell 88658 at 10,949, before the interaction), after 17 hops, none
    recombined. One holder's state holds a window of a lineage detected before outside the bytes it gave (cell 88147 at 10,950, before the
-   interaction): noted on the hop, not an end.
+   interaction): noted on the hop, not an end. **At that hop (15), the bytes 88147 gave (22, from its positions 51 to 61, twice each) do not
+   carry its heredity in its state, so the chain follows its whole state;** the instrument does not test that 88147 needs them. Auditor 1's
+   test of necessity, a posteriori, finds that it does (without them, 0 of 200), so following its whole state is right there (AUD-249). And
+   the step of 10,951 is **a deletion** (auditor 1, a posteriori): the cell's own program copied its first arm, reversed, over the centre and
+   the second arm of the dominant group's replicator, which it had received from 88147 at 10,950; 7037's replicator is the dominant group's
+   without its 13-byte centre, which its heredity does not need (the two arms alone carry it 186 times of 200).
 
 ## The reading, by the rules fixed in the note
 
 - **The instrument** gives the known answers (`prova-sortida.txt`, from the note's commit; the validator's renewal check corrected after the
-  run, prova-11), and the two records are valid with every decision made again.
+  run, prova-11), and the two records are valid with every stop's decision made again (AUD-250).
 - **The cost:** three times or less on both, so **"the decision by heredity costs about what entry 31's rule cost on these windows"** (0.72
   and 0.25; against 7014's short test, 1.00); the peak memory, 774 and 640 MB, below 4 GB.
 - **7037:** the walk goes past the step of epoch 10,951, so **"on real data, the corrected instrument does what auditor 1's functional test
   found: the heredity there rests on the bytes the cell had"**; its end, an earlier lineage in the bytes given, **"as auditor 1's test of
-  entry 31's rule from the state before the renewal predicted"**.
+  entry 31's rule from the state before the renewal predicted"**: in its class (the dominant group), not in its place
+  (the chain ends at 88658 after 88147, not in the same cell at (10,950, I)). **The chain reaches that end through a hop where it follows a
+  holder's whole state** (hop 15, AUD-249): the instrument does not test that this is right; auditor 1's test of necessity, a posteriori,
+  says it is.
 - **We add:** one chain of one appearance, the case audit 48 was about, not a rate. Two windows give a cost, not a projection (the longest
   branch sets the wall clock). The validator's error showed up only on real chains: the synthetic cases did not cover every arrangement the
-  real ones make, which is why a record is read only after it is validated with every decision made again, as here.
+  real ones make, which is why a record is read only after it is validated with every stop's decision made again, as here; the walk
+  between stops rests on the instrument and on a re-run of the branch (AUD-250).
 
 ## What next
 
-The step the three of us agreed at audit 48: a record of every acquisition of heredity in a window, not only the chains of detected
-appearances (auditor 2's prospective record, with this decision by heredity). Its budget is to be measured on a real window first: it
-follows every heritable acquisition, far more than these chains. A confirmatory series on appearance would need some five times the
-pilot's worlds (the paper plan's claim C8). The owner chooses after audit 49.
+**Audit 49** (3 December 2026; the corrections below): for both auditors, **the instrument is not yet ready** for the record of every
+acquisition of heredity in a window, nor for a confirmatory series. First, a short note that closes it, with no pilot branch: a rule for
+the windows that does not lose a lineage for one byte (AUD-248), a test of necessity at the holder (AUD-249), an end's class that says
+whether the chain reached it through a recombined hop (auditor 1's N-3), and the validators (AUD-250, AU2-250), each with its known-answer
+case (auditor 1's J and K, a window missing one byte, an end after a recombined hop) and measured on the test worlds d, A and B with R22 and
+on the two present records. Then the budget on a real window, and then the record. A confirmatory series on appearance would need some five
+times the pilot's worlds (the paper plan's claim C8). The owner chooses.
 
 ## What would change my mind (the reading, fixed before)
 
@@ -338,3 +351,48 @@ told apart by it, and copies (not values) decide what is the cell's own. Two win
 longest branch sets the wall clock: auditor 1). The 55 appearances are not classified again; this note reads no class but 7037's question.
 A birth is not "a replicator from nothing"; "earlier lineage" is descent by this rule, or a window's match. Not where maturation acts
 (AUD-184 = AU2-151).
+
+## Corrections after audit 49 (3 December 2026)
+
+Both auditors reproduced the note and accept the instrument as exploratory on these two windows; neither asks for anything to be computed
+again or planted. Auditor 1 ran `cost.mjs`, `prova.mjs` without the test worlds and **in full, with them** (2 h 59 min, every check passes:
+after the validator's correction only the run without the test worlds had been made, prova-11; this confirms the test worlds pass with the
+final code), and `npm test`; re-ran 7014 with `cadenes.mjs` (the note's record but for the seconds, peak memory 775 MB); read both records
+with code of their own (the 11 chains, 358 hops, 1,511 saved tests); looked closely at 7037's step; and added known-answer cases. Auditor 2
+checked both zips (21,171 and 33 files), ran `cost.mjs`, `prova.mjs` without the test worlds, the translation checker and `npm test`, and
+ran counterexamples with the note's functions. Claude ran every script of both again from a clean clone (the same; three of auditor 2's
+translation cases changed nothing, and were made again where they can). **The outputs do not change.** The text of "What came out", "The
+reading" and "What next" is the corrected one; what the note fixed before computing is as it was, and is read with what follows.
+- **An earlier lineage's window is missed by one byte** (AUD-248, open): a window counts only if its 16 bytes are all among the bytes the
+  holder gave, but the chain follows the same bytes hop after hop, and once a byte of a window falls out of them no later holder can give it
+  whole. In the two records, 205 of the 358 hops have a context; in 196 the window has 15 of its 16 bytes among the bytes given, in 8, 14.
+  The reference lineage `9000:6` of 7014 goes through 65 such holders and ends at a birth that only the origin rule gives back to the earlier
+  lineage. No appearance's class changes, nor 7037's answer; with 15 of 16, 156 hops instead of 358 (auditor 1, reading the records only).
+- **A holder's whole state is followed without testing that it needs the bytes it gave** (AUD-249, open): in auditor 1's known-answer case
+  J (R1's core bytes, in an order that does nothing, in a holder heritable by R22 that does not need them), the chain gives R22's lineage
+  where R1 is made at the copy. In the records it happens twice (7037's hop 15, and 7014's `9000:4` at hop 0), and in both the holder needs
+  them (0 of 200): 7037's answer stands, now said in "What came out" and "The reading".
+- **The validator** does not compare the state followed after a hop to the step's own cell with that step's saved state (AUD-250, open:
+  auditor 1's impossible record; the 8 such hops of the records are consistent), and does not check the pilot's records and the start
+  captures against their SHA-256 (AU2-250, open: one measure changed in memory passes; `cadenes.mjs` checks them before building the chains).
+  Fixed, each with its impossible case, before this code is used again. And "every decision made again" means every stop's decision: the
+  walk between stops, and the state of a holder that is not the step's partner, are checked by re-running the branch. The correction of the
+  renewal check closes AUD-247 = AU2-246 and AU2-249 for this note's code (both auditors), but for AUD-250 and AU2-250.
+- **A new replicator made by a heritable cell from its own bytes comes out inherited** (auditor 1's N-2, case K): the bytes still the cell's
+  own are always tested in the state the walk starts from, so the walk does not stop there. The instrument follows material, not
+  arrangement; the next note fixes the answer it wants, with the case in `prova.mjs`.
+- **An end's class does not say whether the chain reached it through a recombined hop** (N-3): 16 of the 358 hops are recombined, in 7 of the
+  11 chains, and three chains end at a recombined hop's holder, one of them appearance `9000:2`'s.
+- **The 5 % allowance** ("The instrument's checks"): it says "never in a heritable cell", but `made()` does not look where a byte was made,
+  and two of the eight ends it admits are renewals by a mutation in a heritable cell (611@128 in test world h, 3092@262 in world A with the
+  other seed): variants of the planted lineage, assembled by definition. It stays a limit, not an error rate: each end it admits is
+  explained one by one (both auditors).
+- **The runs before the note** ("What the runs before the note found"): five printed a failure, not four: prova-3's is the case that cannot
+  be made with these replicators, not an error. `prova.mjs` changed between prova-9 and prova-10 (the case "can be" of a holder with its
+  whole state followed), with no effect on the note's output.
+- **The second final block of `previ/registre.txt`** is headed "the code as it enters the note's commit", as the first: it is the code as it
+  enters `bb337e1`, the validator's correction (AU2-257). The register is kept as it was written.
+- **diag-7** printed the cell, the hop and the epoch of twelve renewal steps, 7037's hop 4 among them: a little of a chain seen before the
+  analysis, which could not change the answer (the question and the code were fixed). Next time, only counts (auditor 1).
+- **The trailing spaces** that `git diff --check` finds (AU2-256) are in outputs kept as they came out (`previ/` and `prova-sortida.txt`,
+  lines ending in "ends: " with an empty list): they stay.

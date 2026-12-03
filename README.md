@@ -504,7 +504,8 @@ tests included, and the 55 failed appearances run again with it:
   **the recount does not show an excess of new origins.**
 - **By the rule fixed in the note, one birth where the dominant group had been detected** (1 of 26, in the shuffled soup, by renewal).
   Audit 48 found that the rule counts material (32 bytes of 64) while these replicators' heredity sits in about 10 bytes, and that this
-  birth keeps the bytes that carry its cell's heredity, with a new payload: by heredity, none, as in entry 30, and the class follows the
+  birth keeps the bytes that carry its cell's heredity (its step is a deletion: the dominant group's replicator without its 13-byte centre,
+  which its heredity does not need; auditor 1, audit 49): by heredity, none, as in entry 30, and the class follows the
   order of detection. The recount does not depend on it. The instrument is fixed before it is used again (the auditors' proposals: the
   decision by heredity, not by material; the windows looked for in the bytes given; the validators), and no confirmatory series with it
   yet (both auditors).
@@ -515,16 +516,20 @@ See notebook [entry 31](quadern/en.html#entry-31) ([Catalan original](quadern/in
 
 The short note both auditors asked for at audit 48, before the instrument is used again: each step decided by heredity (the census's
 test with the bytes of each origin kept alone), earlier lineages looked for in the bytes a holder gave, several donors tested, and a
-validator that makes every decision again; tested with known answers, both auditors' cases included, with no pilot branch, and its cost
+validator that makes every stop's decision again; tested with known answers, both auditors' cases included, with no pilot branch, and its cost
 measured on two real windows:
-- **Every known-answer check passes,** and the validator rejects 92 of 92 impossible records. Four of the ten runs of the checks before
-  the note found failures, and the note says each change.
+- **Every known-answer check passes,** and the validator rejects 92 of 92 impossible records. Five of the ten runs of the checks before
+  the note printed a failure (four errors, and the case that cannot be made with these replicators), and the note says each change.
 - **The validator refused the first analysis** of the two windows by an error of its own (renewals where every byte followed had entered,
   so the cell itself holds none of them), found and corrected before anything was read.
 - **The cost:** about what entry 31's rule cost on these windows (the chains 0.72 and 0.25 times entry 31's; 1.00 times its short test on
   7014); peak memory 774 and 640 MB.
 - **On 7037,** the walk goes past the step where entry 31's rule found a birth by renewal, as auditor 1's functional test predicted, and
-  ends at an earlier lineage in the bytes given. One chain of one appearance: the case audit 48 was about, not a rate.
+  ends at an earlier lineage in the bytes given. One chain of one appearance: the case audit 48 was about, not a rate. It gets there through
+  a hop where it follows a holder's whole state, right there by auditor 1's test of necessity (a posteriori).
+- **Audit 49:** both auditors reproduce the note and accept the instrument as exploratory on these two windows. It is not yet ready for
+  the record of every acquisition, nor for a confirmatory series: first, a short note that closes it (an earlier lineage's window missed by
+  one byte, a holder's whole state followed without a test of necessity, the validators), with no pilot branch.
 
 See notebook [entry 32](quadern/en.html#entry-32) ([Catalan original](quadern/index.html#entrada-32)).
 
@@ -539,8 +544,8 @@ See notebook [entry 32](quadern/en.html#entry-32) ([Catalan original](quadern/in
   of the aged soup's extra failed appearances come after another lineage in the same world and descend from it, and counted as new origins
   (7, 4 and 5) the recount does not show an excess in the aged soup; audit 47 found gaps in the rule, and the corrected rule (entry 31),
   tested with known answers, changes 3 of 55 classes and leaves that reading as it was (6, 5 and 5). Where maturation acts, in general, is
-  still not known. The instrument, decided by heredity (entry 32), is corrected and tested, at about entry 31's cost; next, after
-  audit 49, the owner chooses (the step agreed at audit 48: a record of every acquisition of heredity in a window).
+  still not known. The instrument, decided by heredity (entry 32), is corrected and tested, at about entry 31's cost; audit 49 found it
+  not yet ready for a record of every acquisition of heredity in a window: first a short note that closes it. The owner chooses.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.

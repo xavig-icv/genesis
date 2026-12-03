@@ -996,7 +996,8 @@ epochs before the census, into which most of the bytes entered; of its 64 bytes,
 and 34 were at the window's start in cells that were not heritable. Entry 30's rule did not look at what entered a heritable cell, and went
 past it. **A posteriori** (auditor 1, audit 48), that state's heredity is in the 22 bytes the cell already had: with the 42 that entered
 replaced by inert random bytes it is heritable 200 times of 200, with the 22 replaced 0 of 200; and the same rule, from the state before
-the renewal, reaches the dominant group at the first step back. It is the material the cell had, with a new payload: not a new program. The
+the renewal, reaches the dominant group at the first step back. It is the material the cell had, not a new program: the step is a deletion,
+the dominant group's replicator without its 13-byte centre, which its heredity does not need (auditor 1, audit 49). The
 aged soup's 16 time-rule removals: the 15 decided all descend from the dominant group's lineages detected before them, as in entry 30. The
 births: 16 distinct, 15 by acquisition with no byte from a heritable holder (now with no limit of transfers), and 7037's by renewal.
 Undecided, 8 of 55: each renewal is one more hop, and the chains reach 64 sooner. **The class follows the order of detection:** where the
@@ -1037,11 +1038,15 @@ the bytes given; the validators). The next step is the owner's choice (done: [en
 The short note both auditors asked for at audit 48: each step decided by heredity (the census's test with the bytes of each origin kept
 alone: inherited, a birth, or assembled when only both together carry it), the chain moving to the holder whose bytes carry the heredity
 (tested again in the holder's own state), earlier lineages looked for in the bytes a holder gave (a window elsewhere is noted, not an end),
-and a validator written apart that makes every decision again. Every known-answer check passes, both auditors' cases included, and the
-validator rejects 92 of 92 impossible records; four of the ten runs of the checks before the note found failures, each change said. On two
+and a validator written apart that makes every stop's decision again. Every known-answer check passes, both auditors' cases included, and
+the validator rejects 92 of 92 impossible records; five of the ten runs of the checks before the note printed a failure (four errors, and the
+case that cannot be made), each change said. On two
 real windows of the pilot (37 minutes), the validator first refused the records by an error of its own (renewals where every byte followed
 had entered), found and corrected before anything was read. The cost: about entry 31's (the chains 0.72 and 0.25 times; 1.00 times the
 short test on 7014; peak memory 774 and 640 MB). On 7037, the walk goes past the step of epoch 10,951 where entry 31's rule found a birth
 by renewal, as auditor 1's functional test predicted, and ends at an earlier lineage in the bytes given. One chain of one appearance, not a
-rate; two windows give a cost, not a projection. Exploratory; where maturation acts is still not known (AUD-184 = AU2-151). Next: audit 49,
-then the owner chooses (the step agreed at audit 48: a record of every acquisition of heredity in a window).
+rate; two windows give a cost, not a projection. Exploratory; where maturation acts is still not known (AUD-184 = AU2-151). **Audit 49**
+(3 December 2026): both auditors reproduce the note and accept the instrument as exploratory on these two windows. The chain reaches 7037's
+end through a hop where it follows a holder's whole state, right there by auditor 1's test of necessity (a posteriori). Not yet ready for a
+record of every acquisition: an earlier lineage's window is missed by one byte, a holder's whole state is followed without a test of
+necessity, and the validators are to be completed; first a short note that closes it, with no pilot branch. The owner chooses.

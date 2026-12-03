@@ -506,7 +506,8 @@ de resposta coneguda, també els dels dos auditors, i les 55 aparicions fallides
   [0,54; 6,46] amb les 8 sense decidir com a naixements: **el recompte no mostra un excés d'orígens nous.**
 - **Per la regla fixada a la nota, un naixement on el grup dominant ja s'havia detectat** (1 de 26, a la sopa barrejada, per renovació).
   L'auditoria 48 va trobar que la regla compta material (32 bytes de 64) mentre que l'herència d'aquests replicadors és en uns 10 bytes, i
-  que aquest naixement conserva els bytes que porten l'herència de la seva cel·la, amb una càrrega nova: per l'herència, cap, com a
+  que aquest naixement conserva els bytes que porten l'herència de la seva cel·la (el seu pas és una deleció: el replicador del grup
+  dominant sense el seu centre de 13 bytes, que la seva herència no necessita; l'auditor 1, auditoria 49): per l'herència, cap, com a
   l'entrada 30, i la classe segueix l'ordre de detecció. El recompte no hi depèn. L'instrument es corregeix abans de tornar-lo a fer servir
   (les propostes dels auditors: la decisió per l'herència, no pel material; les finestres buscades als bytes que s'han donat; els
   validadors), i encara cap sèrie confirmatòria amb ell (tots dos auditors).
@@ -517,16 +518,23 @@ Vegeu l'[entrada 31](quadern/index.html#entrada-31).
 
 La nota curta que van demanar tots dos auditors a l'auditoria 48, abans de tornar a fer servir l'instrument: cada pas decidit per l'herència
 (la prova del cens amb els bytes de cada origen sols), els llinatges anteriors buscats als bytes que ha donat un portador, diversos donants
-provats, i un validador que torna a fer cada decisió; provat amb casos de resposta coneguda, també els dels dos auditors, sense cap branca
+provats, i un validador que torna a fer cada decisió de les parades; provat amb casos de resposta coneguda, també els dels dos auditors, sense cap branca
 del pilot, i amb el cost mesurat en dues finestres de debò:
 - **Totes les comprovacions amb resposta coneguda passen,** i el validador rebutja 92 de 92 registres impossibles. De les deu passades de
-  les comprovacions d'abans de la nota, quatre van trobar errors, i la nota diu cada canvi.
+  les comprovacions d'abans de la nota, cinc van imprimir una fallada (quatre errors, i el cas que no es pot fer amb aquests replicadors),
+  i la nota diu cada canvi.
 - **El validador va rebutjar la primera anàlisi** de les dues finestres per un error seu (renovacions on havien entrat tots els bytes
   seguits, de manera que la cel·la mateixa no en té cap), trobat i corregit abans de llegir res.
 - **El cost:** més o menys el que costava la regla de l'entrada 31 en aquestes finestres (les cadenes, 0,72 i 0,25 vegades les de
   l'entrada 31; 1,00 vegades la seva prova curta al 7014); la memòria màxima, 774 i 640 MB.
 - **Al 7037,** el recorregut passa pel pas on la regla de l'entrada 31 trobava un naixement per renovació, com preveia la prova funcional
-  de l'auditor 1, i acaba en un llinatge anterior als bytes donats. Una cadena d'una aparició: el cas de l'auditoria 48, no un ritme.
+  de l'auditor 1, i acaba en un llinatge anterior als bytes donats. Una cadena d'una aparició: el cas de l'auditoria 48, no un ritme. Hi
+  arriba per un salt on segueix l'estat sencer d'un portador, cosa que allà és correcta per la prova de necessitat de l'auditor 1 (a
+  posteriori).
+- **L'auditoria 49:** tots dos auditors reprodueixen la nota i accepten l'instrument com a exploratori en aquestes dues finestres. Encara
+  no és a punt per al registre de totes les adquisicions ni per a una sèrie confirmatòria: primer, una nota curta que el tanqui (la
+  finestra d'un llinatge anterior que es perd per un byte, l'estat sencer d'un portador seguit sense cap prova de necessitat, els
+  validadors), sense cap branca del pilot.
 
 Vegeu l'[entrada 32](quadern/index.html#entrada-32) (en anglès, [quadern/en.html](quadern/en.html#entry-32)).
 
@@ -542,8 +550,8 @@ Vegeu l'[entrada 32](quadern/index.html#entrada-32) (en anglès, [quadern/en.htm
   llinatge al mateix món i en descendeixen, i comptades com a orígens nous (7, 4 i 5) el recompte no mostra un excés a la sopa vella;
   l'auditoria 47 va trobar forats a la regla, i la regla corregida (l'entrada 31), provada amb casos de resposta coneguda, canvia 3 classes
   de 55 i deixa aquesta lectura com era (6, 5 i 5). On actua la maduració, en general, encara no ho sabem. L'instrument, decidit per
-  l'herència (l'entrada 32), està corregit i provat, amb el cost de l'entrada 31; després de l'auditoria 49, el responsable tria el pas
-  següent (l'acordat a l'auditoria 48: un registre de totes les adquisicions de l'herència d'una finestra). Tornar a plantar demana una decisió nova i l'acord dels tres.
+  l'herència (l'entrada 32), està corregit i provat, amb el cost de l'entrada 31; l'auditoria 49 el troba encara no a punt per a un
+  registre de totes les adquisicions de l'herència d'una finestra: primer, una nota curta que el tanqui. Ho tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 

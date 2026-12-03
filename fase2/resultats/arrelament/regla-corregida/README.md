@@ -277,8 +277,8 @@ earlier lineage and 1 not decided, as in entry 30.
 
 **Together:** entry 30's reading stands with the corrected rule. The gaps found at audit 47 change three appearances, and the recount, the
 time rule and the comparison of soups say what they said. The one exception to the order of detection comes from the threshold of 32
-bytes, not from a new program: the cell kept the material that carries its heredity and took a new payload (auditor 1, audit 48, a
-posteriori). The rule counts material, and heredity sits in about 10 bytes (below).
+bytes, not from a new program: the cell kept the material that carries its heredity, and its step was a deletion of the dominant group's
+replicator's 13-byte centre, which its heredity does not need (auditor 1, audits 48 and 49, a posteriori). The rule counts material, and heredity sits in about 10 bytes (below).
 
 ### What it does not say
 
@@ -379,3 +379,12 @@ instrument's checks", "The run", "What would change my mind" and "What it is not
 - **The budget and the memory** (auditor 1's N-4; auditor 2): in "How it went". A later run projects from its longest branches, and
   measures the peak memory while the chains are made.
 - **The module missing from the registry** (AUD-246): in "Everything tried".
+
+## Corrections after audit 49 (3 December 2026)
+
+- **7037's step is a deletion** (auditor 1's N-1, from the states this note's records and entry 32's save): at epoch 10,950 cell 87124
+  received from 88147 a reversed copy of the dominant group's replicator (a 35-byte palindrome: arm, 13-byte centre, arm); at 10,951 its own
+  program copied the first arm, reversed, over the centre and the second arm. The result is the dominant group's replicator without its
+  centre, which its heredity does not need (the two arms alone carry it 186 times of 200, its core at the same positions). "The cell kept
+  the material that carries its heredity and took a new payload" (the reading) is right in function and inexact in form; the text above is
+  the corrected one. By heredity, still 0 of 26.
