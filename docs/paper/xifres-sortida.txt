@@ -1,0 +1,9 @@
+The numbers the paper derives (eines/article.mjs xifres).
+
+C5, the pilot's part B (fase2/resultats/arrelament/pilot/analisi-sortida.txt, the λdet section): continue 15 of 60; shuffle-all 15 of 60; reinit 7 of 60
+   Fisher's exact test, two-sided: aged (continue) against fresh (reinit), p = 0.0972; shuffled against fresh, p = 0.0972
+
+C8, a ratio of 2 between two soups with equal exposure, two-sided 5%, the exact test conditional on the total (binomial, p = 2/3):
+   the smallest total with 80% power: 72 (about 24 in the fresh soup and 48 in the aged one)
+   the power with a total of 11 (the pilot's new origins, aged and fresh, by entry 31's exploratory instrument: 6 and 5): 0.075
+   with independent Poisson counts (unconditional): expected 5.5 and 11, power 0.199; expected 25 and 50, power 0.802

@@ -2,7 +2,7 @@
 
 *Draft 1, 3 December 2026, for audit 50. Not submitted. The plan is `docs/paper-plan.md` (v0.2, agreed by the three of us at audit 49).
 The author's name and affiliation are the owner's to give (task T-105): "[Author]" below. References marked † have not been read yet and
-are read directly before submission, or dropped (FON-01). The figures are described, not drawn yet (scripts in `eines/`, to come). The last
+are read directly before submission, or dropped (FON-01). The figures are in `docs/paper/figures/`, made by `eines/article.mjs`. The last
 section, for the auditors and not part of the paper, gives the source of every number.*
 
 **[Author]**
@@ -244,14 +244,14 @@ version with a DOI will be deposited on submission.
 Dorn and Adami (2011); Jain and Krishna (1998); Schaeffer et al. (2022); Vimal et al. (2025); Stepney (2025); and a search for 2025–26 work
 that follows Agüera y Arcas et al. (2024) and studies the soup's history.*
 
-## Figures (to be drawn by scripts in `eines/`)
+## Figures (`docs/paper/figures/`, made by `node eines/article.mjs figures docs/paper/figures`)
 
 1. **The design.** A world run to epoch 8,000 with no life; its snapshot branched three ways (continue, shuffle-all, reinit), two seeds
    each, followed to epoch 16,000.
 2. **Establishment over the horizon, by arm:** the cumulative share of branches established, from the series' records (900 branches).
 3. **Taking root, by soup and genotype:** the rates of G1, G1 × 9 and G4 in the three soups with their intervals, and the stratified
    ratios (from the pilot's analysis).
-4. **(Optional, or the supplement.)** The byte composition of the aged soups against random bytes.
+4. **(Optional, or the supplement; not drawn yet.)** The byte composition of the aged soups against random bytes.
 
 ## For the audit: every number and its source (not part of the paper)
 
@@ -272,7 +272,7 @@ that follows Agüera y Arcas et al. (2024) and studies the soup's history.*
 | §3.2 | hypotheses, test, Holm α = 0.025, calibration, world as unit | `docs/protocol-maduracio.md:46-52`, `:166-204` |
 | §3.2 | power about 96% (27% vs 13.5%) | `docs/protocol-maduracio.md:267-283` |
 | §3.2 | tag 1 Nov 2026; 13 files; block 974,134; 75 minutes before the first branch; 1–4 Nov | `docs/preregistre-maduracio/LLEGEIX-ME.md:3-44`; `quadern/en.html:1493-1494` |
-| §4.1, Table 1 | 64, 82, 40 of 300; rates and intervals; worlds with any / both | `fase2/resultats/maduracio/serie/decisio-sortida.txt:3-5` |
+| §4.1, Table 1 | 64, 82, 40 of 300; rates and intervals; worlds with any / both | `fase2/resultats/maduracio/serie/decisio-sortida.txt:3-5`; Figure 2 counts them again from the records |
 | §4.1 | +8.0 [2.0, 14.0]; 44/23/83; *p* = 0.0067; 0.008684 | `decisio-sortida.txt:8-10` |
 | §4.1 | +14.0 [7.7, 20.3]; 54/20/76; *p* = 3.05e-5; 0.009537 | `decisio-sortida.txt:11-13` |
 | §4.1 | −6.0 [−13.0, 0.7] | `decisio-sortida.txt:16` |
@@ -287,9 +287,9 @@ that follows Agüera y Arcas et al. (2024) and studies the soup's history.*
 | §4.2 | G1 0.03 vs 0.12; G1 × 9 0.10 vs 0.65; G4 0.21 vs 0.19; G2, G3 ≥ 0.90 | `analisi-sortida.txt:5-10` |
 | §4.2 | G4: "50% more or 20% less" | `fase2/resultats/arrelament/pilot/README.md:145-146` |
 | §4.2 | 15, 15 and 7 of 60 | `analisi-sortida.txt:36-38` |
-| §4.2 | Fisher *p* ≈ 0.10 | `pilot/README.md:160-162` (0.0972 to four places, to be printed by a script kept with the paper) |
+| §4.2 | Fisher *p* ≈ 0.10 | `pilot/README.md:160-162`; 0.0972 in `docs/paper/xifres-sortida.txt` (`node eines/article.mjs xifres`) |
 | §4.3 | 11.32% vs 3.91%; `<` 4.031%, ×10.32; 7.45% first byte | `fase2/resultats/maduracio/descripcio/captures-sortida.txt:3-16` |
 | §4.3 | `<` the most frequent byte in all 166 lifeless worlds at 8,000 | `fase2/resultats/maduracio/descripcio/bytes-logs-sortida.txt:27` |
-| §5 | 72 in all (24 and 48); 7.5% with 11 | auditor 1's `potencia-a1.cjs` (audit 49), and auditor 2's 80.2% for 25 and 50 expected; to be printed by a script kept with the paper |
+| §5 | 72 in all (24 and 48); 7.5% with 11 | `docs/paper/xifres-sortida.txt` (`node eines/article.mjs xifres`), the same as auditor 1's `potencia-a1.cjs` and auditor 2's 80.2% for 25 and 50 expected (audit 49) |
 | §5 | five or six new origins per soup | entries 30 and 31 (exploratory; the instrument not validated) |
 | §5 | 2024 seeding: 1,000 soups, about 22% | `docs/estat-questio.md:137-138` (FON-16) |
