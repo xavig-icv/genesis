@@ -1,0 +1,17 @@
+The instrument, decided by heredity: the two real windows (exploratory). The analysis: v16.15.1; the computation's commit, 6185c700.
+
+1. The records, validated (every decision made again)
+   7014-continue-natural and 7037-shuffle-all-natural: valid, against the list, the pilot's records and the commit; 11 chains, every decision made again (11875 census tests of kept and inert bytes, 657 of states)
+
+2. The cost (seconds; entry 31: its full run, 6 branches at a time, and its short test of 7014, alone)
+   7014-continue-natural: the world 176.876 s, the chains 2042.452 s, 2219.331 s in all; 297 segments run again (14850 epochs); 4615 census tests of states, 10895 of kept and inert bytes (668 heredity tests of a set of bytes); peak memory 774 MB
+      entry 31: 3060.598 s in all (the world 237.049 s), 308 segments run again, 8654 census tests; 733 MB after each census's chains (not the peak); its short test, alone: 2224.234 s (the world 177.71 s)
+      the chains against entry 31's (its total less its world): 0.72 times; against its short test's: 1.00 times
+   7037-shuffle-all-natural: the world 795.274 s, the chains 668.463 s, 1463.74 s in all; 63 segments run again (3150 epochs); 1569 census tests of states, 2357 of kept and inert bytes (146 heredity tests of a set of bytes); peak memory 640 MB
+      entry 31: 3757.887 s in all (the world 1094.671 s), 185 segments run again, 5376 census tests; 797 MB after each census's chains (not the peak)
+      the chains against entry 31's (its total less its world): 0.25 times
+
+3. 7037 (11000:1): the step where entry 31's rule found a birth by renewal (cell 87124, the interaction of epoch 10,951)
+   cell 83530: the chain reaches cell 87124, and its walk goes past the step of epoch 10,951 without stopping
+      its end: earlier lineage (given, bits 1) at 88658@10949M, after 17 hops (0 recombined)
+      holders whose state holds a window of a lineage detected before outside the bytes they gave (noted, not an end): 88147@10950M (bits 1)
