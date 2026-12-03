@@ -248,6 +248,30 @@ in the working copy (`previ/registre.txt`; `previ/executa.sh`). No branch of the
   the note says what was done: the console's lines (one after each appearance and reference lineage, with the cost so far: no class, end or
   chain). A record is written after each census, but one without its end line is not complete, and nothing is read from it.
 
+## How the run went
+
+- **The checks from the note's commit** (`0ab5e57`, from 20.43 to 23.42 on 2 December 2026, exit code 0, stderr empty): every check
+  passes (`prova-sortida.txt`, committed as `6185c70`).
+- **The run** (from `6185c70`, both branches at once at low priority, 3 December 2026): 7037-shuffle-all-natural from 00.43.01 to
+  01.07.26 and 7014-continue-natural to 01.20.01, each with exit code 0 and its final line, the consoles without an error. The records, the
+  launcher's log and the consoles into git before anything was read (`35fd12e`).
+- **The first analysis was refused by the validator** (`cost-sortida.txt`, as it came out, exit code 1, `49ae09c`): both records not valid,
+  29 problems of one kind (11 in 7014, 18 in 7037), "a renewal without the cell itself, at its stop, holding exactly the bytes followed
+  still its own". By the note's rule nothing more was read: no cost, and no answer to 7037's question.
+- **Why** (after the note, outside the planned steps, recorded in `previ/`): **diag-7** (`diag-renovacio.mjs`, which reads only the
+  renewal steps' masks: the positions followed, those still the cell's own, the cell itself as a holder and the new bytes' parts; no class,
+  end or chain's result) found that the 29 are renewals where **every byte followed entered** (none of the bytes followed still the
+  cell's own; in the twelve it lists, 34 to 60 positions followed, after a hop to a holder, where the bytes followed are the ones it
+  gave); the 16 other renewal steps of the two records pass. There the instrument rightly has no holder in the cell itself (it holds none of the bytes followed), and the validator wanted
+  one in every renewal: **an error of the validator, which no synthetic case of `prova.mjs` had** (its renewals all kept some bytes of the
+  cell). The check now asks for the cell itself holding exactly the bytes followed still its own, and for no such holder when there are
+  none; `prova.mjs` has the case both ways (a birth by renewal where every byte followed entered, accepted; the same with the cell itself as
+  a holder of them, rejected). **prova-11** (`prova.mjs --without-worlds`, 1 min 9 s, exit code 0): every check passes, 92 of 92 impossible
+  records rejected. The test worlds (§3) do not use the validator, and were not run again: their code did not change. Only the validator,
+  `prova.mjs` and the diagnosis changed; the instrument (`cadena3.mjs`, `cadenes.mjs`) did not, nor the records.
+- **The analysis again,** from the correction's commit, with the same records and `--code 6185c700`: `cost-sortida-2.txt`, as it came
+  out (the first output stays).
+
 ## What would change my mind (the reading, fixed before)
 
 - **The instrument:** if a check of `prova.mjs` fails, nothing is run on the pilot. If a branch fails (a measure, the fingerprint, a

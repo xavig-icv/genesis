@@ -634,6 +634,13 @@ out('\n4. The validator fails closed (valida.mjs), with a synthetic record and i
       decision: { H: { mask: mk([]), ...test(progE, []) }, N: { mask: mk(range(0, 10)), ...test(progE, range(0, 10)) } },
       states: { before: NOT, after: progE, partner: C200 + 2, partnerBefore: NOT2 }, recombined: 0, hops };
   };
+  // the same hop, then a birth by renewal at the holder, where every byte it gave (the bytes followed there) entered while it stayed
+  // heritable: no byte followed is still its own, and the cell itself is not a holder (diag-7: the two real records)
+  const renewedAll = (L) => {
+    atHolder(L);
+    const ch = A(L)[1].chain;
+    ch.kind = 'renewal'; ch.states.before = progE; ch.own = { mask: mk(range(10, P)), ...test(progE, []) };
+  };
   const cases = [
     // the record and its lines
     ['a record of another commit', (L) => { L[0].code = 'ffffffff'; }],
@@ -712,6 +719,7 @@ out('\n4. The validator fails closed (valida.mjs), with a synthetic record and i
     ['a test of the bytes given in the holder\'s state that is not the one made again there', (L) => { H0(L).holderTest = { k: 0, t: 17 }; }],
     ['a test of the bytes given in the holder\'s state that carries it, where they do not', (L) => { moved(L); H0(L).holderTest = test(progE, range(0, 10)); }],
     ['a step at a holder that follows the bytes it gave, though they do not carry its heredity in its state (prova-8)', (L) => { moved(L); A(L)[1].chain.followed = mk(range(10, 20)); }],
+    ['a renewal where every byte followed entered, with the cell itself as a holder of them (diag-7)', (L) => { renewedAll(L); const ch = A(L)[1].chain; ch.material = { H: 10, N: 0, start: 0, mutation: 0, arith: 0, why: why([]), maxHops: 1, sources: [{ cell: C200 + 1, e: 9040, ph: 'M', n: 10, mask: mk(range(0, 10)), at: mk(range(0, 10)) }] }; ch.decision = { H: { mask: mk(range(0, 10)), ...test(progE, range(0, 10)) }, N: { mask: mk([]), ...test(progE, []) } }; }],
     ['a renewal where no byte followed entered (prova-8)', (L) => { atHolder(L); const ch = A(L)[1].chain; ch.kind = 'renewal'; ch.own = { mask: mk(range(0, 63)), ...test(progE, range(0, 10)) }; ch.entered = 1; ch.states.before = progE; }],
     // the holder's context on a hop (prova-4)
     ['a context whose state is not the holder\'s', (L) => { withContext(L); H0(L).context.state = YES2; }],
@@ -754,8 +762,9 @@ out('\n4. The validator fails closed (valida.mjs), with a synthetic record and i
     ['a holder whose state holds a window of a lineage detected before outside the bytes it gave: noted as its context, and the chain goes on', withContext],
     ['a birth at a holder of the bytes it gave (the positions followed there)', atHolder],
     ['a holder whose bytes given do not carry its heredity in its state (moved by the copy): its whole state followed, to a birth there', moved],
+    ['a birth by renewal where every byte followed entered: no byte still the cell\'s own, and the cell itself not a holder (diag-7)', renewedAll],
   ].map(([what, mut]) => { const L = make(); mut(L); const p = runV(L); return p.length ? `${what}: ${p.join('; ')}` : null; }).filter(Boolean);
-  check(fine.length === 0, `holders that can be (after the step's point with bytes that entered during the walk, one cell at two points, the step's own cell before a later interaction), each chosen by the heredity of its bytes, a holder with an earlier lineage in its context, a birth at a holder of the bytes it gave, and a holder whose bytes given do not carry its heredity in its state (its whole state followed): accepted${fine.length ? ` (${fine.join(' | ')})` : ''}`);
+  check(fine.length === 0, `holders that can be (after the step's point with bytes that entered during the walk, one cell at two points, the step's own cell before a later interaction), each chosen by the heredity of its bytes, a holder with an earlier lineage in its context, a birth at a holder of the bytes it gave, a holder whose bytes given do not carry its heredity in its state (its whole state followed), and a renewal where every byte followed entered (no holder in the cell itself): accepted${fine.length ? ` (${fine.join(' | ')})` : ''}`);
   check(validate({ list, records: new Map(), files: [], pilot, code }).problems.length > 0, 'no record: rejected');
   check(validate({ list, records: new Map([['b1', make()]]), files: ['b1.jsonl.gz', 'b2.jsonl.gz'], pilot, code }).problems.length > 0, 'a file more in the folder: rejected');
 }

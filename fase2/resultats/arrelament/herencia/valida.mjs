@@ -70,7 +70,10 @@ function materialProblems(x, { w0, n, walk, W, radius, followed: F }) {
     if (cheb(s.cell, x.cell, W) > radius * m.maxHops) bad.push('a holder farther than its transfers can reach (the most transfers on any byte\'s way, times the pairing radius)');
   }
   if (sum !== m.H || union.some((v, j) => v !== Hm[j])) bad.push('holders whose bytes are not the bytes from heritable holders');
-  if (x.kind === 'renewal' && (!selfHeld || selfHeld.some((v, j) => v !== (own[j] & F[j])))) bad.push('a renewal without the cell itself, at its stop, holding exactly the bytes followed still its own');
+  // at a renewal where every byte followed entered, none is still the cell's own, and the cell itself holds nothing (diag-7: 29 renewals of
+  // the two real records, rejected at first by a check that wanted the cell itself as a holder in every case)
+  const ownF = own.map((v, j) => v & F[j]);
+  if (x.kind === 'renewal' && (popcount(ownF) ? !selfHeld || selfHeld.some((v, j) => v !== ownF[j]) : selfHeld)) bad.push('a renewal without the cell itself, at its stop, holding exactly the bytes followed still its own (none if every byte followed entered)');
   if (x.kind === 'acquisition' && selfHeld) bad.push('an acquisition with the cell itself, at its stop, as a holder (it is not heritable there)');
   return bad;
 }
