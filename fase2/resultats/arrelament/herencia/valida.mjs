@@ -1,0 +1,299 @@
+// The instrument, decided by heredity (exploratory; the note, README.md): the records' check. It fails closed: any record that is missing,
+// of another commit or impossible makes validate() return problems, and nothing is read from it. prova.mjs feeds it impossible records,
+// among them every case both auditors found accepted at audits 47 and 48 that has a counterpart in this record's form.
+//
+// validate({ list, records, files, pilot, code, her, carries, branches }) -> { problems, n }: list, the parsed llista.json; records, a Map
+// id -> array of parsed lines; files, the names in the records' folder; pilot, a Map id -> { seed, measures, fingerprint, size, radius }
+// from the pilot's records; code, the computation's commit (8 hex digits); her, the census's test (cached); carries, the heredity test of a
+// set of bytes (cadena3.mjs, deterministic): every decision of every step is made again from the states and the positions saved, and must
+// give the same trials, the same answer and the same holder; branches, the ids validated (default: every branch of the list).
+import { PROGRAM_SIZE } from '../../../../fase1/bff.js';
+import { fromHex } from '../../../inert.js';
+import { CarrierIndex } from '../registre-copies/traca.mjs';
+import { MAX_HOPS, TRIALS, NEED, heldBits, maskFromHex, maskHex, popcount, choose, sourceOrder } from './cadena3.mjs';
+import { LIST_SHA256, STEP, RULES } from './comu.mjs';
+
+const P = PROGRAM_SIZE;
+const ENDS = new Set(['birth', 'assembled', 'earlier lineage', 'older', 'unresolved']);
+const ALLM = new Uint8Array(PROGRAM_SIZE).fill(1);
+const isN = (x) => Number.isSafeInteger(x) && x >= 0;
+const isHex = (s) => typeof s === 'string' && /^[0-9a-f]{128}$/.test(s);
+const isMask = (s) => typeof s === 'string' && /^[0-9a-f]{16}$/.test(s);
+const bytesOf = (s) => Uint8Array.from(s.match(/../g), (x) => parseInt(x, 16));
+const PH = { M: 0, I: 1 };
+// points in time order: (e, 'M') before (e, 'I') before (e + 1, 'M')
+const ord = (e, ph) => 2 * e + PH[ph];
+const pointOf = (epoch, step) => (step === 'interaction' ? { e: epoch, ph: 'M' } : { e: epoch - 1, ph: 'I' });
+const afterOf = (epoch, step) => (step === 'interaction' ? ord(epoch, 'I') : ord(epoch, 'M'));
+const cheb = (a, b, W) => Math.max(Math.abs((a % W) - (b % W)), Math.abs(((a / W) | 0) - ((b / W) | 0)));
+const sameTest = (saved, v) => saved && saved.k === v.k && saved.t === v.t;
+const trialsOk = (x) => x && isN(x.k) && isN(x.t) && x.t >= 1 && x.t <= TRIALS && x.k <= x.t;
+
+// The material of a step and its decision: their problems. A holder is a cell at a point, at the window's start or later ((w0, 'I'): a trace
+// stops there), always before the walk's start; one after the step's point holds only bytes that entered during the walk (not among the
+// bytes still the cell's own at the stop), and if it is the step's own cell, at its state before an interaction (a trace enters a cell only
+// from a partner, at (e, 'M')). At a renewal the cell itself at the stop holds exactly the bytes still its own; at an acquisition it holds
+// none (it is not heritable there). A holder d cells away is at least ceil(d / radius) transfers away.
+function materialProblems(x, { w0, n, walk, W, radius, followed: F }) {
+  const m = x.material, bad = [];
+  if (!m || ![m.H, m.N, m.start, m.mutation, m.arith, m.maxHops].every(isN)) return ['a count that is not a non-negative integer'];
+  if (m.H + m.N !== popcount(F) || m.start + m.mutation + m.arith !== m.N) bad.push('counts that do not add up to the bytes followed');
+  const d = x.decision;
+  if (!d || !isMask(d.H?.mask) || !isMask(d.N?.mask) || !trialsOk(d.H) || !trialsOk(d.N)) return [...bad, 'a decision without its two groups and their trials'];
+  const Hm = maskFromHex(d.H.mask), Nm = maskFromHex(d.N.mask);
+  if (popcount(Hm) !== m.H || Hm.some((v, j) => v + Nm[j] !== F[j])) bad.push('groups that are not the bytes from heritable holders and the rest of the bytes followed');
+  if (!m.why || !['start', 'mutation', 'arith'].every((k) => isMask(m.why[k]))) return [...bad, 'the new bytes without their three parts'];
+  const Wm = ['start', 'mutation', 'arith'].map((k) => maskFromHex(m.why[k]));
+  if (Wm.some((w, i) => popcount(w) !== m[['start', 'mutation', 'arith'][i]]) || Nm.some((v, j) => v !== Wm[0][j] + Wm[1][j] + Wm[2][j])) bad.push('new bytes whose three parts are not their counts, overlap, or are not the group of new bytes');
+  if (!Array.isArray(m.sources)) return [...bad, 'no holders'];
+  if (!isMask(x.own?.mask)) return [...bad, 'no positions still the cell\'s own'];
+  const own = maskFromHex(x.own.mask);
+  const X = pointOf(x.epoch, x.step), xo = ord(X.e, X.ph);
+  const seen = new Set(), union = new Uint8Array(P);
+  let sum = 0, selfHeld = null;
+  for (let i = 0; i < m.sources.length; i++) {
+    const s = m.sources[i], key = s ? `${s.cell}:${s.e}:${s.ph}` : '';
+    if (!s || !isN(s.cell) || s.cell >= n || !isN(s.n) || s.n < 1 || !(s.ph in PH) || !isN(s.e) || ord(s.e, s.ph) < ord(w0, 'I') || !(ord(s.e, s.ph) < walk) || seen.has(key) || !isMask(s.mask) || !isMask(s.at)) {
+      bad.push('a holder impossible (out of the world or the window, not before the walk\'s start, repeated, or without its positions)'); return bad;
+    }
+    if (i > 0 && sourceOrder(m.sources[i - 1], s) > 0) { bad.push('holders out of order (bytes given, then the later point, \'I\' before \'M\', then the lower cell)'); return bad; }
+    seen.add(key);
+    const mk = maskFromHex(s.mask), at = maskFromHex(s.at);
+    if (popcount(mk) !== s.n || popcount(at) < 1 || popcount(at) > s.n) bad.push('a holder whose positions are not the bytes it gave');
+    for (let j = 0; j < P; j++) { if (mk[j] && union[j]) { bad.push('two holders that gave the same byte'); return bad; } union[j] |= mk[j]; }
+    sum += s.n;
+    if (s.cell === x.cell && s.e === X.e && s.ph === X.ph) selfHeld = mk;
+    if (ord(s.e, s.ph) > xo) {
+      if (mk.some((v, j) => v && own[j])) bad.push('a holder after the step\'s point that gave bytes still the cell\'s own at the stop');
+      if (s.cell === x.cell && s.ph !== 'M') bad.push('a holder in the step\'s own cell after its point, and not before an interaction');
+    }
+    if (cheb(s.cell, x.cell, W) > radius * m.maxHops) bad.push('a holder farther than its transfers can reach (the most transfers on any byte\'s way, times the pairing radius)');
+  }
+  if (sum !== m.H || union.some((v, j) => v !== Hm[j])) bad.push('holders whose bytes are not the bytes from heritable holders');
+  // at a renewal where every byte followed entered, none is still the cell's own, and the cell itself holds nothing (diag-7: 29 renewals of
+  // the two real records, rejected at first by a check that wanted the cell itself as a holder in every case)
+  const ownF = own.map((v, j) => v & F[j]);
+  if (x.kind === 'renewal' && (popcount(ownF) ? !selfHeld || selfHeld.some((v, j) => v !== ownF[j]) : selfHeld)) bad.push('a renewal without the cell itself, at its stop, holding exactly the bytes followed still its own (none if every byte followed entered)');
+  if (x.kind === 'acquisition' && selfHeld) bad.push('an acquisition with the cell itself, at its stop, as a holder (it is not heritable there)');
+  return bad;
+}
+
+// The states of a step: their problems (with her, tested again). The partner of an interaction: another cell of the world, within the
+// pairing radius; a holder that is the partner at the step's point: its state there heritable.
+function statesProblems(x, { n, W, radius, her }) {
+  const st = x.states;
+  if (!st || !isHex(st.before) || !isHex(st.after)) return ['no states'];
+  if (x.step === 'interaction') {
+    if (!Number.isSafeInteger(st.partner) || !isHex(st.partnerBefore)) return ['an interaction without its partner'];
+    if (st.partner === x.cell || st.partner < 0 || st.partner >= n || cheb(st.partner, x.cell, W) > radius) return ['a partner that is the cell itself, out of the world, or beyond the pairing radius'];
+  } else if (!isN(st.mutated) || st.mutated < 1 || st.mutated > P) return ['a mutation step without one to 64 bytes mutated'];
+  if (her) {
+    if (her(bytesOf(st.before)) !== (x.kind === 'renewal')) return [`the state before is ${x.kind === 'renewal' ? 'not ' : ''}heritable, against a${x.kind === 'renewal' ? ' renewal' : 'n acquisition'}`];
+    if (!her(bytesOf(st.after))) return ['the state after is not heritable'];
+    if (x.step === 'interaction' && (x.material?.sources ?? []).some((s) => s && s.cell === st.partner && s.e === x.epoch && s.ph === 'M') && !her(bytesOf(st.partnerBefore))) return ['a holder that is the partner at the step, whose state there is not heritable'];
+  }
+  return [];
+}
+
+// A step (a hop, or the step of a birth or an assembled end): its problems. `end`: 'hop', 'birth' or 'assembled'.
+function stepProblems(x, { at, walk, w0, n, W, radius, her, carries, end, followed: F }) {
+  const bad = [];
+  // the positions followed: all at the head, and after a hop to a cell or a recombined one; the bytes the holder gave after a hop to a holder
+  if (!isMask(x.followed) || x.followed !== maskHex(F)) return [...bad, 'positions followed that are not the head\'s (all), the bytes the holder the hop before moved to gave, or all after a hop to a cell or a recombined one'];
+  if (x.cell !== at) bad.push('it does not start where the chain is');
+  if (x.step !== 'interaction' && x.step !== 'mutation') return [...bad, 'a step that is not one of the two'];
+  if (x.kind !== 'acquisition' && x.kind !== 'renewal') return [...bad, 'a kind that is not one of the two'];
+  if (!isN(x.epoch) || x.epoch <= w0 || afterOf(x.epoch, x.step) > walk) bad.push('an epoch out of the window, or after the walk\'s start');
+  const X = pointOf(x.epoch, x.step);
+  if (!x.point || x.point.e !== X.e || x.point.ph !== X.ph) bad.push('a point that is not the step\'s');
+  if (!isHex(x.s0)) return [...bad, 'no state followed'];
+  if (!isMask(x.own?.mask)) return [...bad, 'no positions still the cell\'s own'];
+  const own = maskFromHex(x.own.mask);
+  if (!isN(x.entered) || x.entered !== P - popcount(own) || (x.kind === 'renewal' && x.entered < 1)) bad.push('a count of bytes entered that is not the positions no longer the cell\'s own');
+  if (x.kind === 'renewal' && !trialsOk(x.own)) bad.push('a renewal without the test of the bytes still the cell\'s own');
+  // a renewal needs a byte followed that entered: with none, the bytes followed still the cell's own are those the walk started with, which
+  // carry its heredity (all 64, or a holder's bytes given whose test there carries it; prova-8)
+  if (x.kind === 'renewal' && F.every((v, j) => !v || own[j])) bad.push('a renewal where no byte followed entered');
+  bad.push(...materialProblems(x, { w0, n, walk, W, radius, followed: F }));
+  bad.push(...statesProblems(x, { n, W, radius, her }));
+  if (bad.length) return bad;
+  // the decisions, made again
+  const s0 = bytesOf(x.s0);
+  if (her && !her(s0)) return ['the state followed is not heritable'];
+  if (carries) {
+    if (x.kind === 'renewal') {
+      const v = carries(s0, own.map((b, j) => b & F[j]));
+      if (!sameTest(x.own, v) || v.carries) return ['a renewal whose test of the bytes followed still the cell\'s own is not the one saved, or carries the heredity'];
+    }
+    const dH = carries(s0, maskFromHex(x.decision.H.mask)), dN = carries(s0, maskFromHex(x.decision.N.mask));
+    if (!sameTest(x.decision.H, dH) || !sameTest(x.decision.N, dN)) return ['a decision whose tests are not the ones saved'];
+    const want = dH.carries ? 'hop' : dN.carries ? 'birth' : 'assembled';
+    if (want !== end) return [`a decision that says ${want === 'hop' ? 'inherited' : want}, not ${end === 'hop' ? 'inherited' : end}`];
+    if (end === 'hop') {
+      const sources = x.material.sources.map((s) => ({ ...s, mask: maskFromHex(s.mask) }));
+      const c = choose(s0, sources, carries);
+      const to = sources[c.index];
+      if (c.choice !== x.choice || JSON.stringify(c.tested) !== JSON.stringify(x.tested) || x.to !== to.cell || x.toEpoch !== to.e || x.toPhase !== to.ph) return ['a move that is not the one the heredity of the holders gives (the choice, the tests or the holder)'];
+    }
+  } else if (end === 'hop' && !['holder', 'cell', 'recombined'].includes(x.choice)) return ['a choice that is not one of the three'];
+  return [];
+}
+
+// One chain of one cell: its problems (strings). `program`: the head's state (the list's program of the cell).
+function chainProblems(ch, ctx) {
+  const { cell, start, w0, ix, dominant, program } = ctx;
+  const bad = [];
+  if (!ch || !ENDS.has(ch.end)) return ['an end that is not one of the five'];
+  if (!Array.isArray(ch.hops)) return ['no hops'];
+  if (ch.hops.length > MAX_HOPS + 1 || (ch.end === 'unresolved') !== (ch.hops.length === MAX_HOPS + 1)) bad.push('more hops than the cap, a decided end past it, or an unresolved end before it');
+  if (ch.end === 'unresolved' && (ch.why !== 'hops' || ch.cell !== ch.hops.at(-1)?.cell)) bad.push('an unresolved end not at the last hop\'s cell');
+  if (ch.recombined !== ch.hops.filter((x) => x.choice === 'recombined').length) bad.push('a count of recombined hops that is not the hops\'');
+  let at = cell, walk = ord(start, 'I'), s0 = program, prev = null, F = ALLM;
+  ch.hops.forEach((x, i) => {
+    if (x.s0 !== s0 && s0 !== null) bad.push(`hop ${i}: the state followed is not the head's, or the holder's that the hop before moved to`);
+    for (const q of stepProblems(x, { ...ctx, at, walk, end: 'hop', followed: F })) bad.push(`hop ${i}: ${q}`);
+    const to = x.material?.sources?.find((z) => z && z.cell === x.to && z.e === x.toEpoch && z.ph === x.toPhase);
+    // at a holder chosen by the heredity of the bytes it gave: those bytes if they carry it in its state too (the test saved, made again
+    // below wherever that state is known), else all (prova-8, diag-6)
+    if (x.choice === 'holder' && !trialsOk(x.holderTest)) bad.push(`hop ${i}: a hop to a holder chosen by the heredity of the bytes it gave, without the test of those bytes in its state`);
+    if (x.choice !== 'holder' && x.holderTest !== undefined) bad.push(`hop ${i}: a test of the bytes given in the holder's state, at a hop not to a holder chosen by them`);
+    F = x.choice === 'holder' && to && isMask(to.at) && trialsOk(x.holderTest) && x.holderTest.k >= NEED ? maskFromHex(to.at) : ALLM;
+    // the next state followed: known when the hop moves to its partner at the step's point (else the next hop's own decisions check it)
+    s0 = x.step === 'interaction' && x.to === x.states?.partner && x.toEpoch === x.epoch && x.toPhase === 'M' ? x.states.partnerBefore : null;
+    prev = x;
+    at = x.to; walk = isN(x.toEpoch) && x.toPhase in PH ? ord(x.toEpoch, x.toPhase) : -1;
+  });
+  // the holders' context (AU2-244): a window of a lineage detected before in a holder's state but not in the bytes it gave is noted on the
+  // hop that moved there, and the chain goes on; in the bytes given, the chain ends there. Checked wherever the holder's state is known (the
+  // partner's state before the step, the next hop's state followed, or the end's)
+  ch.hops.forEach((x, i) => {
+    const src = x.material?.sources?.find((z) => z && z.cell === x.to && z.e === x.toEpoch && z.ph === x.toPhase);
+    if (!src || !isMask(src.at)) return;   // a hop with no such holder is reported by its own checks
+    const partner = x.step === 'interaction' && x.to === x.states?.partner && x.toEpoch === x.epoch && x.toPhase === 'M' ? x.states.partnerBefore : null;
+    const next = i + 1 < ch.hops.length ? ch.hops[i + 1].s0 : ch.end === 'birth' || ch.end === 'assembled' ? ch.s0 : ch.end === 'earlier lineage' && ch.where === 'given' ? ch.state : null;
+    const known = [partner, next].find((v) => isHex(v)) ?? null;
+    const endsHere = i === ch.hops.length - 1 && ch.end === 'earlier lineage' && ch.where === 'given';
+    // the test of the bytes given in the holder's state, made again where that state is known (or noted with a context)
+    const holderState = known ?? (isHex(x.context?.state) ? x.context.state : null);
+    if (ctx.carries && x.choice === 'holder' && trialsOk(x.holderTest) && holderState !== null && !sameTest(x.holderTest, ctx.carries(bytesOf(holderState), maskFromHex(src.at)))) bad.push(`hop ${i}: a test of the bytes given in the holder's state that is not the one made again there`);
+    if (x.context !== undefined) {
+      const c = x.context;
+      if (!c || ![1, 2, 3].includes(c.bits) || !isHex(c.state)) { bad.push(`hop ${i}: a context with no carrier bits or no state`); return; }
+      if (known !== null && c.state !== known) bad.push(`hop ${i}: a context whose state is not the holder's`);
+      if ((c.bits & 1) && !dominant) bad.push(`hop ${i}: a context of the dominant group in a census with none`);
+      if (!ix) bad.push(`hop ${i}: a context in a census with no lineage detected before`);
+      else {
+        const s = bytesOf(c.state);
+        if (ix.bits(s, 0) !== c.bits) bad.push(`hop ${i}: a context whose window is not in its state`);
+        if (heldBits(ix, s, maskFromHex(src.at)).bits) bad.push(`hop ${i}: a context whose window lies in the bytes the holder gave (the chain ends there)`);
+      }
+    } else if (known !== null && ix && !endsHere) {
+      const s = bytesOf(known);
+      if (heldBits(ix, s, maskFromHex(src.at)).bits) bad.push(`hop ${i}: a chain that goes on past a holder whose bytes given hold a window of a lineage detected before`);
+      else if (ix.bits(s, 0)) bad.push(`hop ${i}: a holder whose state holds a window of a lineage detected before outside the bytes it gave, with no context`);
+    }
+  });
+  if (ch.end === 'birth' || ch.end === 'assembled') {
+    if (s0 !== null && ch.s0 !== s0) bad.push(`the ${ch.end}: the state followed is not the head's, or the holder's that the last hop moved to`);
+    bad.push(...stepProblems(ch, { ...ctx, at, walk, end: ch.end, followed: F }).map((q) => `the ${ch.end}: ${q}`));
+  }
+  if (ch.end === 'older' && (ch.cell !== at || ch.epoch !== w0)) bad.push('older, not where the chain is or not at the window\'s start');
+  if (ch.end === 'earlier lineage') {
+    if (![1, 2, 3].includes(ch.bits) || ch.cell !== at || !isHex(ch.state) || !isMask(ch.held)) bad.push('an earlier lineage with no carrier bits, not where the chain is, or with no state');
+    else {
+      const p = isN(ch.epoch) && ch.phase in PH ? ord(ch.epoch, ch.phase) : -1;
+      const held = maskFromHex(ch.held), s = bytesOf(ch.state);
+      if (ch.where === 'given') {
+        const last = ch.hops.at(-1), src = last?.material?.sources?.find((z) => z.cell === last.to && z.e === last.toEpoch && z.ph === last.toPhase);
+        if (!last || p !== walk || !src || ch.held !== src.at) bad.push('an earlier lineage at a holder that is not the last hop\'s, or with other bytes given than the holder gave');
+        if (s0 !== null && ch.state !== s0) bad.push('an earlier lineage at a holder whose state is not the holder\'s');
+      } else if (ch.where === 'walk') {
+        if (p >= walk || p < ord(w0, 'I') || popcount(held) < 16) bad.push('an earlier lineage on a walk not before its start, out of the window, or with fewer bytes than a window');
+      } else bad.push('an earlier lineage of no kind');
+      if ((ch.bits & 1) && !dominant) bad.push('an earlier lineage of the dominant group in a census with none');
+      if (!ix) bad.push('an earlier lineage in a census with no lineage detected before');
+      else {
+        const g = heldBits(ix, s, held).bits;
+        if (g !== ch.bits) bad.push('the window saved is not there again (in the bytes given, or in the bytes followed on the walk)');
+      }
+      if (ctx.her && !ctx.her(s)) bad.push('the earlier lineage\'s state is not heritable');
+    }
+  }
+  return bad;
+}
+
+// The pilot's facts each record must match: the seed, the measures in (start, end], the final fingerprint, the world's size and radius
+export function pilotFacts(list, readRecord) {
+  const m = new Map();
+  for (const br of list.branches) {
+    const rec = readRecord(br.record), S = rec[0], E = rec.at(-1);
+    m.set(br.id, { seed: S.seed, fingerprint: E.fingerprint, size: S.world, radius: S.radius, measures: rec.filter((l) => l.type === 'measure' && l.epoch > S.start && l.epoch <= E.epoch).length });
+  }
+  return m;
+}
+
+const indexOf = (dominant, other) => {
+  if (!dominant.length && !other.length) return null;
+  const ix = new CarrierIndex();
+  if (dominant.length) ix.add(dominant.map(fromHex), 1);
+  if (other.length) ix.add(other.map(fromHex), 2);
+  return ix;
+};
+
+export function validate({ list, records, files, pilot, code, her = null, carries = null, branches = null }) {
+  const problems = [];
+  let n = 0;
+  if (!/^[0-9a-f]{8}$/.test(String(code))) return { problems: ['the computation\'s commit is not 8 hex digits'], n };
+  const ids = branches ?? list.branches.map((b) => b.id);
+  const names = new Set(ids.map((id) => `${id}.jsonl.gz`));
+  for (const f of files) if (!names.has(f)) problems.push(`a file in the records' folder that is not of the branches: ${f}`);
+  for (const id of ids) {
+    const b = list.branches.find((z) => z.id === id);
+    if (!b) { problems.push(`${id}: not in the list`); continue; }
+    const L = records.get(b.id);
+    if (!L) { problems.push(`${b.id}: no record`); continue; }
+    const S = L[0], Z = L.at(-1), pf = pilot.get(b.id);
+    const bad = [];
+    if (S?.type !== 'start' || Z?.type !== 'end' || !pf) { problems.push(`${b.id}: no start or end line, or no pilot record`); continue; }
+    const [W, Hh] = pf.size, nn = W * Hh, radius = pf.radius;
+    if (S.branch !== b.id || String(S.world) !== String(b.world) || S.soup !== b.soup || S.list !== LIST_SHA256 || S.code !== code || S.start !== b.start || S.end !== b.end) bad.push('the start line is not of the list\'s branch, of its list or of the computation\'s commit');
+    if (typeof S.node !== 'string' || !/^v\d+\.\d+\.\d+$/.test(S.node)) bad.push('the start line has no Node version');
+    if (S.seed !== pf.seed || JSON.stringify(S.size) !== JSON.stringify(pf.size) || S.radius !== pf.radius) bad.push('the seed, the size or the radius is not the pilot\'s');
+    if (JSON.stringify(S.rules) !== JSON.stringify(RULES)) bad.push('the rules are not the note\'s');
+    if (JSON.stringify(S.censuses) !== JSON.stringify(b.censuses.map((c) => ({ epoch: c.epoch, w0: c.w0 })))) bad.push('the censuses are not the list\'s');
+    const wanted = new Set(); for (const c of b.censuses) for (let e = c.w0; e <= c.epoch; e += STEP) wanted.add(e);
+    if (Z.branch !== b.id || Z.measuresChecked !== pf.measures || Z.fingerprint !== pf.fingerprint || Z.checkpoints !== wanted.size || !isN(Z.replays) || Z.replays < 1 || !isN(Z.heritabilityTests) || Z.heritabilityTests < 1)
+      bad.push('the end line does not check the pilot\'s measures and fingerprint, or the checkpoints');
+    if (L.some((l) => l.type === 'fail')) bad.push('a fail line');
+    const body = L.slice(1, -1);
+    const want = b.censuses.flatMap((c) => [...c.appearances.map((y) => ({ c, y, type: 'appearance' })), ...c.references.map((y) => ({ c, y, type: 'reference' }))]);
+    if (body.length !== want.length || body.some((l, i) => l.type !== want[i].type)) bad.push('not one line per appearance and reference lineage of the list, in its order');
+    else want.forEach(({ c, y, type }, i) => {
+      const l = body[i];
+      const cells = Array.isArray(l.cells) ? l.cells.map((x) => x.cell) : null;
+      const sameCells = cells && (type === 'appearance' ? JSON.stringify(cells) === JSON.stringify(y.cells) : cells.length >= 1 && JSON.stringify(cells) === JSON.stringify(y.cells.slice(0, cells.length)));
+      const same = l.id === y.id && l.census === c.epoch && l.w0 === c.w0 && sameCells
+        && (type === 'appearance' ? l.timeRule === y.timeRule : l.first === y.first && l.rooted === y.rooted && y.first >= c.w0 && y.first <= c.epoch);
+      if (!same) { bad.push(`${y.id}: not the list's ${type}`); return; }
+      const start = type === 'appearance' ? c.epoch : y.first;
+      const ix = type === 'appearance' ? indexOf(c.earlier.dominant, c.earlier.other) : indexOf(y.earlier, []);
+      const dominant = type === 'appearance' ? c.earlier.dominant.length > 0 : y.earlier.length > 0;
+      l.cells.forEach((x, q) => {
+        const ch = x.chain;
+        const program = y.programs?.[y.cells.indexOf(x.cell)] ?? null;
+        const p = start === c.w0 ? (ch?.end === 'older' && ch.hops?.length === 0 && ch.cell === x.cell && ch.epoch === c.w0 && ch.recombined === 0 ? [] : ['a chain that starts at the window\'s start is not older'])
+          : chainProblems(ch, { cell: x.cell, start, w0: c.w0, n: nn, W, radius, her, carries, ix, dominant, program });
+        for (const s of p) bad.push(`${type} ${y.id}, cell ${x.cell}: ${s}`);
+        // a reference lineage: the cells are followed until one reaches a birth or an earlier lineage
+        if (type === 'reference') {
+          const found = ch?.end === 'birth' || ch?.end === 'earlier lineage';
+          if (q < l.cells.length - 1 && found) bad.push(`reference ${y.id}: a cell followed after one that reached a birth or an earlier lineage`);
+          if (q === l.cells.length - 1 && !found && l.cells.length < y.cells.length) bad.push(`reference ${y.id}: the cells stop before one reaches a birth or an earlier lineage`);
+        }
+        n++;
+      });
+    });
+    if (bad.length) problems.push(`${b.id}: ${bad.slice(0, 4).join('; ')}${bad.length > 4 ? `; … (${bad.length})` : ''}`);
+  }
+  return { problems, n };
+}

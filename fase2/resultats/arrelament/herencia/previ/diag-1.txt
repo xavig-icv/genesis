@@ -1,0 +1,32 @@
+
+a: the replicator planted at 1300, epoch 10; the chains of cells 722 at 200
+   cell 722: assembled by acquisition at 852@39 (interaction), 1 hops
+      the state followed: 5355988b00823d3d00a47e20697e4eadf1f2cfdcc72dd565345b9b4f2c3c027d5d4741d94105478d5d8d0f0541d90f475d7d023c2c4f9b5b346500003e3c0000; own 7ffffffffffffffb; H 61 (carries? 0 of 17), N 3 = start 1, mutation 0, arith 2 (0 of 17)
+      R1 at the same positions: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxx.
+      N byte 0: value 83 (R1 has 140); H with it: 0 of 17
+      N byte 1: value 85 (R1 has 221); H with it: 0 of 17
+      N byte 61: value 60 (R1 has 77); H with it: 16 of 16 (carries)
+      N bytes without which H and the rest of N do not carry: 61
+      byte 61: made at the step; traced: {"made":"arith","at":61,"value":60,"src":61}
+   after the world: heap 32 MB, external 3 MB, rss 85 MB; census tests of states 50, of kept and inert bytes 278; history records kept 16200; 8 s
+
+b: the replicator planted at 6192 and 6480, epoch 10; the chains of cells 8103 at 150
+   cell 8103: assembled by acquisition at 8103@41 (interaction), 0 hops
+      the state followed: 64d52dc7dc3e3e3e3edcc72dd5643e3e3e3edcc72dd565345b9b4f2c3c027d5d4741d94105478d5d8d0f0541d90f475d7d023c2c4f9b5b3465d52c00133e0000; own 0000000000000000; H 52 (carries? 0 of 17), N 12 = start 0, mutation 0, arith 12 (0 of 17)
+      R1 at the same positions: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+      N byte 0: value 100 (R1 has 140); H with it: 0 of 17
+      N byte 5: value 62 (R1 has 164); H with it: 16 of 16 (carries)
+      N byte 6: value 62 (R1 has 126); H with it: 16 of 16 (carries)
+      N byte 7: value 62 (R1 has 32); H with it: 16 of 16 (carries)
+      N byte 8: value 62 (R1 has 105); H with it: 16 of 16 (carries)
+      N byte 13: value 100 (R1 has 242); H with it: 0 of 17
+      N byte 14: value 62 (R1 has 207); H with it: 16 of 16 (carries)
+      N byte 15: value 62 (R1 has 220); H with it: 16 of 16 (carries)
+      N byte 16: value 62 (R1 has 199); H with it: 16 of 16 (carries)
+      N byte 17: value 62 (R1 has 45); H with it: 16 of 16 (carries)
+      N byte 58: value 44 (R1 has 62); H with it: 16 of 16 (carries)
+      N byte 60: value 19 (R1 has 0); H with it: 0 of 17
+      N bytes without which H and the rest of N do not carry: none
+   after the world: heap 38 MB, external 6 MB, rss 87 MB; census tests of states 136, of kept and inert bytes 811; history records kept 12150; 16 s
+
+after a collection: heap 4 MB, external 6 MB, rss 80 MB

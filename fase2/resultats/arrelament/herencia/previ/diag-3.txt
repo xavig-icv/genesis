@@ -1,0 +1,72 @@
+
+g: the variant at 2072 and the replicator at 2088, epoch 10; the chains of cells 3880 at 200
+   cell 3880: assembled by acquisition at 3432@74 (interaction), 6 hops
+      the state followed: 4650d000000000002dd565345b004f2c3c007d5d470fd941050f8d5d8d470541d941475d7d023c2c4f9b5b3465d52dc7dccff2f1ad4e7e691f00a4140000d000; own 0001400000000000; H 61 (carries? 0 of 17), N 3 = start 2, mutation 0, arith 1 (0 of 17)
+      R1 at the same positions: xxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxxxx.xx.xx.
+      N byte 0: value 70 (R1 has 140); H with it: 0 of 17
+      N byte 15: value 44 (R1 has 220); H with it: 16 of 16 (carries)
+      N byte 17: value 0 (R1 has 45); H with it: 0 of 17
+      N bytes without which H and the rest of N do not carry: 15
+      byte 15: the cell's own, at 15 before the step; traced: {"t":"N","why":"start","hops":0}
+         the cell from the window's start to the stop: heritable at some point? true; its byte 15 at the start 44, the same at every point? true
+   after the world: heap 39 MB, external 3 MB, rss 89 MB; census tests of states 128, of kept and inert bytes 507; history records kept 17300; 9 s
+
+j: the replicator planted at 2074 and 2086, epoch 10; the chains of cells 1136 at 200
+   cell 1136: assembled by acquisition at 1444@39 (interaction), 10 hops
+      the state followed: 0303a53edb8cc5c6ef4dcfa95bd4f16e80288fc6f0087164009b4f2c3c027d5d4741d94105478d5d8d0f0541d90f475d7d023c2c4f9b5b3465d52dd400a500f7; own fffffe8000000000; H 37 (carries? 0 of 17), N 27 = start 25, mutation 0, arith 2 (0 of 17)
+      R1 at the same positions: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxx
+      N byte 0: value 3 (R1 has 140); H with it: 0 of 17
+      N byte 1: value 3 (R1 has 221); H with it: 0 of 17
+      N byte 2: value 165 (R1 has 0); H with it: 0 of 17
+      N byte 3: value 62 (R1 has 221); H with it: 0 of 17
+      N byte 4: value 219 (R1 has 20); H with it: 0 of 17
+      N byte 5: value 140 (R1 has 164); H with it: 0 of 17
+      N byte 6: value 197 (R1 has 126); H with it: 0 of 17
+      N byte 7: value 198 (R1 has 32); H with it: 0 of 17
+      N byte 8: value 239 (R1 has 105); H with it: 0 of 17
+      N byte 9: value 77 (R1 has 126); H with it: 0 of 17
+      N byte 10: value 207 (R1 has 78); H with it: 0 of 17
+      N byte 11: value 169 (R1 has 173); H with it: 0 of 17
+      N byte 12: value 91 (R1 has 241); H with it: 16 of 16 (carries)
+      N byte 13: value 212 (R1 has 242); H with it: 0 of 17
+      N byte 14: value 241 (R1 has 207); H with it: 0 of 17
+      N byte 15: value 110 (R1 has 220); H with it: 0 of 17
+      N byte 16: value 128 (R1 has 199); H with it: 0 of 17
+      N byte 17: value 40 (R1 has 45); H with it: 0 of 17
+      N byte 18: value 143 (R1 has 213); H with it: 0 of 17
+      N byte 19: value 198 (R1 has 101); H with it: 0 of 17
+      N byte 20: value 240 (R1 has 52); H with it: 0 of 17
+      N byte 21: value 8 (R1 has 91); H with it: 0 of 17
+      N byte 22: value 113 (R1 has 155); H with it: 0 of 17
+      N byte 23: value 100 (R1 has 79); H with it: 0 of 17
+      N byte 24: value 0 (R1 has 44); H with it: 0 of 17
+      N byte 61: value 165 (R1 has 77); H with it: 0 of 17
+      N byte 63: value 247 (R1 has 0); H with it: 0 of 17
+      N bytes without which H and the rest of N do not carry: 12
+      byte 12: the cell's own, at 12 before the step; traced: {"t":"N","why":"start","hops":0}
+         the cell from the window's start to the stop: heritable at some point? true; its byte 12 at the start 91, the same at every point? true
+   after the world: heap 54 MB, external 4 MB, rss 110 MB; census tests of states 270, of kept and inert bytes 1989; history records kept 29850; 23 s
+
+B with R22, 36 cells far: the replicator planted at 2068, epoch 10, R22 written at 36 cells far at 150, the replicator a lineage detected before; the chains of cells 10, 289, 408 at 300
+   cell 10: earlier lineage (context) at 2206@188M, 42 hops
+      the state there: 5b5be246c07b2e3e215d5d213e2e7bc046e25b5ba963005b9b4f2c3c027d5d4741d94105478d5d8d0f0541d90f475d7d3c022c4f5b3465d52d2d00003d0000bf
+      R1 at its positions:  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxxxxxxxx
+      R22 at its positions: x.xxxxxxxx.xxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+      the bytes given:      ggggggggggggggggggg----g----------------------------------------
+      windows of the lineage detected before (bit 1) at: 23, 24, 25, 26, 27, 28, 29, 30, 31, 32; heritable there? true
+      the last hop: acquisition@188 from 2207; s0 against R22: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx; R1: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   cell 289: earlier lineage (context) at 2206@188M, 41 hops
+      the state there: 5b5be246c07b2e3e215d5d213e2e7bc046e25b5ba963005b9b4f2c3c027d5d4741d94105478d5d8d0f0541d90f475d7d3c022c4f5b3465d52d2d00003d0000bf
+      R1 at its positions:  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxxxxxxxx
+      R22 at its positions: x.xxxxxxxx.xxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+      the bytes given:      ggggggggggggggggggg----g----------------------------------------
+      windows of the lineage detected before (bit 1) at: 23, 24, 25, 26, 27, 28, 29, 30, 31, 32; heritable there? true
+      the last hop: acquisition@188 from 2207; s0 against R22: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx; R1: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   cell 408: earlier lineage (context) at 2206@188M, 45 hops
+      the state there: 5b5be246c07b2e3e215d5d213e2e7bc046e25b5ba963005b9b4f2c3c027d5d4741d94105478d5d8d0f0541d90f475d7d3c022c4f5b3465d52d2d00003d0000bf
+      R1 at its positions:  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxxxxxxxx
+      R22 at its positions: x.xxxxxxxx.xxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+      the bytes given:      ggggggggggggggggggg----g----------------------------------------
+      windows of the lineage detected before (bit 1) at: 23, 24, 25, 26, 27, 28, 29, 30, 31, 32; heritable there? true
+      the last hop: acquisition@188 from 2207; s0 against R22: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx; R1: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   after the world: heap 162 MB, external 3 MB, rss 222 MB; census tests of states 653, of kept and inert bytes 3236; history records kept 102550; 100 s

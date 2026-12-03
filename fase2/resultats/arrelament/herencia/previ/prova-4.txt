@@ -1,0 +1,142 @@
+The instrument, decided by heredity: the instrument's checks (exploratory). The code: 5add7898+canvis, v16.15.1.
+
+1. The heredity of a set of bytes (carries): the state with only those bytes kept, the others inert bytes drawn at random, in 32 trials of the census's test at most
+   ok   R1: its 9 core positions carry its heredity (16 of 16); the other 55 do not (0 of 17); all 64 do (16 of 16); none does not (0 of 17)
+   ok   R22, 7037's replicator: its 10 core positions carry its heredity (16 of 17); the other 54 do not (0 of 17); all 64 do; none does not
+   ok   the same test in another instance and in another order: the same trials (the random bytes come from the state and the positions kept)
+   ok   each test stops as soon as its answer is known: 16 heritable, or 17 not
+   (103 census tests so far, 5.8 ms each)
+
+2. The rules, one case at a time, with synthetic histories
+   ok   the census test: R1, its variant and R22 are heritable, random bytes are not; R1 has a byte whose change kills its heredity (21)
+   ok   a. a copy of a heritable partner over random bytes: an acquisition, to the partner at its state before the interaction (its bytes carry the heredity); then older (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   b. a broken copy, never heritable, repaired by the cell's own '+': a birth at that interaction (63 bytes at the window's start, one made by '+': N-2) (birth by acquisition at 3@1; hops: none)
+   ok   c. heredity lost by a mutation of a core byte and repaired by '+': assembled (the 63 bytes inherited from the cell itself before the loss, and the byte '+' made, carry it only together; entry 31: inherited, by count) (assembled by acquisition at 3@2; hops: none)
+   ok   d. every byte reaches its heritable holder with no limit, its transfers count the one into the cell (1, 2, 3, 4), and the trace keeps its position in the holder (7)
+   e. 31 identical bytes in: assembled (renewal, H 33); 32 identical bytes in: assembled (renewal, H 32); 33 identical bytes in: assembled (renewal, H 31)
+   ok   e. the case "e" (31, 32 and 33 identical bytes from a partner not heritable since the window's start): assembled, for all three. R1's core is split between bytes the cell had and bytes copied from that partner, and the instrument follows copies, not values (entry 31: older, older, a birth by renewal)
+   ok   f. a heritable partner writes 64 bytes identical to the cell's: a renewal, the chain moves to the partner (older; hops: renewal@1 -> 9@1M (holder))
+   ok   g. R22 written over R1 in three steps of 22, 22 and 20 bytes by a heritable partner: the chain moves to the partner at the step whose bytes carry R22's heredity (epoch 1, its core), not at the point that gave most (entry 31: epoch 2) (older; hops: renewal@1 -> 9@1M (holder))
+   ok   h. R22, a payload renewed: a partner that is not heritable writes the 54 positions outside the core of a heritable cell, which stays heritable: older, the heredity is the cell's (entry 31: a birth by renewal) (older; hops: none)
+   ok   h. R22, a core acquired: a cell that is not heritable gets only the 10 core positions from a heritable partner: inherited, to the partner (entry 31: a birth by acquisition) (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   h. R1, a payload renewed: a partner that is not heritable writes the 55 positions outside the core of a heritable cell, which stays heritable: older, the heredity is the cell's (entry 31: a birth by renewal) (older; hops: none)
+   ok   h. R1, a core acquired: a cell that is not heritable gets only the 9 core positions from a heritable partner: inherited, to the partner (entry 31: a birth by acquisition) (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   h. the inverse: R22's core from a partner that is not heritable, 45 bytes of payload from a heritable one: a birth at the step that brought the core (entry 31: inherited, by count) (birth by acquisition at 3@2; hops: none)
+   ok   i. a copy from a heritable partner that misses one core byte, completed by a mutation: assembled (inherited and new bytes carry the heredity only together) (assembled by acquisition at 3@2; hops: none)
+   i. neither R1 nor R22 has a core byte that a mutation can change, keeping it heritable, where the variant needs the byte written: that case cannot be built with them
+   ok   i. a mutation of R1's core byte 28 (to 0) that keeps the cell heritable, where an inert byte there works too: older (the heredity rests on the bytes the cell had) (older; hops: none)
+   ok   j. a recombination: two heritable donors, each with part of R1's core: neither's bytes alone carry the heredity; the hop is marked recombined and goes on along the one that gave most (the later of two that gave 32) (older; hops: acquisition@2 -> 6@2M (recombined))
+   ok   j. a minority donor: three heritable donors give 30, 25 and 9 bytes, the 9 R1's core: the chain moves to the one whose bytes carry the heredity, the third (entry 31: the first) (older; hops: acquisition@3 -> 7@3M (holder))
+   ok   j. a donor at two points: one cell gives half of R1's core at each of two epochs (16 bytes each): neither point alone carries the heredity, the cell's two points together do; the chain moves to the cell, at its later point (the tie) (older; hops: acquisition@2 -> 9@2M (cell))
+   ok   k. a holder gave R22's first 32 bytes; a lineage detected before shares its bytes 40 to 55, which the holder did not give: an earlier lineage of the holder's context, not of the bytes given (AU2-244) (earlier lineage (context); hops: acquisition@1 -> 9@1M (holder))
+   ok   k. the same, with the lineage sharing R22's bytes 0 to 15, which the holder gave: an earlier lineage of the bytes given (earlier lineage (given); hops: acquisition@1 -> 9@1M (holder))
+   ok   k. the window in the bytes followed, one step back in the cell's own history: an earlier lineage, on the walk (earlier lineage (walk); hops: none)
+   ok   k. the same window in bytes that entered the cell later (not followed back), while the bytes still its own carry R1's heredity: not an earlier lineage (older; hops: none)
+   ok   l. a line of 4096 copies: older after 4096 hops; of 4097: unresolved at the last hop (older, 4096; unresolved, 4097)
+   ok   m. the class of an appearance: the end of more than half of its cells, else mixed
+   ok   m. a birth that an earlier lineage's chains also reach is that lineage's origin; another birth stays
+   (20561 census tests so far, 70 s)
+
+3. The chains in test worlds whose genealogy is known by construction
+      (the chains: 505 s, 3404 hops, 19255 census tests of states and 61289 of kept and inert bytes; 291700 records kept; heap 478 MB, rss 604 MB)
+   a. one planting of the replicator at cell 1300, epoch 10; 1371 heritable cells at 200 (150 followed); 424 replays; 27 recombined hops; ends: birth 1300@10 (mutation, acquisition): 149; assembled 852@39 (interaction, acquisition): 1
+   ok   20 chains or more (150)
+   ok   every heritable cell's chain ends at the planting (its cell, its epoch, a change in place) (or, 1 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 644 s, 3043 hops, 15464 census tests of states and 61996 of kept and inert bytes; 255950 records kept; heap 428 MB, rss 510 MB)
+   b. the same program planted twice, at cells 6192 and 6480, epoch 10; 2778 heritable carriers at 150, 150 followed; ends: birth 6192@10 (mutation, acquisition): 81; birth 6480@10 (mutation, acquisition): 68; assembled 8103@41 (interaction, acquisition): 1
+   ok   the two sides apart, 10 chains or more on each (82 and 68)
+   ok   two origins: every chain ends at the planting on its own side (equal programs, two ancestries) (or, 1 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 361 s, 1221 hops, 15856 census tests of states and 48826 of kept and inert bytes; 279450 records kept; heap 473 MB, rss 635 MB)
+   c. a planting at epoch 5, the window from 50; 1635 heritable cells at 200, 150 followed; ends: older: 148; assembled 2486@75 (interaction, acquisition): 1; assembled 2540@59 (interaction, acquisition): 1
+   ok   20 chains or more (150)
+   ok   every chain ends older than the window (or, 2 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 60 s, 10 hops, 362 census tests of states and 2162 of kept and inert bytes; 181850 records kept; heap 317 MB, rss 400 MB)
+   d. the replicator, a lineage detected before; 1828 heritable cells at 200, 150 followed; ends: earlier lineage (walk): 145; earlier lineage (context): 4; earlier lineage (given): 1
+   ok   20 chains or more (150)
+   ok   every chain ends as an earlier lineage
+      (the chains: 289 s, 3526 hops, 12064 census tests of states and 54184 of kept and inert bytes; 278700 records kept; heap 609 MB, rss 694 MB)
+   e. the planting at 3120; at 120 the cells of columns 40 to 55 replaced by random bytes; 609 of them heritable again at 200, 150 followed; ends: birth 3120@10 (mutation, acquisition): 150
+   ok   every wiped cell heritable again took it after the wipe (its first hop at epoch 120 or later)
+   ok   and every chain still ends at the planting
+      (the chains: 365 s, 3035 hops, 18276 census tests of states and 58439 of kept and inert bytes; 257950 records kept; heap 464 MB, rss 564 MB)
+   f. a broken replicator planted at 2080, epoch 10, repaired at 30; 1760 heritable cells at 200, 150 followed; ends: birth 2080@30 (mutation, acquisition): 150
+   ok   20 chains or more (150)
+   ok   every chain ends at the repair (epoch 30)
+      (the chains: 425 s, 2688 hops, 19148 census tests of states and 61267 of kept and inert bytes; 257300 records kept; heap 475 MB, rss 921 MB)
+   g. the variant at 2072 and the replicator at 2088, epoch 10; heritable carriers at 200: 77 of the replicator, 73 of the variant; ends: birth 2088@10 (mutation, acquisition): 76; birth 2072@10 (mutation, acquisition): 73; assembled 3432@74 (interaction, acquisition): 1
+   ok   10 chains or more of each (77 and 73)
+        e.g. cell 3880: assembled by acquisition at 3432@74; hops: acquisition@109 -> 3882@109M (holder), acquisition@99 -> 3818@99M (holder), acquisition@95 -> 3692@95M (holder), acquisition@90 -> 3627@90M (holder), acquisition@84 -> 3561@84M (holder), acquisition@83 -> 3432@83M (holder)
+   FAIL every carrier of the replicator ends at its planting
+   ok   every carrier of the variant ends at its planting
+   i. the planting at 2580, epoch 10; a lineage detected at 100 (4 cells: birth 2580@10:mutation, birth 2580@10:mutation, birth 2580@10:mutation, birth 2580@10:mutation); an appearance at 200 (40 cells)
+   ok   the origin rule: the earlier lineage's chains end at the planting, and every chain of the appearance at that birth, its origin
+      (the chains: 340 s, 3600 hops, 23225 census tests of states and 74746 of kept and inert bytes; 285800 records kept; heap 1490 MB, rss 1620 MB)
+   h. with mutations (0.0005): one planting at 1324, epoch 10; 1349 heritable cells at 200, 150 followed; 3 recombined hops; ends: birth 1324@10 (mutation, acquisition): 149; assembled 611@128 (mutation, renewal): 1
+   ok   20 chains or more (150)
+   ok   with mutations, every chain ends at the planting (or, 1 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 362 s, 2760 hops, 17716 census tests of states and 53155 of kept and inert bytes; 264250 records kept; heap 856 MB, rss 1330 MB)
+   A (auditor 1), no mutations, 200 epochs: the variant beside the replicator, which is a lineage detected before; carriers of the variant: 891 (150 followed); ends: birth 2072@10 (mutation, acquisition): 150
+   ok   20 chains or more (150)
+   ok   every chain of the variant's carriers ends at its planting, none at the earlier lineage
+      (the chains: 737 s, 2832 hops, 45553 census tests of states and 64653 of kept and inert bytes; 296200 records kept; heap 1497 MB, rss 1642 MB)
+   A (auditor 1), the pilot's mutations (0.00024), 400 epochs: the variant beside the replicator, which is a lineage detected before; carriers of the variant: 165 (150 followed); ends: birth 2072@10 (mutation, acquisition): 147; assembled 1874@91 (interaction, renewal): 2; assembled 2016@37 (interaction, acquisition): 1
+   ok   20 chains or more (150)
+   ok   every chain of the variant's carriers ends at its planting, none at the earlier lineage (or, 3 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 675 s, 2560 hops, 45574 census tests of states and 69862 of kept and inert bytes; 296700 records kept; heap 1525 MB, rss 1689 MB)
+   A (auditor 1), the pilot's mutations, 400 epochs, another seed: the variant beside the replicator, which is a lineage detected before; carriers of the variant: 204 (150 followed); ends: birth 2072@10 (mutation, acquisition): 149; assembled 3092@262 (mutation, renewal): 1
+   ok   20 chains or more (150)
+   ok   every chain of the variant's carriers ends at its planting, none at the earlier lineage (or, 1 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 7 s, 1 hops, 398 census tests of states and 703 of kept and inert bytes; 24300 records kept; heap 1558 MB, rss 1718 MB)
+   B (auditor 1), the variant, no mutations; 4 cells (2 × 2) beside the replicator's planting, at epoch 150: of the 4 cells, heritable just before: 1; carriers at 300: 5 (5 followed); ends: birth 2136@150 (mutation, renewal): 2; birth 2071@150 (mutation, acquisition): 1; birth 2072@150 (mutation, acquisition): 1; birth 2135@150 (mutation, acquisition): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 5 s, 1 hops, 601 census tests of states and 602 of kept and inert bytes; 16200 records kept; heap 1575 MB, rss 1745 MB)
+   B (auditor 1), the variant, no mutations; 4 cells far from it, at 150: of the 4 cells, heritable just before: 4; carriers at 300: 4 (4 followed); ends: birth 2088@150 (mutation, renewal): 1; birth 2089@150 (mutation, renewal): 1; birth 2152@150 (mutation, renewal): 1; birth 2153@150 (mutation, renewal): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 0 s, 0 hops, 0 census tests of states and 0 of kept and inert bytes; 0 records kept; heap 1588 MB, rss 1748 MB)
+   B (auditor 1), the variant, the pilot's mutations; 4 cells beside, at 150: of the 4 cells, heritable just before: 2; carriers at 300: 0 (0 followed); ends: 
+      (no carrier at 300: nothing to check)
+      (the chains: 26 s, 5 hops, 1415 census tests of states and 2770 of kept and inert bytes; 46000 records kept; heap 1651 MB, rss 1821 MB)
+   B (auditor 1), the variant, no mutations; 36 cells (6 × 6) far, at 150, when the replicator is there: of the 36 cells, heritable just before: 23; carriers at 300: 19 (19 followed); ends: birth 2346@150 (mutation, renewal): 3; birth 2220@150 (mutation, renewal): 2; birth 2089@150 (mutation, renewal): 1; birth 2216@150 (mutation, acquisition): 1; birth 2217@150 (mutation, acquisition): 1; birth 2218@150 (mutation, acquisition): 1; birth 2219@150 (mutation, renewal): 1; birth 2221@150 (mutation, renewal): 1; birth 2280@150 (mutation, renewal): 1; birth 2282@150 (mutation, acquisition): 1; birth 2283@150 (mutation, acquisition): 1; birth 2345@150 (mutation, renewal): 1; birth 2347@150 (mutation, renewal): 1; birth 2409@150 (mutation, acquisition): 1; birth 2410@150 (mutation, renewal): 1; birth 2411@150 (mutation, renewal): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 558 s, 2454 hops, 24828 census tests of states and 58859 of kept and inert bytes; 246250 records kept; heap 1340 MB, rss 1511 MB)
+   B (auditor 1), the variant, the control: the same 36 cells, at 30, before the replicator reaches them: of the 36 cells, heritable just before: 0; carriers at 300: 489 (150 followed); ends: birth 2413@30 (mutation, acquisition): 66; birth 2157@30 (mutation, acquisition): 49; birth 2090@30 (mutation, acquisition): 21; birth 2412@30 (mutation, acquisition): 3; birth 2091@30 (mutation, acquisition): 2; birth 2285@30 (mutation, acquisition): 2; birth 2216@30 (mutation, acquisition): 2; assembled 1087@102 (interaction, acquisition): 1; birth 2089@30 (mutation, acquisition): 1; birth 2219@30 (mutation, acquisition): 1; birth 2344@30 (mutation, acquisition): 1; birth 2347@30 (mutation, acquisition): 1
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage (or, 1 of 150, where bytes made since the window's start by '+' and '-' or by a mutation complete the heredity: 5 % at most)
+      (the chains: 1200 s, 8224 hops, 7504 census tests of states and 79466 of kept and inert bytes; 274450 records kept; heap 896 MB, rss 1246 MB)
+   B with R22 written instead of the variant (a core that is not R1's), no mutations; 4 cells (2 × 2) beside the replicator's planting, at epoch 150: of the 4 cells, heritable just before: 1; carriers at 300: 2012 (150 followed); ends: birth 2072@150 (mutation, acquisition): 150
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 0 s, 0 hops, 0 census tests of states and 0 of kept and inert bytes; 0 records kept; heap 898 MB, rss 1249 MB)
+   B with R22 written instead of the variant (a core that is not R1's), no mutations; 4 cells far from it, at 150: of the 4 cells, heritable just before: 4; carriers at 300: 0 (0 followed); ends: 
+      (no carrier at 300: nothing to check)
+      (the chains: 469 s, 7518 hops, 2503 census tests of states and 13112 of kept and inert bytes; 293900 records kept; heap 917 MB, rss 1033 MB)
+   B with R22 written instead of the variant (a core that is not R1's), the pilot's mutations; 4 cells beside, at 150: of the 4 cells, heritable just before: 2; carriers at 300: 1955 (150 followed); ends: birth 2136@150 (mutation, acquisition): 150
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 610 s, 7133 hops, 2976 census tests of states and 9901 of kept and inert bytes; 264350 records kept; heap 957 MB, rss 1201 MB)
+   B with R22 written instead of the variant (a core that is not R1's), no mutations; 36 cells (6 × 6) far, at 150, when the replicator is there: of the 36 cells, heritable just before: 23; carriers at 300: 1857 (150 followed); ends: earlier lineage (context): 85; birth 2410@150 (mutation, renewal): 65
+        e.g. cell 10: earlier lineage (context); hops: acquisition@299 -> 9@299M (holder), acquisition@298 -> 75@298M (holder), acquisition@297 -> 205@297M (holder), acquisition@294 -> 335@294M (holder), acquisition@290 -> 463@290M (holder), acquisition@288 -> 525@288M (holder), acquisition@287 -> 587@287M (holder), acquisition@286 -> 651@286M (holder), renewal@284 -> 716@284M (holder), renewal@282 -> 781@282M (holder), renewal@279 -> 907@279M (holder), renewal@275 -> 973@275M (holder), renewal@273 -> 911@273M (holder), acquisition@266 -> 1041@266M (holder), acquisition@263 -> 1103@263M (holder), acquisition@259 -> 1038@259M (holder), acquisition@258 -> 1100@258M (holder), acquisition@254 -> 1102@254M (holder), acquisition@251 -> 1228@251M (holder), acquisition@247 -> 1358@247M (holder), acquisition@245 -> 1486@245M (holder), acquisition@242 -> 1423@242M (holder), acquisition@241 -> 1551@241M (holder), acquisition@239 -> 1617@239M (holder), renewal@238 -> 1745@238M (holder), acquisition@234 -> 1807@234M (holder), acquisition@231 -> 1809@231M (holder), acquisition@229 -> 1939@229M (holder), renewal@223 -> 2069@223M (holder), renewal@222 -> 2071@222M (holder), renewal@221 -> 2133@221M (holder), acquisition@220 -> 2199@220M (holder), acquisition@217 -> 2264@217M (holder), renewal@216 -> 2201@216M (holder), renewal@215 -> 2267@215M (holder), renewal@213 -> 2268@213M (holder), renewal@211 -> 2269@211M (holder), renewal@207 -> 2206@207M (holder), renewal@205 -> 2142@205M (holder), renewal@200 -> 2205@200M (holder), renewal@190 -> 2207@190M (holder), acquisition@188 -> 2206@188M (holder)
+        e.g. cell 289: earlier lineage (context); hops: acquisition@300 -> 415@300M (holder), acquisition@299 -> 542@299M (holder), renewal@298 -> 607@298M (holder), renewal@296 -> 672@296M (holder), renewal@291 -> 798@291M (holder), acquisition@290 -> 670@290M (holder), renewal@281 -> 669@281M (holder), acquisition@274 -> 796@274M (holder), acquisition@270 -> 922@270M (holder), renewal@268 -> 920@268M (holder), acquisition@267 -> 792@267M (holder), renewal@266 -> 857@266M (holder), renewal@264 -> 985@264M (holder), renewal@263 -> 1112@263M (holder), acquisition@262 -> 1239@262M (holder), acquisition@260 -> 1366@260M (holder), renewal@259 -> 1367@259M (holder), acquisition@247 -> 1493@247M (holder), renewal@245 -> 1622@245M (holder), acquisition@243 -> 1748@243M (holder), renewal@242 -> 1813@242M (holder), renewal@237 -> 1941@237M (holder), renewal@236 -> 2067@236M (holder), renewal@227 -> 2197@227M (holder), acquisition@226 -> 2198@226M (holder), renewal@225 -> 2068@225M (holder), acquisition@224 -> 1939@224M (holder), renewal@223 -> 2069@223M (holder), renewal@222 -> 2071@222M (holder), renewal@221 -> 2133@221M (holder), acquisition@220 -> 2199@220M (holder), acquisition@217 -> 2264@217M (holder), renewal@216 -> 2201@216M (holder), renewal@215 -> 2267@215M (holder), renewal@213 -> 2268@213M (holder), renewal@211 -> 2269@211M (holder), renewal@207 -> 2206@207M (holder), renewal@205 -> 2142@205M (holder), renewal@200 -> 2205@200M (holder), renewal@190 -> 2207@190M (holder), acquisition@188 -> 2206@188M (holder)
+        e.g. cell 408: earlier lineage (context); hops: renewal@300 -> 474@300M (holder), acquisition@298 -> 476@298M (holder), acquisition@297 -> 476@295M (holder), acquisition@289 -> 542@289M (holder), renewal@288 -> 540@288M (holder), acquisition@286 -> 411@286M (holder), renewal@285 -> 281@285M (holder), renewal@281 -> 409@281M (holder), acquisition@278 -> 539@278M (holder), acquisition@274 -> 665@274M (holder), acquisition@273 -> 729@273M (holder), renewal@272 -> 859@272M (holder), acquisition@271 -> 731@271M (holder), renewal@268 -> 858@268M (holder), renewal@267 -> 924@267M (holder), renewal@266 -> 988@266M (holder), acquisition@262 -> 1050@262M (holder), acquisition@256 -> 1177@256M (holder), acquisition@255 -> 1241@255M (holder), renewal@251 -> 1305@251M (holder), acquisition@250 -> 1367@250M (holder), acquisition@247 -> 1493@247M (holder), renewal@245 -> 1622@245M (holder), acquisition@243 -> 1748@243M (holder), renewal@242 -> 1813@242M (holder), renewal@237 -> 1941@237M (holder), renewal@236 -> 2067@236M (holder), renewal@227 -> 2197@227M (holder), acquisition@226 -> 2198@226M (holder), renewal@225 -> 2068@225M (holder), acquisition@224 -> 1939@224M (holder), renewal@223 -> 2069@223M (holder), renewal@222 -> 2071@222M (holder), renewal@221 -> 2133@221M (holder), acquisition@220 -> 2199@220M (holder), acquisition@217 -> 2264@217M (holder), renewal@216 -> 2201@216M (holder), renewal@215 -> 2267@215M (holder), renewal@213 -> 2268@213M (holder), renewal@211 -> 2269@211M (holder), renewal@207 -> 2206@207M (holder), renewal@205 -> 2142@205M (holder), renewal@200 -> 2205@200M (holder), renewal@190 -> 2207@190M (holder), acquisition@188 -> 2206@188M (holder)
+   FAIL every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 1792 s, 15035 hops, 2329 census tests of states and 5042 of kept and inert bytes; 282150 records kept; heap 925 MB, rss 1158 MB)
+   B with R22 written instead of the variant (a core that is not R1's), the control: the same 36 cells, at 30, before the replicator reaches them: of the 36 cells, heritable just before: 0; carriers at 300: 2872 (150 followed); ends: birth 2409@30 (mutation, acquisition): 150
+   ok   every chain ends at the writing (a birth there, at that epoch), none at the earlier lineage
+      (the chains: 581 s, 2819 hops, 20018 census tests of states and 65248 of kept and inert bytes; 226350 records kept; heap 964 MB, rss 1250 MB)
+   j. the same program planted at 2074 and 2086, side by side, epoch 10; 1254 heritable cells at 200, 150 followed; 22 recombined hops; ends: birth 2086@10 (mutation, acquisition): 83; birth 2074@10 (mutation, acquisition): 66; assembled 1444@39 (interaction, acquisition): 1
+   ok   20 chains or more (150)
+        e.g. cell 1136: assembled by acquisition at 1444@39; hops: acquisition@82 -> 1008@82M (holder), acquisition@75 -> 1006@75M (holder), acquisition@61 -> 1068@61M (holder), acquisition@60 -> 1194@60M (holder), acquisition@56 -> 1192@56M (holder), acquisition@50 -> 1318@50M (holder), renewal@48 -> 1252@48M (holder), acquisition@47 -> 1315@47M (holder), renewal@45 -> 1381@45M (holder), acquisition@42 -> 1444@42M (holder)
+   FAIL every chain ends at one of the two plantings
+   (890546 census tests so far, 10507 s)
+
+4. The validator fails closed (valida.mjs), with a synthetic record and impossible variants of it
+   ok   the synthetic earlier lineage's window is in its state; the stand-in test says heritable and not heritable as built
+   ok   the synthetic record is valid (no problems)
+   ok   78 of 78 impossible records rejected (those of audits 47 and 48 among them)
+   ok   holders that can be (after the step's point with bytes that entered during the walk, one cell at two points, the step's own cell before a later interaction), each chosen by the heredity of its bytes: accepted
+   ok   no record: rejected
+   ok   a file more in the folder: rejected
+
+5. The reading of an interval (AU2-249)
+   ok   [0.2, 0.8], [0.8, 1.2], [1.2, 2], none, [1, 1], [NaN, 2]: below 1; contains 1; above 1; not computable; contains 1; not computable
+
+(890546 census tests in all, 10507 s)
+
+3 checks FAILED

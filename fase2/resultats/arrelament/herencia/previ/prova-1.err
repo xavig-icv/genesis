@@ -1,0 +1,27 @@
+
+<--- Last few GCs --->
+
+[3724:000001856B10A700]  7987278 ms: Mark-sweep 4035.7 (4130.0) -> 4019.5 (4130.0) MB, 1298.7 / 0.0 ms  (average mu = 0.149, current mu = 0.017) allocation failure scavenge might not succeed
+[3724:000001856B10A700]  7988577 ms: Mark-sweep 4035.2 (4130.0) -> 4019.5 (4129.5) MB, 1276.8 / 0.0 ms  (average mu = 0.089, current mu = 0.017) allocation failure scavenge might not succeed
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+ 1: 00007FF768F979CF v8::internal::CodeObjectRegistry::~CodeObjectRegistry+114207
+ 2: 00007FF768F26096 DSA_meth_get_flags+65542
+ 3: 00007FF768F26F4D node::OnFatalError+301
+ 4: 00007FF76985B1EE v8::Isolate::ReportExternalAllocationLimitReached+94
+ 5: 00007FF7698457CD v8::SharedArrayBuffer::Externalize+781
+ 6: 00007FF7696E8B9C v8::internal::Heap::EphemeronKeyWriteBarrierFromCode+1468
+ 7: 00007FF7696F5849 v8::internal::Heap::PublishPendingAllocations+1129
+ 8: 00007FF7696F281A v8::internal::Heap::PageFlagsAreConsistent+2842
+ 9: 00007FF7696E5479 v8::internal::Heap::CollectGarbage+2137
+10: 00007FF7696E3630 v8::internal::Heap::AllocateExternalBackingStore+2000
+11: 00007FF7697081B6 v8::internal::Factory::NewFillerObject+214
+12: 00007FF76943A685 v8::internal::DateCache::Weekday+1797
+13: 00007FF7698E8EE1 v8::internal::SetupIsolateDelegate::SetupHeap+494417
+14: 00007FF7698A703B v8::internal::SetupIsolateDelegate::SetupHeap+224427
+15: 00007FF7698C078C v8::internal::SetupIsolateDelegate::SetupHeap+328700
+16: 00007FF769874200 v8::internal::SetupIsolateDelegate::SetupHeap+15984
+17: 000001856CEE400C 
