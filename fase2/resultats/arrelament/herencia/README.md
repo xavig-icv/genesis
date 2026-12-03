@@ -9,6 +9,11 @@ afterwards. The owner chose this step on 2-12-2026 ("endavant amb la nota que co
 note with the three corrections both auditors asked for, tested with the cases of both, with no pilot branch to test it, and with its cost
 measured on one or two real windows; then, in a later step, the record of every acquisition of heredity in a window.
 
+**Done** (3 December 2026): every check passes; the two real windows ran in 37 minutes; the first analysis was refused by an error of the
+validator, found and corrected before anything was read (below, "How the run went"); then the cost, about entry 31's, and on 7037 the walk
+goes past the step where entry 31's rule found a birth by renewal, as auditor 1's functional test predicted ("What came out", "The
+reading"). Exploratory.
+
 ## Where it comes from
 
 Entry 31 (`../regla-corregida/`) corrected the chain's rule after audit 47 and ran the 55 failed appearances of the pilot's part B again
@@ -269,8 +274,45 @@ in the working copy (`previ/registre.txt`; `previ/executa.sh`). No branch of the
   a holder of them, rejected). **prova-11** (`prova.mjs --without-worlds`, 1 min 9 s, exit code 0): every check passes, 92 of 92 impossible
   records rejected. The test worlds (§3) do not use the validator, and were not run again: their code did not change. Only the validator,
   `prova.mjs` and the diagnosis changed; the instrument (`cadena3.mjs`, `cadenes.mjs`) did not, nor the records.
-- **The analysis again,** from the correction's commit, with the same records and `--code 6185c700`: `cost-sortida-2.txt`, as it came
-  out (the first output stays).
+- **The analysis again,** from the correction's commit (`bb337e1`), with the same records and `--code 6185c700`: `cost-sortida-2.txt`, as it
+  came out (exit code 0, stderr empty; `0229ac8`; the first output stays).
+
+## What came out (`cost-sortida-2.txt`)
+
+1. **The records:** both valid, against the list, the pilot's records and the commit, with every decision made again (11 chains; the
+   validator made 657 census tests of states and 11,875 of kept and inert bytes).
+2. **The cost:**
+   - **7014-continue-natural:** the chains 2,042 s, **0.72 times entry 31's** (its full run's total less its world, 6 branches at a time)
+     and **1.00 times its short test's** (alone); in all 2,219 s against 3,061 s; 297 segments run again (entry 31: 308); 4,615 census tests
+     of states and 10,895 of kept and inert bytes; peak memory 774 MB.
+   - **7037-shuffle-all-natural:** the chains 668 s, **0.25 times entry 31's**; in all 1,464 s against 3,758 s; 63 segments run again (185);
+     1,569 census tests of states and 2,357 of kept and inert bytes; peak memory 640 MB.
+   - Entry 31's full run had 6 branches at a time and this one 2, so its times carry more contention: for 7014 the short test (alone, 1.00)
+     is the fairer comparison. Entry 31's memory was taken after each census's chains, not at the peak.
+3. **7037 (11000:1):** the chain of its one cell (83530) reaches cell 87124, and **its walk goes past the step of epoch 10,951 without
+   stopping**; it ends at **an earlier lineage in the bytes given** (cell 88658 at 10,949, before the interaction), after 17 hops, none
+   recombined. One holder's state holds a window of a lineage detected before outside the bytes it gave (cell 88147 at 10,950, before the
+   interaction): noted on the hop, not an end.
+
+## The reading, by the rules fixed in the note
+
+- **The instrument** gives the known answers (`prova-sortida.txt`, from the note's commit; the validator's renewal check corrected after the
+  run, prova-11), and the two records are valid with every decision made again.
+- **The cost:** three times or less on both, so **"the decision by heredity costs about what entry 31's rule cost on these windows"** (0.72
+  and 0.25; against 7014's short test, 1.00); the peak memory, 774 and 640 MB, below 4 GB.
+- **7037:** the walk goes past the step of epoch 10,951, so **"on real data, the corrected instrument does what auditor 1's functional test
+  found: the heredity there rests on the bytes the cell had"**; its end, an earlier lineage in the bytes given, **"as auditor 1's test of
+  entry 31's rule from the state before the renewal predicted"**.
+- **We add:** one chain of one appearance, the case audit 48 was about, not a rate. Two windows give a cost, not a projection (the longest
+  branch sets the wall clock). The validator's error showed up only on real chains: the synthetic cases did not cover every arrangement the
+  real ones make, which is why a record is read only after it is validated with every decision made again, as here.
+
+## What next
+
+The step the three of us agreed at audit 48: a record of every acquisition of heredity in a window, not only the chains of detected
+appearances (auditor 2's prospective record, with this decision by heredity). Its budget is to be measured on a real window first: it
+follows every heritable acquisition, far more than these chains. A confirmatory series on appearance would need some five times the
+pilot's worlds (the paper plan's claim C8). The owner chooses after audit 49.
 
 ## What would change my mind (the reading, fixed before)
 
