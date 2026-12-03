@@ -570,5 +570,17 @@ Llegeix-los abans de proposar canvis.
           els bytes de cada origen sols), provada amb els seus casos, i després el registre de totes les adquisicions d'una finestra;
           l'auditor 2, tancar l'instrument (el validador, les finestres als bytes donats, diversos donants), els casos informatius i un registre
           prospectiu de totes les adquisicions de l'herència. Cap sèrie confirmatòria encara.
+    - **L'instrument decidit per l'herència** (03-12-2026, l'entrada 32, exploratori; `fase2/resultats/arrelament/herencia/`, amb `previ/`):
+      cada pas decidit per l'herència (la prova del cens amb els bytes de cada origen sols: heretada, naixement, o muntada si només la porten
+      tots junts); la cadena va al portador els bytes del qual porten l'herència, provats també en el seu propi estat (si no, n'hi segueix
+      l'estat sencer); els llinatges anteriors, només als bytes donats (una finestra fora, anotada al salt); el validador torna a fer cada
+      decisió (92 de 92 impossibles rebutjats). Les proves amb casos coneguts passen totes (quatre de les deu passades d'abans de la nota, no:
+      declarat). Les dues finestres de debò (7014 i 7037, 37 min, `6185c70`): **el validador va rebutjar la primera anàlisi per un error
+      seu** (renovacions on han entrat tots els bytes seguits: la cel·la mateixa no en té cap), trobat llegint només aquests passos (diag-7) i
+      corregit abans de llegir res (`bb337e1`, prova-11); la sortida bona, `cost-sortida-2.txt`. **El cost, com el de l'entrada 31** (0,72 i
+      0,25; 1,00 contra la prova curta del 7014); **al 7037, el recorregut passa pel pas de la renovació,** «com preveia la prova funcional de
+      l'auditor 1», i acaba en un llinatge anterior als bytes donats: una cadena d'una aparició, no un ritme. El que ve, després de
+      l'auditoria 49: el registre de totes les adquisicions de l'herència d'una finestra (l'acord de l'auditoria 48), amb el pressupost
+      mesurat primer en una finestra de debò.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).

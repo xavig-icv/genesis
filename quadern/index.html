@@ -43,6 +43,7 @@
     <a href="#entrada-29">Entrada 29</a>
     <a href="#entrada-30">Entrada 30</a>
     <a href="#entrada-31">Entrada 31</a>
+    <a href="#entrada-32">Entrada 32</a>
   </nav>
 
   <article id="entrada-1">
@@ -3076,6 +3077,59 @@
     <div class="pending">
       <p><strong>Correcció de l'auditoria 48 (01-12-2026).</strong> Tots dos auditors reprodueixen la nota (l'auditor 1 hi ha tornat a fer dues branques, la 7037 i la 7035, i ha mirat de prop el naixement del 7037; l'auditor 2 ha refet l'anàlisi, el recompte i la geometria de les interaccions) i l'accepten com a exploratòria; cap no demana tornar a calcular res ni plantar, i per a tots dos l'instrument encara no és a punt per a una sèrie confirmatòria. Les sortides no canvien; el text de dalt és el corregit. Deia que el naixement del 7037 era «un programa nou fet dins d'una cel·la que ja era hereditària, el cas que la regla vella no podia veure», i que «un cas no és una freqüència». Deia massa i massa poc: la regla compta material (32 bytes de 64) i l'herència d'aquests replicadors és en uns 10 bytes, i aquell naixement conserva els bytes que en porten l'herència (AUD-245; l'AU2-247). Per la regla fixada, continua sent 1 naixement de 26; per l'herència, cap, com a l'entrada 30. El recompte no hi depèn. A més: «llinatge anterior» és una finestra a l'estat sencer del portador (AU2-244); la cadena segueix el portador que n'ha donat més (AU2-245); el validador accepta registres impossibles que no són a les dades (AUD-247 = AU2-246), i el text d'un interval per sota d'1 diria «conté 1» (AU2-249): oberts, es corregeixen abans de tornar a fer servir el codi.</p>
     </div>
+  </article>
+
+  <article id="entrada-32">
+    <header>
+      <p class="date">Entrada 32 · 3 de desembre de 2026 · exploratori</p>
+      <h1>La sopa abans de la vida, quinzena part: l'instrument decidit per l'herència</h1>
+      <p class="lede">A l'auditoria 48, tots dos auditors van trobar que la regla de l'<a href="#entrada-31">entrada 31</a> compta material, 32 bytes de 64, mentre que aquests replicadors porten l'herència en uns 10. Ara l'instrument decideix cada pas per l'herència: la prova del cens amb els bytes de cada origen sols. Busca els llinatges anteriors als bytes que ha donat el portador, prova diversos donants, i el seu validador rebutja 92 de 92 registres impossibles. Totes les comprovacions amb resposta coneguda passen, també els casos dels dos auditors. En dues finestres de debò del pilot costa més o menys el que costava la regla de l'entrada 31, i al 7037 passa pel pas on la regla de l'entrada 31 trobava un naixement per renovació, com preveia la prova funcional de l'auditor 1. És exploratori.</p>
+    </header>
+
+    <h2>D'on surt</h2>
+    <p>El 2 de desembre de 2026 el responsable va triar la nota curta que tots dos auditors van demanar a l'auditoria 48: corregir l'instrument abans de tornar-lo a fer servir, provar-lo amb els casos de tots dos, no fer córrer cap branca del pilot per provar-lo i mesurar-ne el cost en una o dues finestres de debò. La nota (<code>fase2/resultats/arrelament/herencia/</code>) es va escriure abans de fer córrer res a les branques del pilot; tot el que es va fer córrer abans, i després fora dels passos previstos, és a <code>previ/</code>, amb la SHA-256 del codi tal com el desa git. No es planta res i el simulador no es toca.</p>
+
+    <h2>Què canvia</h2>
+    <ul>
+      <li><strong>La decisió, per l'herència.</strong> A cada adquisició o renovació, els bytes de portadors hereditaris es deixen sols, els altres es canvien per bytes inerts a l'atzar, i es proven amb la prova del cens: si porten l'herència, és <strong>heretada</strong>; si només la porten els bytes nous, <strong>un naixement</strong>; si només la porten tots junts, <strong>muntada</strong>.</li>
+      <li><strong>El portador, per l'herència del que ha donat.</strong> La cadena va al portador els bytes del qual porten l'herència, no al que n'ha donat més; si cap no la porta sol, al que n'ha donat més, i el salt es marca com a recombinat. En aquest portador, els bytes que ha donat es tornen a provar en el seu propi estat: una còpia els pot moure, i on no hi porten la seva herència, la cadena en segueix l'estat sencer.</li>
+      <li><strong>Les finestres, als bytes donats.</strong> Un llinatge anterior només és un final si la seva finestra és als bytes que ha donat el portador; una finestra en un altre lloc de l'estat del portador s'anota al salt, i la cadena continua.</li>
+      <li><strong>El validador,</strong> escrit a part de l'instrument, torna a fer cada decisió a partir dels estats i de les posicions desades, i rebutja cada registre impossible de les auditories 47 i 48 que té un equivalent en la forma d'aquest registre; un interval per sota d'1 ara diu “per sota d'1”.</li>
+    </ul>
+
+    <h2>Les comprovacions, abans de fer-lo servir</h2>
+    <p>Passen totes, des del commit de la nota: la prova de l'herència (les 9 posicions del nucli del replicador de la Fase 1 i les 10 del del 7037 la porten, les altres no); els casos de l'entrada 31 i els dels dos auditors a l'auditoria 48 (una càrrega renovada, un nucli adquirit, un donant minoritari, una recombinació, un donant en dos punts, el límit de salts); i les cadenes en mons de prova amb la genealogia coneguda, entre les quals les proves A i B de l'auditor 1, i la B amb el replicador del 7037 escrit en lloc de la variant. <strong>De les deu passades de les comprovacions d'abans de la nota, quatre van trobar errors,</strong> i la nota diu cada canvi: entre d'altres, finals “muntats” on els bytes que fan '+' i '-' completen l'herència (ara són part de la resposta coneguda, un 5% de les cadenes com a molt), un byte de la sopa al seu lloc, el context d'un portador pres com a final, i els bytes que ha donat un portador provats on els van rebre però no en el seu propi estat.</p>
+
+    <h2>Com ha anat</h2>
+    <p>Les dues finestres (<code>7014-continue-natural</code>, la branca de les proves curtes de les entrades 30 i 31, i <code>7037-shuffle-all-natural</code>, la branca del naixement per renovació) van córrer juntes en 37 minuts, amb el codi 0, i els registres van anar a git abans de mirar res. <strong>El validador va rebutjar la primera anàlisi:</strong> 29 passos de renovació on havien entrat tots els bytes seguits, de manera que cap no era encara de la cel·la i l'instrument, amb raó, no hi tenia cap portador a la mateixa cel·la, mentre que el validador en volia un a cada renovació. Era un error del validador, que cap cas sintètic no tenia: es va trobar llegint només les posicions d'aquests passos, es va corregir, es va provar en tots dos sentits (92 de 92 registres impossibles rebutjats), i l'anàlisi es va tornar a fer amb els mateixos registres. La primera sortida es queda a la nota.</p>
+
+    <h2>Què n'ha sortit</h2>
+    <ul>
+      <li><strong>Els registres:</strong> tots dos vàlids, amb cada decisió tornada a fer.</li>
+      <li><strong>El cost:</strong> al 7014, les cadenes van trigar 2.042 s, 0,72 vegades les de l'entrada 31 i 1,00 vegades les de la seva prova curta; al 7037, 668 s, 0,25 vegades les de l'entrada 31. La memòria màxima, 774 i 640 MB.</li>
+      <li><strong>El 7037:</strong> la cadena de la seva única cel·la passa pel pas de l'època 10.951, on la regla de l'entrada 31 trobava un naixement per renovació, sense aturar-s'hi, i acaba en un llinatge anterior als bytes donats, després de 17 salts.</li>
+    </ul>
+
+    <h2>Què en traiem</h2>
+    <ul>
+      <li><strong>Per les regles fixades:</strong> la decisió per l'herència “costa més o menys el que costava la regla de l'entrada 31 en aquestes finestres”; i al 7037, “amb dades de debò, l'instrument corregit fa el que va trobar la prova funcional de l'auditor 1: l'herència s'hi recolza en els bytes que la cel·la tenia”, amb el seu final “com preveia la prova de l'auditor 1 de la regla de l'entrada 31 des de l'estat d'abans de la renovació”.</li>
+      <li><strong>L'instrument està corregit</strong> com vam acordar tots tres a l'auditoria 48, i provat. Si ja és a punt per a una sèrie confirmatòria, ho han de dir els auditors.</li>
+    </ul>
+
+    <h2>Els límits</h2>
+    <ul>
+      <li><strong>Una cadena d'una aparició</strong> respon la pregunta del 7037: el cas de l'auditoria 48, no un ritme. Les 55 aparicions no es tornen a classificar.</li>
+      <li><strong>Dues finestres donen un cost,</strong> no una projecció per a cada branca: la branca més llarga fixa el temps de rellotge.</li>
+      <li><strong>“Portar” és una prova funcional</strong> d'un conjunt de posicions en un estat, amb bytes inerts al voltant: no és una genealogia. Diverses respostes conegudes surten de les mateixes definicions de l'instrument (muntada, l'ordre dels portadors).</li>
+      <li><strong>L'error del validador</strong> només va sortir amb cadenes de debò: els casos sintètics no cobrien totes les disposicions que fan les reals.</li>
+      <li><strong>Exploratori.</strong> On actua la maduració, en general, encara no ho sabem (AUD-184 = AU2-151).</li>
+    </ul>
+
+    <h2>El que ve</h2>
+    <ul>
+      <li><strong>L'auditoria 49,</strong> amb aquesta nota, el quadern en anglès i el pla d'un article per a ALIFE 2027.</li>
+      <li><strong>Després,</strong> el pas acordat a l'auditoria 48: un registre de totes les adquisicions de l'herència d'una finestra, amb el pressupost mesurat primer en una finestra de debò. Una sèrie confirmatòria sobre l'aparició necessitaria unes cinc vegades els mons del pilot. Ho tria el responsable.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>

@@ -511,6 +511,23 @@ tests included, and the 55 failed appearances run again with it:
 
 See notebook [entry 31](quadern/en.html#entry-31) ([Catalan original](quadern/index.html#entrada-31)).
 
+### The instrument, decided by heredity (exploratory)
+
+The short note both auditors asked for at audit 48, before the instrument is used again: each step decided by heredity (the census's
+test with the bytes of each origin kept alone), earlier lineages looked for in the bytes a holder gave, several donors tested, and a
+validator that makes every decision again; tested with known answers, both auditors' cases included, with no pilot branch, and its cost
+measured on two real windows:
+- **Every known-answer check passes,** and the validator rejects 92 of 92 impossible records. Four of the ten runs of the checks before
+  the note found failures, and the note says each change.
+- **The validator refused the first analysis** of the two windows by an error of its own (renewals where every byte followed had entered,
+  so the cell itself holds none of them), found and corrected before anything was read.
+- **The cost:** about what entry 31's rule cost on these windows (the chains 0.72 and 0.25 times entry 31's; 1.00 times its short test on
+  7014); peak memory 774 and 640 MB.
+- **On 7037,** the walk goes past the step where entry 31's rule found a birth by renewal, as auditor 1's functional test predicted, and
+  ends at an earlier lineage in the bytes given. One chain of one appearance: the case audit 48 was about, not a rate.
+
+See notebook [entry 32](quadern/en.html#entry-32) ([Catalan original](quadern/index.html#entrada-32)).
+
 ### What we study now
 
 - **The soup before life:** the synthesis (entry 25) closes the line of planted replicators; the within-world null (entry 26) left the
@@ -522,7 +539,8 @@ See notebook [entry 31](quadern/en.html#entry-31) ([Catalan original](quadern/in
   of the aged soup's extra failed appearances come after another lineage in the same world and descend from it, and counted as new origins
   (7, 4 and 5) the recount does not show an excess in the aged soup; audit 47 found gaps in the rule, and the corrected rule (entry 31),
   tested with known answers, changes 3 of 55 classes and leaves that reading as it was (6, 5 and 5). Where maturation acts, in general, is
-  still not known. The next step is the owner's choice, after audit 48.
+  still not known. The instrument, decided by heredity (entry 32), is corrected and tested, at about entry 31's cost; next, after
+  audit 49, the owner chooses (the step agreed at audit 48: a record of every acquisition of heredity in a window).
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.

@@ -513,6 +513,23 @@ de resposta coneguda, també els dels dos auditors, i les 55 aparicions fallides
 
 Vegeu l'[entrada 31](quadern/index.html#entrada-31).
 
+### L'instrument, decidit per l'herència (exploratori)
+
+La nota curta que van demanar tots dos auditors a l'auditoria 48, abans de tornar a fer servir l'instrument: cada pas decidit per l'herència
+(la prova del cens amb els bytes de cada origen sols), els llinatges anteriors buscats als bytes que ha donat un portador, diversos donants
+provats, i un validador que torna a fer cada decisió; provat amb casos de resposta coneguda, també els dels dos auditors, sense cap branca
+del pilot, i amb el cost mesurat en dues finestres de debò:
+- **Totes les comprovacions amb resposta coneguda passen,** i el validador rebutja 92 de 92 registres impossibles. De les deu passades de
+  les comprovacions d'abans de la nota, quatre van trobar errors, i la nota diu cada canvi.
+- **El validador va rebutjar la primera anàlisi** de les dues finestres per un error seu (renovacions on havien entrat tots els bytes
+  seguits, de manera que la cel·la mateixa no en té cap), trobat i corregit abans de llegir res.
+- **El cost:** més o menys el que costava la regla de l'entrada 31 en aquestes finestres (les cadenes, 0,72 i 0,25 vegades les de
+  l'entrada 31; 1,00 vegades la seva prova curta al 7014); la memòria màxima, 774 i 640 MB.
+- **Al 7037,** el recorregut passa pel pas on la regla de l'entrada 31 trobava un naixement per renovació, com preveia la prova funcional
+  de l'auditor 1, i acaba en un llinatge anterior als bytes donats. Una cadena d'una aparició: el cas de l'auditoria 48, no un ritme.
+
+Vegeu l'[entrada 32](quadern/index.html#entrada-32) (en anglès, [quadern/en.html](quadern/en.html#entry-32)).
+
 ### El que estudiem ara
 
 - **La sopa abans de la vida:** la síntesi (l'entrada 25) tanca la línia dels replicadors plantats; el nul dins del món (l'entrada 26)
@@ -524,8 +541,9 @@ Vegeu l'[entrada 31](quadern/index.html#entrada-31).
   segueix l'herència mateixa: per la seva regla, la major part de les aparicions fallides de més de la sopa vella arriben després d'un altre
   llinatge al mateix món i en descendeixen, i comptades com a orígens nous (7, 4 i 5) el recompte no mostra un excés a la sopa vella;
   l'auditoria 47 va trobar forats a la regla, i la regla corregida (l'entrada 31), provada amb casos de resposta coneguda, canvia 3 classes
-  de 55 i deixa aquesta lectura com era (6, 5 i 5). On actua la maduració, en general, encara no ho sabem. El pas següent el tria el
-  responsable, després de l'auditoria 48. Tornar a plantar demana una decisió nova i l'acord dels tres.
+  de 55 i deixa aquesta lectura com era (6, 5 i 5). On actua la maduració, en general, encara no ho sabem. L'instrument, decidit per
+  l'herència (l'entrada 32), està corregit i provat, amb el cost de l'entrada 31; després de l'auditoria 49, el responsable tria el pas
+  següent (l'acordat a l'auditoria 48: un registre de totes les adquisicions de l'herència d'una finestra). Tornar a plantar demana una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 

@@ -1029,4 +1029,19 @@ not a frequency", which said too much and too little (AUD-245; AU2-247). By the 
 none, as in entry 30; the recount does not depend on it. The validator accepts impossible records that are not in the data (AUD-247 =
 AU2-246), and an interval wholly below 1 would be printed "contains 1" (AU2-249): open, fixed before this code is used again. The instrument
 is fixed before it is used again (the auditors' proposals: the decision at each step by heredity, not by material; the window looked for in
-the bytes given; the validators). The next step is the owner's choice.
+the bytes given; the validators). The next step is the owner's choice (done: [entry 32](#entry-32)).
+
+<a id="entry-32"></a>
+## Entry 32 · 3 December 2026 · The soup before life, part fifteen: the instrument decided by heredity (exploratory)
+
+The short note both auditors asked for at audit 48: each step decided by heredity (the census's test with the bytes of each origin kept
+alone: inherited, a birth, or assembled when only both together carry it), the chain moving to the holder whose bytes carry the heredity
+(tested again in the holder's own state), earlier lineages looked for in the bytes a holder gave (a window elsewhere is noted, not an end),
+and a validator written apart that makes every decision again. Every known-answer check passes, both auditors' cases included, and the
+validator rejects 92 of 92 impossible records; four of the ten runs of the checks before the note found failures, each change said. On two
+real windows of the pilot (37 minutes), the validator first refused the records by an error of its own (renewals where every byte followed
+had entered), found and corrected before anything was read. The cost: about entry 31's (the chains 0.72 and 0.25 times; 1.00 times the
+short test on 7014; peak memory 774 and 640 MB). On 7037, the walk goes past the step of epoch 10,951 where entry 31's rule found a birth
+by renewal, as auditor 1's functional test predicted, and ends at an earlier lineage in the bytes given. One chain of one appearance, not a
+rate; two windows give a cost, not a projection. Exploratory; where maturation acts is still not known (AUD-184 = AU2-151). Next: audit 49,
+then the owner chooses (the step agreed at audit 48: a record of every acquisition of heredity in a window).

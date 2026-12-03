@@ -44,6 +44,7 @@
     <a href="#entry-29">Entry 29</a>
     <a href="#entry-30">Entry 30</a>
     <a href="#entry-31">Entry 31</a>
+    <a href="#entry-32">Entry 32</a>
   </nav>
 
   <div class="pending" id="translation">
@@ -3090,6 +3091,59 @@
     <div class="pending">
       <p><strong>Correction from audit 48 (1 December 2026).</strong> Both auditors reproduce the note (auditor 1 has run two branches again, 7037 and 7035, and looked closely at 7037's birth; auditor 2 has redone the analysis, the recount and the geometry of the interactions) and accept it as exploratory; neither asks for anything to be computed again or planted, and for both the instrument is not yet ready for a confirmatory series. The outputs do not change; the text above is the corrected one. It said that 7037's birth was “a new program made inside a cell that was already heritable, the case the old rule could not see”, and that “one case is not a frequency”. It said too much and too little: the rule counts material (32 bytes of 64) and these replicators' heredity sits in about 10 bytes, and that birth keeps the bytes that carry its heredity (AUD-245; AU2-247). By the fixed rule, it is still 1 birth of 26; by heredity, none, as in entry 30. The recount does not depend on it. Also: “earlier lineage” is a window in the holder's whole state (AU2-244); the chain follows the holder that gave most (AU2-245); the validator accepts impossible records that are not in the data (AUD-247 = AU2-246), and the text for an interval below 1 would say “contains 1” (AU2-249): open, they are fixed before the code is used again.</p>
     </div>
+  </article>
+
+  <article id="entry-32">
+    <header>
+      <p class="date">Entry 32 · 3 December 2026 · exploratory</p>
+      <h1>The soup before life, part fifteen: the instrument decided by heredity</h1>
+      <p class="lede">At audit 48, both auditors found that the rule of <a href="#entry-31">entry 31</a> counts material, 32 bytes of 64, while these replicators carry their heredity in about 10. Now the instrument decides each step by heredity: the census's test with the bytes of each origin kept alone. It looks for earlier lineages in the bytes the holder gave, tests several donors, and its validator rejects 92 of 92 impossible records. Every known-answer check passes, both auditors' cases included. On two real windows of the pilot it costs about what entry 31's rule cost, and on 7037 it goes past the step where entry 31's rule found a birth by renewal, as auditor 1's functional test predicted. It is exploratory.</p>
+    </header>
+
+    <h2>Where it comes from</h2>
+    <p>On 2 December 2026 the owner chose the short note both auditors asked for at audit 48: correct the instrument before it is used again, test it with the cases of both, run no pilot branch to test it, and measure its cost on one or two real windows. The note (<code>fase2/resultats/arrelament/herencia/</code>) was written before anything was run on the pilot's branches; everything run before it, and after it outside the planned steps, is in <code>previ/</code>, with the SHA-256 of the code as git keeps it. Nothing is planted and the simulator is not touched.</p>
+
+    <h2>What changes</h2>
+    <ul>
+      <li><strong>The decision, by heredity.</strong> At each acquisition or renewal, the bytes from heritable holders are kept alone, the others replaced by inert random bytes, and tested with the census's test: if they carry the heredity, it is <strong>inherited</strong>; if only the new bytes carry it, <strong>a birth</strong>; if only both together, <strong>assembled</strong>.</li>
+      <li><strong>The holder, by the heredity of what it gave.</strong> The chain moves to the holder whose bytes carry the heredity, not to the one that gave most; if none does alone, to the one that gave most, and the hop is marked recombined. At that holder, the bytes it gave are tested again in its own state: a copy can move them, and where they do not carry its heredity there, the chain follows its whole state.</li>
+      <li><strong>The windows, in the bytes given.</strong> An earlier lineage is an end only if its window is in the bytes the holder gave; a window elsewhere in the holder's state is noted on the hop, and the chain goes on.</li>
+      <li><strong>The validator,</strong> written apart from the instrument, makes every decision again from the states and the positions saved, and rejects every impossible record of audits 47 and 48 that has a counterpart in this record's form; an interval below 1 now reads “below 1”.</li>
+    </ul>
+
+    <h2>The checks, before using it</h2>
+    <p>All pass, from the note's commit: the heredity test (the 9 core positions of the Phase 1 replicator and the 10 of 7037's carry it, the others do not); entry 31's cases and both auditors' cases of audit 48 (a payload renewed, a core acquired, a minority donor, a recombination, a donor at two points, the cap of hops); and the chains in test worlds with a known genealogy, auditor 1's tests A and B among them, and B with 7037's replicator written instead of the variant. <strong>Of the ten runs of the checks before the note, four found failures,</strong> and the note says each change: among them, ends “assembled” where bytes made by '+' and '-' complete the heredity (now part of the known answer, 5% of the chains at most), a byte of the soup in place, a holder's context taken as an end, and the bytes a holder gave tested where they were received but not in its own state.</p>
+
+    <h2>How it went</h2>
+    <p>The two windows (<code>7014-continue-natural</code>, the branch of entries 30 and 31's short tests, and <code>7037-shuffle-all-natural</code>, the branch of the birth by renewal) ran together in 37 minutes, with exit code 0, and the records went into git before anything was looked at. <strong>The first analysis was refused by the validator:</strong> 29 renewal steps where every byte followed had entered, so none was still the cell's own and the instrument rightly had no holder in the cell itself, while the validator wanted one at every renewal. It was an error of the validator, which no synthetic case had: it was found by reading only those steps' positions, corrected, tested both ways (92 of 92 impossible records rejected), and the analysis was run again on the same records. The first output stays in the note.</p>
+
+    <h2>What came out</h2>
+    <ul>
+      <li><strong>The records:</strong> both valid, with every decision made again.</li>
+      <li><strong>The cost:</strong> on 7014, the chains took 2,042 s, 0.72 times entry 31's and 1.00 times its short test's; on 7037, 668 s, 0.25 times entry 31's. The peak memory, 774 and 640 MB.</li>
+      <li><strong>7037:</strong> the chain of its one cell goes past the step of epoch 10,951, where entry 31's rule found a birth by renewal, without stopping, and ends at an earlier lineage in the bytes given, after 17 hops.</li>
+    </ul>
+
+    <h2>What we take from it</h2>
+    <ul>
+      <li><strong>By the fixed rules:</strong> the decision by heredity “costs about what entry 31's rule cost on these windows”; and on 7037, “on real data, the corrected instrument does what auditor 1's functional test found: the heredity there rests on the bytes the cell had”, with its end “as auditor 1's test of entry 31's rule from the state before the renewal predicted”.</li>
+      <li><strong>The instrument is corrected</strong> as the three of us agreed at audit 48, and tested. Whether it is ready for a confirmatory series is for the auditors to say.</li>
+    </ul>
+
+    <h2>The limits</h2>
+    <ul>
+      <li><strong>One chain of one appearance</strong> answers 7037's question: the case audit 48 was about, not a rate. The 55 appearances are not classified again.</li>
+      <li><strong>Two windows give a cost,</strong> not a projection for every branch: the longest branch sets the wall clock.</li>
+      <li><strong>“Carries” is a functional test</strong> of a set of positions in one state, with inert bytes around them: not a genealogy. Several known answers come from the instrument's own definitions (assembled, the holders' order).</li>
+      <li><strong>The validator's error</strong> showed up only on real chains: the synthetic cases did not cover every arrangement the real ones make.</li>
+      <li><strong>Exploratory.</strong> Where maturation acts, in general, is still not known (AUD-184 = AU2-151).</li>
+    </ul>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><strong>Audit 49,</strong> with this note, the English notebook and the plan of a paper for ALIFE 2027.</li>
+      <li><strong>Then,</strong> the step agreed at audit 48: a record of every acquisition of heredity in a window, its budget measured first on a real window. A confirmatory series on appearance would need some five times the pilot's worlds. The owner chooses.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>
