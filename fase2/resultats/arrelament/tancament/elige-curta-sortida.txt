@@ -1,0 +1,40 @@
+The instrument, closed: the window rule, chosen on the test worlds (exploratory). The code: 81d66481, v16.15.1.
+The rules tried: 16 of 16, 15 of 16, 14 of 16, 13 of 16, 12 of 16; the run, with 16 of 16 (entry 32's), every look at a window logged. THE SHORT TEST: 8 chains a world, no tria.json.
+   d. the replicator, a lineage detected before (entry 32's d)
+      (8 chains of 1828 heritable cells; 6 s; 8 looks at a window)
+   A (auditor 1), no mutations, 200 epochs
+      (8 chains of 891 heritable cells; 56 s; 909 looks at a window)
+   A (auditor 1), the pilot's mutations (0.00024), 400 epochs
+      (8 chains of 165 heritable cells; 118 s; 1471 looks at a window)
+   A (auditor 1), the pilot's mutations, 400 epochs, another seed
+      (8 chains of 204 heritable cells; 108 s; 1754 looks at a window)
+   B (auditor 1), the variant, no mutations; 4 cells (2 × 2) beside the replicator's planting, at epoch 150
+      (5 chains of 5 heritable cells; 8 s; 432 looks at a window)
+   B (auditor 1), the variant, no mutations; 4 cells far from it, at 150
+      (4 chains of 4 heritable cells; 6 s; 380 looks at a window)
+   B (auditor 1), the variant, the pilot's mutations; 4 cells beside, at 150
+      (0 chains of 0 heritable cells; 0 s; 0 looks at a window)
+   B (auditor 1), the variant, no mutations; 36 cells (6 × 6) far, at 150, when the replicator is there
+      (8 chains of 19 heritable cells; 15 s; 686 looks at a window)
+   B (auditor 1), the variant, the control: the same 36 cells, at 30, before the replicator reaches them
+      (8 chains of 489 heritable cells; 257 s; 1209 looks at a window)
+   B with R22 written instead of the variant, no mutations; 4 cells (2 × 2) beside the replicator's planting, at epoch 150
+      (8 chains of 2012 heritable cells; 190 s; 1044 looks at a window)
+   B with R22 written instead of the variant, no mutations; 4 cells far from it, at 150
+      (0 chains of 0 heritable cells; 0 s; 0 looks at a window)
+   B with R22 written instead of the variant, the pilot's mutations; 4 cells beside, at 150
+      (8 chains of 1955 heritable cells; 139 s; 908 looks at a window)
+   B with R22 written instead of the variant, no mutations; 36 cells (6 × 6) far, at 150, when the replicator is there
+      (8 chains of 1857 heritable cells; 155 s; 929 looks at a window)
+   B with R22 written instead of the variant, the control: the same 36 cells, at 30, before the replicator reaches them
+      (8 chains of 2872 heritable cells; 511 s; 1595 looks at a window)
+
+Under each rule (the ends of the same chains):
+   16 of 16: d, of 8 chains, 8 at the earlier lineage, 0 at the planting (the lineage missed), 0 elsewhere; A and B, chains at the earlier lineage (they do not descend from it): 0; hops, all worlds: 2627
+   15 of 16: d, of 8 chains, 8 at the earlier lineage, 0 at the planting (the lineage missed), 0 elsewhere; A and B, chains at the earlier lineage (they do not descend from it): 0; hops, all worlds: 2627
+   14 of 16: d, of 8 chains, 8 at the earlier lineage, 0 at the planting (the lineage missed), 0 elsewhere; A and B, chains at the earlier lineage (they do not descend from it): 0; hops, all worlds: 2627
+   13 of 16: d, of 8 chains, 8 at the earlier lineage, 0 at the planting (the lineage missed), 0 elsewhere; A and B, chains at the earlier lineage (they do not descend from it): 0; hops, all worlds: 2627
+   12 of 16: d, of 8 chains, 8 at the earlier lineage, 0 at the planting (the lineage missed), 0 elsewhere; A and B, chains at the earlier lineage (they do not descend from it): 0; hops, all worlds: 2627
+
+The rule chosen (the fewest chains of d at the planting among the rules with no chain of A or B at the earlier lineage; a tie, the larger number): 16 of 16.
+tria.json not written (the short test). (49249 census tests of kept and inert bytes, 1700 s)
