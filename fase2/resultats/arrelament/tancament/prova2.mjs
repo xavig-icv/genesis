@@ -795,7 +795,10 @@ out('\n4. The validator fails closed (valida2.mjs), with a synthetic record and 
     ['a hop that does not move to the holder the heredity gives', (L) => { H0(L).to = C200 + 2; }],
     ['the earlier lineage\'s window not in its state', (L) => { A(L)[1].chain.state = NOT; }],
     ['an earlier lineage on a walk with fewer bytes than a window', (L) => { const ch = A(L)[1].chain; ch.where = 'walk'; ch.hops = []; ch.cell = C200; ch.epoch = 9200; ch.phase = 'I'; ch.held = '0000000000000fff'; }],
-    ['an earlier lineage on a walk whose window lies outside the bytes followed', (L) => { const ch = A(L)[1].chain; ch.where = 'walk'; ch.hops = []; ch.cell = C200; ch.epoch = 9200; ch.phase = 'I'; ch.held = '7fff7fff7fff7fff'; }],
+    // every 16 bytes in a row hold one byte fewer than the window rule needs (T - 1 of every 16), so no window of it lies in the bytes
+    // followed under that rule. Built from the rule since prova-2: the first run's output (prova-sortida.txt) had 15 of every 16 written in,
+    // which is impossible with the rule of 16 only, and the validator rightly accepted it with the rule chosen, 15
+    ['an earlier lineage on a walk whose window lies outside the bytes followed', (L) => { const ch = A(L)[1].chain; ch.where = 'walk'; ch.hops = []; ch.cell = C200; ch.epoch = 9200; ch.phase = 'I'; ch.held = mk(range(0, P).filter((i) => i % 16 < T - 1)); }],
     ['older not at the window\'s start', (L) => { L[2].cells[0].chain.epoch = 8050; }],
     ['an unresolved end with too few hops', (L) => { A(L)[0].chain = { end: 'unresolved', why: 'hops', cell: C100, recombined: 0, hops: [] }; }],
     ['a reference lineage\'s cell followed after one that reached a birth', (L) => { L[2].cells.push({ cell: C402, chain: birth(C402, 8900) }); }],
