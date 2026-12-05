@@ -45,6 +45,7 @@
     <a href="#entry-30">Entry 30</a>
     <a href="#entry-31">Entry 31</a>
     <a href="#entry-32">Entry 32</a>
+    <a href="#entry-33">Entry 33</a>
   </nav>
 
   <div class="pending" id="translation">
@@ -3147,6 +3148,55 @@
     <div class="pending">
       <p><strong>Correction from audit 49 (3 December 2026).</strong> Both auditors reproduce the note (auditor 1 has also run the checks in full with the test worlds, which pass with the final code, run 7014 again and read both records with code of their own; auditor 2 has checked both packages and run the checks and counterexamples of their own) and accept the instrument as exploratory on these two windows; neither asks for anything to be computed again or planted, and for both it is not yet ready for the record of every acquisition, nor for a confirmatory series. The outputs do not change; the text above is the corrected one. It said “with every decision made again”: it is every stop's decision, and the walk between two stops is checked by re-running the branch, not by the validator (AUD-250). On 7037, the chain reaches its end through a hop where it follows a holder's whole state, which the instrument does not test; auditor 1's test of necessity, a posteriori, says it is right there (AUD-249). And the step of 10,951 is a deletion: the cell's own program copied the first arm of the dominant group's replicator, reversed, over its 13-byte centre, which its heredity does not need. The prediction held in its class, not in its place. Open, and fixed before the instrument is used again: an earlier lineage's window is missed by one byte (AUD-248), a holder's whole state is followed without testing that it needs the bytes it gave (AUD-249), and the validator neither compares a state it already saves nor checks the SHA-256 of the pilot's records (AUD-250, AU2-250). It also said that four of the ten runs before the note “found failures”: five printed a failure, four errors and the case that cannot be made.</p>
     </div>
+  </article>
+
+  <article id="entry-33">
+    <header>
+      <p class="date">Entry 33 · 5 December 2026 · exploratory</p>
+      <h1>The soup before life, part sixteen: the instrument, closed</h1>
+      <p class="lede">At audit 49, both auditors found what the instrument of <a href="#entry-32">entry 32</a> still lacked. This short note closes it, on test worlds and on entry 32's two records, with no pilot branch. An earlier lineage's window now counts with 15 of its 16 bytes, the rule chosen on the test worlds by a rule fixed before; whether a holder needs the bytes it gave is tested; and the validator checks what it did not. The first run of the checks failed on one case of mine, built for the old rule; corrected and run again, every check passes. On entry 32's records, 6 of the 11 chains change their end, all by the window rule, and neither an appearance's class nor 7037's answer changes. It is exploratory.</p>
+    </header>
+
+    <h2>Where it comes from</h2>
+    <p>At audit 49 (3 December 2026) both auditors accepted the instrument decided by heredity as exploratory on its two windows, but for neither was it yet ready for the record of every acquisition of heredity in a window. Auditor 1 found that an earlier lineage's window is missed by one byte (AUD-248), and that a holder's whole state is followed without testing that it needs the bytes it gave (AUD-249); both found the validator incomplete (AUD-250, AU2-250). On 3 December 2026 the owner chose the short note that closes it, with the paper's draft. The note (<code>fase2/resultats/arrelament/tancament/</code>) was written before computing; everything run for it outside the planned steps is in <code>previ/</code>, with the SHA-256 of the code as git keeps it. No pilot branch is run, nothing is planted and the simulator is not touched.</p>
+
+    <h2>What changes</h2>
+    <ul>
+      <li><strong>The windows.</strong> A window of a lineage detected before counts if enough of its 16 bytes are among the bytes the holder gave (or, on a walk, among the bytes followed); the window itself must still be in the state, exact. How many is chosen on the test worlds by a rule fixed before: among the rules under which no chain of auditor 1's tests A and B, which do not descend from the earlier lineage, ends there, the one under which the fewest chains of test d end at the replicator's planting; a tie, the larger number.</li>
+      <li><strong>The holder's need.</strong> Where the bytes a holder gave do not carry its heredity in its own state, its state without them is tested: if it is still heritable, the holder does not need them, and the receiver's heredity was <strong>made at the copy</strong>, an end of its own; if not, its whole state is followed, as before.</li>
+      <li><strong>The bytes moved within a cell</strong> are the same material: a new replicator that a heritable cell makes from its own bytes comes out inherited, by definition, and the record says how many bytes moved. <strong>An end reached through a recombined hop</strong> says so.</li>
+      <li><strong>The validator</strong> now checks the pilot's records against their SHA-256, and that after a hop to the step's own cell the next state followed is that step's state before.</li>
+    </ul>
+
+    <h2>How it went</h2>
+    <p>The choice ran first, on 14 test worlds (6,442 s). <strong>Then the checks stopped the computation:</strong> one case of the validator, an impossible record I had written by hand for the rule of 16, was accepted, because under the rule chosen it is possible. It was an error in how the check was built, not in the instrument nor in the validator. The outputs went into git as they came out; the record is now built from the rule, the change is declared in the note, and the checks and the re-reading of the records were run again from the correction's commit. The first outputs stay in the note.</p>
+
+    <h2>What came out</h2>
+    <ul>
+      <li><strong>The rule:</strong> no rule, from 16 down to 12, sends any of the 1,228 chains of A and B to the earlier lineage. With 16, 3 of d's 150 chains end at the planting; from 15 down, none. By the rule fixed, <strong>15 of 16</strong>.</li>
+      <li><strong>The checks:</strong> every check passes, audit 49's cases included (J: made at the copy; its counterpart: needed; K: inherited, by definition; the window missing one byte: an earlier lineage; the end through a recombined hop: said), and the validator rejects 112 of 112 impossible records.</li>
+      <li><strong>Entry 32's two records, read again</strong> without running anything: at the 8 hops to the step's own cell, the next state is that step's state before; the two holders tested need the bytes they gave; 6 of the 11 chains change their end, all in 7014 and all by the window rule (five reach an earlier lineage sooner, and one went from a birth to an earlier lineage); the hops go from 358 to 156. <strong>No appearance's class changes, and 7037's chain ends where it ended.</strong></li>
+    </ul>
+
+    <h2>What we take from it</h2>
+    <ul>
+      <li><strong>By the fixed rules:</strong> “the window rule of 15 of 16 keeps every chain of A and B away from the earlier lineage and leaves 0 of d's chains at the planting”; and “7037's answer stands with the closed instrument at its holders”.</li>
+      <li><strong>Ready?</strong> After the declared correction of one check, “the instrument is closed for what audit 49 found, at the holders; the walk's windows and the bytes moved are exercised by the next step's runs”. Whether the correction is acceptable is for audit 50 to judge.</li>
+    </ul>
+
+    <h2>The limits</h2>
+    <ul>
+      <li><strong>The rule fixed before said</strong> that if any check failed, the instrument was not ready and the records were not read. In the first run one check failed; it was a check I had built wrongly, and the correction, declared, came before the records were read, as with entry 32's validator. Running the checks again was not one of the note's steps.</li>
+      <li><strong>Known answers</strong> exist only where the tests made them, and some come from the instrument's own definitions (assembled, made at the copy, the bytes moved).</li>
+      <li><strong>The re-reading</strong> sees the holders' states, not the states inside a walk, and cannot count the bytes moved. Two windows are not a population, and the 55 appearances are not classified again.</li>
+      <li><strong>Exploratory,</strong> and not ready for a confirmatory series. Where maturation acts is still not known (AUD-184 = AU2-151).</li>
+    </ul>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><strong>Audit 50</strong> reviews this note with the paper's draft.</li>
+      <li><strong>If both auditors accept the correction,</strong> the budget of the record of every acquisition on one real window, in a note of its own. The owner chooses.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>

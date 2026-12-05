@@ -533,6 +533,23 @@ measured on two real windows:
 
 See notebook [entry 32](quadern/en.html#entry-32) ([Catalan original](quadern/index.html#entrada-32)).
 
+### The instrument, closed (exploratory)
+
+The short note that closes what audit 49 found in the instrument, on test worlds and on entry 32's two records, with no pilot branch:
+- **The window rule,** chosen on the test worlds by a rule fixed before: an earlier lineage's window counts with 15 of its 16 bytes among
+  the bytes given. Under no rule from 16 down to 12 does any of the 1,228 chains of auditor 1's tests A and B reach the earlier lineage;
+  with 16, 3 of test d's 150 chains end at the replicator's planting, and with 15, none.
+- **A holder's need** for the bytes it gave is tested (where it does not need them, the heredity was made at the copy); the bytes moved
+  within a cell and an end reached through a recombined hop are saved; the validator checks the pilot's records' SHA-256 and the state after
+  a hop to the step's own cell.
+- **The first run of the checks failed** on one validator case, an impossible record built by hand for the rule of 16, which is possible
+  with 15. Corrected (built from the rule), declared, and run again: every check passes, 112 of 112 impossible records rejected. Whether
+  the correction is acceptable is for audit 50.
+- **Entry 32's two records, read again:** 6 of the 11 chains change their end, all by the window rule; no appearance's class changes, and
+  7037's answer stands. Not ready for a confirmatory series.
+
+See notebook [entry 33](quadern/en.html#entry-33) ([Catalan original](quadern/index.html#entrada-33)).
+
 ### What we study now
 
 - **The soup before life:** the synthesis (entry 25) closes the line of planted replicators; the within-world null (entry 26) left the
@@ -545,7 +562,9 @@ See notebook [entry 32](quadern/en.html#entry-32) ([Catalan original](quadern/in
   (7, 4 and 5) the recount does not show an excess in the aged soup; audit 47 found gaps in the rule, and the corrected rule (entry 31),
   tested with known answers, changes 3 of 55 classes and leaves that reading as it was (6, 5 and 5). Where maturation acts, in general, is
   still not known. The instrument, decided by heredity (entry 32), is corrected and tested, at about entry 31's cost; audit 49 found it
-  not yet ready for a record of every acquisition of heredity in a window: first a short note that closes it. The owner chooses.
+  not yet ready for a record of every acquisition of heredity in a window, and the short note that closes it (entry 33) chooses its window
+  rule, passes its checks after a declared correction of one of them, and leaves 7037's answer as it was; audit 50 reviews it. The owner
+  chooses what comes next.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.

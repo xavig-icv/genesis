@@ -1049,4 +1049,19 @@ rate; two windows give a cost, not a projection. Exploratory; where maturation a
 (3 December 2026): both auditors reproduce the note and accept the instrument as exploratory on these two windows. The chain reaches 7037's
 end through a hop where it follows a holder's whole state, right there by auditor 1's test of necessity (a posteriori). Not yet ready for a
 record of every acquisition: an earlier lineage's window is missed by one byte, a holder's whole state is followed without a test of
-necessity, and the validators are to be completed; first a short note that closes it, with no pilot branch. The owner chooses.
+necessity, and the validators are to be completed; first a short note that closes it, with no pilot branch. The owner chooses (done:
+[entry 33](#entry-33)).
+
+<a id="entry-33"></a>
+## Entry 33 · 5 December 2026 · The soup before life, part sixteen: the instrument, closed (exploratory)
+
+The short note that closes what audit 49 found, on test worlds and on entry 32's two records, with no pilot branch. An earlier lineage's
+window now counts with 15 of its 16 bytes among the bytes given, the rule chosen on the test worlds by a rule fixed before: under no rule
+from 16 down to 12 does any of the 1,228 chains of auditor 1's tests A and B reach the earlier lineage, and with 16, 3 of test d's 150 chains
+end at the planting, with 15 none. Whether a holder needs the bytes it gave is tested (if not, the heredity was made at the copy); the bytes
+moved within a cell and an end through a recombined hop are saved; the validator checks the pilot's records' SHA-256 and the state after a
+hop to the step's own cell. The first run of the checks failed on one validator case, an impossible record built by hand for the rule of 16
+and possible with 15: corrected (built from the rule), declared and run again, every check passes, 112 of 112 impossible records rejected.
+On entry 32's records, 6 of the 11 chains change their end, all by the window rule; no appearance's class changes, and 7037's answer
+stands. The rule fixed before said a failed check meant not ready; whether the correction is acceptable is for audit 50. Exploratory, not
+ready for a confirmatory series; where maturation acts is still not known (AUD-184 = AU2-151).

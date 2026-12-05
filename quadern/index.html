@@ -44,6 +44,7 @@
     <a href="#entrada-30">Entrada 30</a>
     <a href="#entrada-31">Entrada 31</a>
     <a href="#entrada-32">Entrada 32</a>
+    <a href="#entrada-33">Entrada 33</a>
   </nav>
 
   <article id="entrada-1">
@@ -3133,6 +3134,55 @@
     <div class="pending">
       <p><strong>Correcció de l'auditoria 49 (03-12-2026).</strong> Tots dos auditors reprodueixen la nota (l'auditor 1 hi ha passat també les comprovacions senceres, amb els mons de prova, que amb el codi final passen, ha tornat a fer el 7014 i ha llegit els dos registres amb codi seu; l'auditor 2 ha comprovat els dos paquets i hi ha passat les comprovacions i contraexemples seus) i accepten l'instrument com a exploratori en aquestes dues finestres; cap no demana tornar a calcular res ni plantar, i per a tots dos encara no és a punt per al registre de totes les adquisicions ni per a una sèrie confirmatòria. Les sortides no canvien; el text de dalt és el corregit. Deia «amb cada decisió tornada a fer»: és cada decisió de les parades, i la caminada entre dues parades la comprova tornar a fer la branca, no el validador (AUD-250). Al 7037, la cadena arriba al final per un salt on segueix l'estat sencer d'un portador, cosa que l'instrument no prova; la prova de necessitat de l'auditor 1, a posteriori, diu que allà és correcte (AUD-249). I el pas de 10.951 és una deleció: el programa de la cel·la va copiar el primer braç del replicador del grup dominant, al revés, damunt del seu centre de 13 bytes, que la seva herència no necessita. La previsió s'ha complert en la classe, no en el lloc. Obertes, i es corregeixen abans de tornar a fer servir l'instrument: la finestra d'un llinatge anterior es perd per un byte (AUD-248), l'estat sencer d'un portador se segueix sense provar que necessiti els bytes que ha donat (AUD-249), i el validador ni compara un estat que ja desa ni comprova les SHA-256 dels registres del pilot (AUD-250, AU2-250). I ara diu que, de les deu passades d'abans de la nota, cinc van imprimir una fallada: les quatre que van trobar errors, i la del cas que no es pot fer.</p>
     </div>
+  </article>
+
+  <article id="entrada-33">
+    <header>
+      <p class="date">Entrada 33 · 5 de desembre de 2026 · exploratori</p>
+      <h1>La sopa abans de la vida, setzena part: l'instrument, tancat</h1>
+      <p class="lede">A l'auditoria 49, tots dos auditors van trobar el que encara li faltava a l'instrument de l'<a href="#entrada-32">entrada 32</a>. Aquesta nota curta el tanca, als mons de prova i als dos registres de l'entrada 32, sense cap branca del pilot. Ara la finestra d'un llinatge anterior compta amb 15 dels seus 16 bytes, la regla triada als mons de prova amb una regla fixada abans; es prova si un portador necessita els bytes que ha donat; i el validador comprova el que no comprovava. La primera passada de les comprovacions va fallar en un cas meu, fet per a la regla d'abans; corregit i tornat a fer córrer, totes les comprovacions passen. Als registres de l'entrada 32, 6 de les 11 cadenes canvien de final, totes per la regla de la finestra, i no canvia ni la classe de cap aparició ni la resposta del 7037. És exploratori.</p>
+    </header>
+
+    <h2>D'on surt</h2>
+    <p>A l'auditoria 49 (3 de desembre de 2026) tots dos auditors van acceptar l'instrument decidit per l'herència com a exploratori a les seves dues finestres, però per a cap dels dos no era a punt per al registre de totes les adquisicions de l'herència en una finestra. L'auditor 1 va trobar que la finestra d'un llinatge anterior es perd per un byte (AUD-248), i que se segueix l'estat sencer d'un portador sense provar que necessiti els bytes que ha donat (AUD-249); tots dos van trobar el validador incomplet (AUD-250, AU2-250). El 3 de desembre de 2026 el responsable va triar la nota curta que el tanca, amb l'esborrany de l'article. La nota (<code>fase2/resultats/arrelament/tancament/</code>) es va escriure abans de calcular; tot el que s'hi va fer córrer fora dels passos previstos és a <code>previ/</code>, amb la SHA-256 del codi tal com el desa git. No es fa córrer cap branca del pilot, no es planta res i el simulador no es toca.</p>
+
+    <h2>Què canvia</h2>
+    <ul>
+      <li><strong>Les finestres.</strong> Una finestra d'un llinatge detectat abans compta si prou bytes dels seus 16 són entre els que ha donat el portador (o, en una caminada, entre els que se segueixen); la finestra mateixa ha de continuar a l'estat, exacta. Quants, es tria als mons de prova amb una regla fixada abans: de les regles amb què cap cadena de les proves A i B de l'auditor 1, que no descendeixen del llinatge anterior, no hi acaba, la que deixa menys cadenes de la prova d a la plantada del replicador; si n'hi ha més d'una, el nombre més gran.</li>
+      <li><strong>La necessitat del portador.</strong> Quan els bytes que ha donat un portador no porten la seva herència en el seu propi estat, es prova el seu estat sense ells: si continua sent hereditari, el portador no els necessita, i l'herència del que els rep <strong>es va fer en la còpia</strong>, un final propi; si no, se segueix el seu estat sencer, com abans.</li>
+      <li><strong>Els bytes que es mouen dins d'una cel·la</strong> són el mateix material: un replicador nou que una cel·la hereditària fa amb els seus propis bytes surt heretat, per definició, i el registre diu quants bytes s'han mogut. <strong>Un final al qual s'arriba per un salt recombinat</strong> ho diu.</li>
+      <li><strong>El validador</strong> ara comprova els registres del pilot amb la seva SHA-256, i que, després d'un salt a la cel·la mateixa del pas, el següent estat que se segueix sigui l'estat d'abans d'aquell pas.</li>
+    </ul>
+
+    <h2>Com ha anat</h2>
+    <p>Primer es va fer la tria, a 14 mons de prova (6.442 s). <strong>Després, les comprovacions van aturar el càlcul:</strong> un cas del validador, un registre impossible que jo havia escrit a mà per a la regla de 16, es va acceptar, perquè amb la regla triada és possible. Era un error en com estava feta la comprovació, no de l'instrument ni del validador. Les sortides van anar a git tal com van sortir; el registre ara es fa a partir de la regla, el canvi es declara a la nota, i les comprovacions i la relectura dels registres es van tornar a fer córrer des del commit de la correcció. Les primeres sortides es queden a la nota.</p>
+
+    <h2>Què n'ha sortit</h2>
+    <ul>
+      <li><strong>La regla:</strong> cap regla, de 16 a 12, no porta cap de les 1.228 cadenes d'A i de B al llinatge anterior. Amb 16, 3 de les 150 cadenes de d acaben a la plantada; de 15 avall, cap. Per la regla fixada, <strong>15 de 16</strong>.</li>
+      <li><strong>Les comprovacions:</strong> totes passen, també els casos de l'auditoria 49 (J: fet en la còpia; el seu contrari: necessari; K: heretat, per definició; la finestra a la qual falta un byte: un llinatge anterior; el final per un salt recombinat: dit), i el validador rebutja 112 de 112 registres impossibles.</li>
+      <li><strong>Els dos registres de l'entrada 32, rellegits</strong> sense fer córrer res: als 8 salts a la cel·la mateixa del pas, el següent estat és l'estat d'abans d'aquell pas; els dos portadors provats necessiten els bytes que han donat; 6 de les 11 cadenes canvien de final, totes al 7014 i totes per la regla de la finestra (cinc arriben abans a un llinatge anterior, i una ha passat d'un naixement a un llinatge anterior); els salts passen de 358 a 156. <strong>No canvia la classe de cap aparició, i la cadena del 7037 acaba on acabava.</strong></li>
+    </ul>
+
+    <h2>Què en traiem</h2>
+    <ul>
+      <li><strong>Per les regles fixades:</strong> «la regla de la finestra de 15 de 16 manté totes les cadenes d'A i de B lluny del llinatge anterior i deixa 0 cadenes de d a la plantada»; i «la resposta del 7037 es manté amb l'instrument tancat als portadors».</li>
+      <li><strong>A punt?</strong> Després de la correcció declarada d'una comprovació, «l'instrument és tancat pel que va trobar l'auditoria 49, als portadors; les finestres de la caminada i els bytes moguts es posaran a prova a les tirades del pas següent». Si la correcció és acceptable, ho ha de dir l'auditoria 50.</li>
+    </ul>
+
+    <h2>Els límits</h2>
+    <ul>
+      <li><strong>La regla fixada abans deia</strong> que, si fallava alguna comprovació, l'instrument no era a punt i no es llegien els registres. A la primera passada en va fallar una; era una comprovació mal feta per mi, i la correcció, declarada, va arribar abans de llegir els registres, com amb el validador de l'entrada 32. Tornar a fer córrer les comprovacions no era cap dels passos de la nota.</li>
+      <li><strong>Les respostes conegudes</strong> només hi són on les han fetes les proves, i algunes surten de les definicions de l'instrument mateix (muntada, fet en la còpia, els bytes moguts).</li>
+      <li><strong>La relectura</strong> veu els estats dels portadors, no els de dins d'una caminada, i no pot comptar els bytes moguts. Dues finestres no són una població, i les 55 aparicions no es tornen a classificar.</li>
+      <li><strong>Exploratori,</strong> i no a punt per a una sèrie confirmatòria. On actua la maduració, encara no ho sabem (AUD-184 = AU2-151).</li>
+    </ul>
+
+    <h2>El que ve</h2>
+    <ul>
+      <li><strong>L'auditoria 50</strong> revisa aquesta nota amb l'esborrany de l'article.</li>
+      <li><strong>Si tots dos auditors accepten la correcció,</strong> el pressupost del registre de totes les adquisicions en una finestra de debò, en una nota pròpia. Ho tria el responsable.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>
