@@ -1,12 +1,12 @@
 # History before life: a preregistered intervention on the state of a digital primordial soup
 
 *Draft 1, 3 December 2026, for audit 50. Not submitted. The plan is `docs/paper-plan.md` (v0.2, agreed by the three of us at audit 49).
-The author's name and affiliation are the owner's choices (tasks T-105 and T-110, 4 and 5 December 2026; the country to be
-given). References marked † have not been read yet and
+The author's name and affiliation are the owner's choices (tasks T-105 and T-110, 4 and 5 December 2026).
+References marked † have not been read yet and
 are read directly before submission, or dropped (FON-01). The figures are in `docs/paper/figures/`, made by `eines/article.mjs`. The last
 section, for the auditors and not part of the paper, gives the source of every number.*
 
-**Xavi Garcia** (Independent researcher, [country])
+**Xavi Garcia** (Independent researcher, Catalonia, Spain; ORCID [0009-0004-1238-7465](https://orcid.org/0009-0004-1238-7465))
 
 ## Abstract
 
