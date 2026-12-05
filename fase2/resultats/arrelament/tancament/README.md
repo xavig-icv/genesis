@@ -1,6 +1,7 @@
 # The instrument, closed: the windows, the holder's need, the bytes moved, the class through a recombined hop, and the validators (exploratory)
 
-*The note, written before computing (the exploration lane: `docs/disseny.md`). Everything run for it before it went into git is in
+*The note, written before computing (the exploration lane: `docs/disseny.md`); the run, what came out and the reading were added
+after it (from "How the run went" on). Everything run for it before it went into git is in
 `previ/`, with the SHA-256 of the code as git keeps it, the modules imported or re-exported from other folders included.*
 
 ## Where it comes from
@@ -146,3 +147,84 @@ the bytes moved. Two windows are not a population, and nothing here classifies t
 - **elige-1** (`elige.mjs --short`, 21 min, exit code 0): the code runs through the 14 worlds (two of B have no carrier at epoch 300, as in
   entry 32); with 8 chains a world no rule changes any end (all 8 of d at the earlier lineage, none of A or B), so the short test chooses 16.
   It writes no `tria.json`. It is a test of the code, not the choice: entry 32's full run had 3 of d's 150 chains at the planting.
+- **prova-2** (after the computation stopped, outside the planned steps; `prova2.mjs --without-worlds`, 74 s, exit code 0, on 4 December
+  2026 at 09.52): with the one impossible record built from the window rule (below, "How the run went"), every check passes and 112 of 112
+  impossible records are rejected. Its code line says `7c73156f+canvis`: the correction was not yet committed; `registre.txt` has the
+  SHA-256 of the code as run and, in its final block, as it went into the correction's commit (`8b407d68`).
+
+## How the run went
+
+- **The short test and the choice** (`llanca.sh` from the note's commit, `81d66481`, at low priority, 4 December 2026): the short test from
+  00.02 to 00.30 and the choice from 00.30 to 02.17 (6,442 s), each with exit code 0 and an empty stderr; `tria.json`, the rule of 15 of
+  16.
+- **The checks stopped the computation** (05.11, exit code 1, `prova-sortida.txt` as it came out): every check passed but one of §4, "an
+  earlier lineage on a walk whose window lies outside the bytes followed", which the validator accepted, so 111 of 112 impossible records
+  were rejected ("1 checks FAILED"). By the note's rule, `relectura.mjs` was not run, and the launcher stopped (`llanca.log`). The outputs
+  went into git before anything else was read (`7c73156`).
+- **Why** (after the note, outside the planned steps): reading the failing check and how `prova2.mjs` builds it. That impossible record
+  was written by hand for the rule of 16: its walk held 15 of every 16 bytes (the mask `7fff…`), impossible with a rule of 16, but possible
+  with 15, the rule chosen, so the validator rightly accepted it. **An error in a check's construction,** not in the instrument nor in the
+  validator: the record must be impossible under the rule in use. It is now built from the rule (`T - 1` of every 16 bytes, impossible
+  under any rule). The other variant of the case, a window with fewer bytes than any rule asks (12), was right for rules 13 to 16 and did not
+  change. **prova-2** (above) passed. Only `prova2.mjs` changed (`8b407d68`, with `llanca-2.sh`): the instrument (`cadena4.mjs`), the
+  validator (`valida2.mjs`), the choice (`tria.json`) and the test worlds did not.
+- **Steps 3 and 4 again,** from the correction's commit with `llanca-2.sh` (09.54 to 12.53; `llanca-2.log`):
+  - **the checks** (`prova-sortida-2.txt`, exit code 0, empty stderr, 10,656 s): every check passes. Apart from the code line and the
+    times, the only difference from the first output is the check corrected (112 of 112);
+  - **the re-reading** (`relectura-sortida.txt`, exit code 0, empty stderr, 32 s).
+
+  Both went into git before they were read (`a71a2e3`). The first outputs stay as they came.
+
+## What came out
+
+**The choice** (`elige-sortida.txt`, `tria.json`):
+- **No rule sends a chain of A or B to the earlier lineage:** 0 of their 1,228 chains, under 16, 15, 14, 13 or 12 of 16. A has 450 chains,
+  B with the variant 178 and B with R22 600; two cases of B have no carrier at epoch 300, as in entry 32.
+- **The rule of 16 leaves 3 of d's 150 chains at the planting** (147 at the earlier lineage). From 15 down to 12, all 150 reach the earlier
+  lineage.
+- **The rule chosen,** by the rule fixed before: 15 of 16 (a tie with 14, 13 and 12, so the larger number).
+
+**The checks** (`prova-sortida-2.txt`): every check passes.
+- **Audit 49's new cases:**
+  - **J:** made at the copy;
+  - **its counterpart:** needed, the whole state followed;
+  - **K:** older, with 30 bytes moved saved;
+  - **the window missing one byte:** with the rule of 15, an earlier lineage of the bytes given;
+  - **the end through a recombined hop:** says so.
+- **The test worlds give their known answers,** each within its stated allowance (1 chain of 150 at most explained by bytes made since the
+  window's start or a byte of the soup in place). Every chain of B with R22 ends at the writing.
+- **The validator** rejects 112 of 112 impossible records, among them auditor 2's counterexample of AU2-250.
+
+**Entry 32's two records, read again** (`relectura-sortida.txt`):
+- **Valid by entry 32's validator,** with the list's and the pilot records' SHA-256: 11 chains.
+- **AUD-250:** 8 hops to the step's own cell at its point; at all 8 the next state is the step's state before.
+- **The test of need,** made at 2 holders: both need the bytes they gave.
+- **6 of the 11 chains change their end, all in 7014 and all by the window rule** (15 of a window's 16 bytes among the bytes given):
+  - five still end at an earlier lineage, but reach it sooner, at another holder, with fewer recombined hops;
+  - one reference cell (9000:6, cell 28615) went from a birth after 65 hops to an earlier lineage after 1.
+
+  The hops go from 358 to 156.
+- **The appearances' classes do not change:** 7014's 9000:2 and 9000:7, and 7037's 11000:1, all three earlier lineage. **7037's chain's
+  end does not change.**
+
+## The reading, by the rules fixed in the note
+
+- **The choice:** "the window rule of 15 of 16 keeps every chain of A and B away from the earlier lineage and leaves 0 of d's chains at the
+  planting".
+- **The checks:** in the first run one check failed, and by the rule fixed before, the instrument was then "not ready" and the records were
+  not read. The failure was in how one impossible record was built (impossible only under the rule of 16), not in the instrument or the
+  validator. Corrected, declared and run again, every check passes. **Whether that correction is acceptable is for the next audit to
+  judge,** as with entry 32's validator.
+- **The records:** valid, with their SHA-256: read.
+- **What the rules change on the records:** the six chains above, all by the window rule; none by the test of need (the two holders tested
+  need their bytes). The appearances' classes do not change, and **"7037's answer stands with the closed instrument at its holders"**.
+- **AUD-250 on the records:** 8 of 8.
+- **Ready?** The rule is chosen and, after the declared correction of one check, every check passes: **"the instrument is closed for what
+  audit 49 found, at the holders; the walk's windows and the bytes moved are exercised by the next step's runs"**. The record of every
+  acquisition starts with its budget on one real window. **Nothing here makes the instrument ready for a confirmatory series.**
+
+## What next
+
+The next audit (50) reviews this note with the paper's draft. After it, if both auditors accept the correction of the check, comes the
+budget of the record of every acquisition on one real window, a note of its own, which the owner chooses. Nothing more is computed until
+then.
