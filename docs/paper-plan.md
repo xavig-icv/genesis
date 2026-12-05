@@ -17,6 +17,12 @@ ALIFE 2027, the International Conference on Artificial Life, in Prague from 19 t
 - **Full paper or research summary** (AU2-255): the results are already public in the lab notebook, with their data. The call says nothing
   of preprints or public notebooks, so **the owner asks the chairs** whether a public lab notebook, with no peer-reviewed paper, counts as
   prior publication. If it does not, a full paper; if it does, a research summary, which the call values the same.
+  - **After the consultation X-150** (4–5 December 2026): the three of us agree on **a full paper**. In 2025 and 2026, research summaries
+    were neither in the proceedings nor given DOIs, and work published only as a preprint "should be submitted as a full paper". **Zenodo
+    is for the repository's DOI, not for the paper:** Zenodo says Google Scholar does not index it. The paper goes to arXiv, which since
+    January 2026 needs a personal endorsement. No preprint before the 2027 rules, audit 50 and every reference read.
+  - **The owner's decision** (5 December 2026): no question to the chairs for now; **wait for the 2027 guidelines** (mid-January) and decide
+    from them how the paper is submitted and when anything is posted.
 
 ## Authorship and the use of AI
 
@@ -146,14 +152,14 @@ none of the new ones read yet.
 
 ## The timeline
 
-- **December 2026:** this plan, settled at audit 49; the owner asks the chairs (eligibility) and chooses the name (T-105); the related work
-  read.
+- **December 2026:** this plan, settled at audit 49; the name (T-105) and the affiliation (T-110) chosen; the related work read. The
+  question to the chairs, not sent: the guidelines decide (above).
 - **December–January:** the draft and its figures; the template when it is posted (mid-January).
 - **January 2027:** the draft to both auditors (audit 50): every number against its source, every reference against the text it
   cites; the owner reads it all. The English notebook, read in full against the original before the paper points to it (both auditors: the
   checker sees structure and numbers, not meaning).
-- **By 28 February 2027:** the owner submits it. Then a preprint on arXiv (a first submission needs an endorsement) and a Zenodo DOI
-  for the repository.
+- **By 28 February 2027:** the owner submits it. The Zenodo DOI for the repository at submission; the paper on arXiv (a first submission
+  needs an endorsement) when the 2027 rules allow it.
 
 ## What changed after audit 49 (from version 0.1)
 
