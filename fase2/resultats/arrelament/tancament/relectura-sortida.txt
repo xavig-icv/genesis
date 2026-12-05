@@ -1,0 +1,22 @@
+The instrument, closed: entry 32's two records, read again with this note's rules (exploratory). The code: 8b407d68, v16.15.1. The window rule: 15 of 16 (tria.json).
+
+1. The records and their sources
+   the list: its SHA-256 is the note's; the pilot's records of the two branches: 7014-continue-natural, the list's SHA-256; 7037-shuffle-all-natural, the list's SHA-256 (AU2-250; the start captures were checked by cadenes.mjs before each run, and entry 32's records do not carry their SHA-256)
+   7014-continue-natural and 7037-shuffle-all-natural: valid by entry 32's validator (every stop's decision made again); 11 chains
+
+2. After a hop to the step's own cell at its point, the state followed next is the step's state before (AUD-250)
+   8 such hops: the next state is the step's state before at 8, another at 0, not saved at 0
+
+3. Each chain's end with this note's rules at the holders (the test of need; the window rule, 15 of 16), without running anything
+   11 chains; tests of need made: 2 (the holder does not need the bytes: 0); chains whose end changes: 6; hops, 358 as made, 156 with this note's rules at the holders
+      7014-continue-natural appearance 9000:2, cell 16761: earlier lineage, through 2 recombined hops after 2 hops, now earlier lineage, through 1 recombined hop after 1 (at 16761@8760M, 15 of a window's 16 bytes among the bytes given)
+      7014-continue-natural reference 9000:3, cell 41781: earlier lineage, through 1 recombined hop after 63 hops, now earlier lineage after 2 (at 39735@8913M, 15 of a window's 16 bytes among the bytes given)
+      7014-continue-natural reference 9000:4, cell 52005: earlier lineage, through 1 recombined hop after 83 hops, now earlier lineage after 16 (at 42802@8938M, 15 of a window's 16 bytes among the bytes given)
+      7014-continue-natural reference 9000:5, cell 16776: earlier lineage, through 2 recombined hops after 5 hops, now earlier lineage, through 1 recombined hop after 4 (at 15239@8677M, 15 of a window's 16 bytes among the bytes given)
+      7014-continue-natural reference 9000:6, cell 28615: birth after 65 hops, now earlier lineage after 1 (at 29637@8904M, 15 of a window's 16 bytes among the bytes given)
+      7014-continue-natural reference 9000:8, cell 7075: earlier lineage, through 2 recombined hops after 9 hops, now earlier lineage after 1 (at 7075@8959M, 15 of a window's 16 bytes among the bytes given)
+
+   The appearances' classes (the end of more than half of their cells, else mixed; with the origin rule), as made and with this note's rules at the holders:
+      7014-continue-natural 9000:2: earlier lineage -> earlier lineage; the cells' ends: earlier lineage, through 1 recombined hop
+      7014-continue-natural 9000:7: earlier lineage -> earlier lineage; the cells' ends: earlier lineage, through 2 recombined hops
+      7037-shuffle-all-natural 11000:1: earlier lineage -> earlier lineage; the cells' ends: earlier lineage
