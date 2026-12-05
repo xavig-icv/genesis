@@ -19,6 +19,7 @@ import { createCensus } from '../fase2/census.js';
 import { TAPE, HALF, slot, positionOf, atomFrame, backbone, rungs, mirrored } from '../web/js/helix.js';
 import { classOfByte, frontierPairs, countPairs, pairAt, pickPair } from '../web/js/trobada.js';
 import { pick } from '../eines/tria.mjs';
+import { checkCard, withCard } from '../web/js/dades.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const tool = join(root, 'eines', 'web-dades.mjs');
@@ -416,6 +417,42 @@ const tests = {
     rmSync(join(repo, 'web/dades/7/codi/1500.z'));
     r = pub(join(tmp, 'lloc-falta'));
     assert.strictEqual(r.status, 1); assert.match(r.stderr, /1500\.z: no hi és/);
+    writeFileSync(join(repo, 'web/dades/7/codi/1500.z'), 'codi');
+    // a file git follows, changed in the copy (as a data release extracted over it would do): nothing is published; without the
+    // data, nothing is extracted, and the closed list does not ask it
+    writeFileSync(join(repo, 'web/dades/7/fitxa.json'), 'una fitxa de la versió');
+    r = pub(join(tmp, 'lloc-fitxa'));
+    assert.strictEqual(r.status, 1); assert.match(r.stderr, /web\/dades\/7\/fitxa\.json/); assert.ok(!existsSync(join(tmp, 'lloc-fitxa')));
+    writeFileSync(join(repo, 'web/dades/7/fitxa.json'), 'web/dades/7/fitxa.json');
+    r = pub(join(tmp, 'lloc-bo-2'));
+    assert.strictEqual(r.status, 0, r.stderr);
+  },
+  'les fitxes dels mons: el visor en llegeix els textos de fitxa.json, que git segueix, i mai de la còpia de mon.json (X-150, AUD-251)': () => {
+    const dades = join(root, 'web', 'dades');
+    const ids = readdirSync(dades).filter((d) => existsSync(join(dades, d, 'fitxa.json')));
+    assert.ok(ids.includes('1006') && ids.length >= 3, ids.join(' '));
+    for (const id of ids) {
+      const card = checkCard(JSON.parse(readFileSync(join(dades, id, 'fitxa.json'), 'utf8')), id);
+      assert.strictEqual(card.id, id);
+    }
+    // AUD-251: the card of world 1006 says a colony becomes established, never that it is born
+    const c1006 = checkCard(JSON.parse(readFileSync(join(dades, '1006', 'fitxa.json'), 'utf8')));
+    assert.match(c1006.tria.en, /becomes established/); assert.doesNotMatch(`${c1006.tria.en} ${c1006.text.en}`, /\bis born\b/);
+    assert.doesNotMatch(`${c1006.tria.ca} ${c1006.text.ca}`, /\bneix\b/);
+    // the card's texts replace the copy's, the notes too (none in the card: none shown)
+    const old = { id: 1006, mida: [2, 2], titol: { ca: 'vell', en: 'old' }, text: { ca: 'vell', en: 'old' }, tria: { ca: 'hi neix', en: 'is born' }, avisos: [{ ca: 'vell', en: 'old' }] };
+    const m = withCard({ ...old }, c1006);
+    assert.deepStrictEqual([m.titol, m.text, m.tria, m.avisos, m.mida], [c1006.titol, c1006.text, c1006.tria, c1006.avisos, [2, 2]]);
+    const noNotes = checkCard({ id: '1006', titol: { ca: 'a', en: 'a' }, text: { ca: 'b', en: 'b' }, tria: { ca: 'c', en: 'c' } });
+    assert.deepStrictEqual(withCard({ ...old }, noNotes).avisos, []);
+    // a card of another world, a text in one language only, notes of the wrong shape: refused
+    assert.throws(() => withCard({ ...old }, { ...noNotes, id: '1034' }), /del món 1034/);
+    assert.throws(() => checkCard({ id: '7', titol: { ca: 'a', en: 'a' }, text: { ca: 'b' }, tria: { ca: 'c', en: 'c' } }), /«text»/);
+    assert.throws(() => checkCard({ id: '7', titol: { ca: 'a', en: 'a' }, text: { ca: 'b', en: 'b' }, tria: { ca: 'c', en: '' } }), /«tria»/);
+    assert.throws(() => checkCard({ ...noNotes, avisos: [{ ca: 'x' }] }), /avisos/);
+    assert.throws(() => checkCard(null), /«titol»/);
+    // the world the viewers load (the explorer, the 2D view, the microscope) takes its texts from the card
+    assert.match(readFileSync(join(root, 'web', 'js', 'dades.js'), 'utf8'), /const meta = withCard\(await r\.json\(\), await loadCard\(base\)\);/);
   },
 };
 
