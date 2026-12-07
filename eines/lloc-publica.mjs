@@ -73,9 +73,10 @@ let data = [];
 if (!noData) {
   // A data release is extracted over the checkout (.github/workflows/lloc.yml): it must not replace a file git follows, such as a
   // world's fitxa.json, whose texts the viewer reads (auditor 1, consultation X-150). Every public file git follows must be as git
-  // keeps it, else nothing is published. Only with the data: without them nothing is extracted.
+  // keeps it, else nothing is published. Only with the data: without them nothing is extracted. Against HEAD, so that a change
+  // already staged is seen too (AU2-261).
   let changed;
-  try { changed = execFileSync('git', ['diff', '--name-only', '-z'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }).split('\0').filter(Boolean).filter(isPublic); }
+  try { changed = execFileSync('git', ['diff', 'HEAD', '--name-only', '-z'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }).split('\0').filter(Boolean).filter(isPublic); }
   catch (e) { fail(`no puc comparar els fitxers amb git a ${root}: ${e.message}`, 1); }
   if (changed.length) { console.error(`Hi ha fitxers que git segueix canviats a la còpia (${changed.length}), i una versió de dades no en pot substituir cap:\n  ${changed.slice(0, 10).join('\n  ')}`); process.exit(1); }
   const list = join(root, 'web', 'dades', 'SHA256SUMS');

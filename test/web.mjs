@@ -19,7 +19,7 @@ import { createCensus } from '../fase2/census.js';
 import { TAPE, HALF, slot, positionOf, atomFrame, backbone, rungs, mirrored } from '../web/js/helix.js';
 import { classOfByte, frontierPairs, countPairs, pairAt, pickPair } from '../web/js/trobada.js';
 import { pick } from '../eines/tria.mjs';
-import { checkCard, withCard } from '../web/js/dades.js';
+import { checkCard, withCard, loadWorld } from '../web/js/dades.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const tool = join(root, 'eines', 'web-dades.mjs');
@@ -401,6 +401,7 @@ const tests = {
     writeFileSync(join(repo, 'web/dades/SHA256SUMS'), sums.stdout);
     assert.strictEqual(git('init', '-q').status, 0);
     git('add', 'LICENSE', 'web/index.html', 'quadern/index.html', 'fase1/bff.js', 'fase2/world.js', 'web/dades/7/fitxa.json', 'web/dades/SHA256SUMS');
+    assert.strictEqual(git('-c', 'user.name=prova', '-c', 'user.email=prova@exemple.invalid', 'commit', '-q', '-m', 'prova').status, 0);
     const pub = (out) => spawnSync(process.execPath, [join(root, 'eines', 'lloc-publica.mjs'), out, '--arrel', repo], { encoding: 'utf8' });
     const ok = pub(join(tmp, 'lloc-bo'));
     assert.strictEqual(ok.status, 0, ok.stderr);
@@ -423,7 +424,12 @@ const tests = {
     writeFileSync(join(repo, 'web/dades/7/fitxa.json'), 'una fitxa de la versió');
     r = pub(join(tmp, 'lloc-fitxa'));
     assert.strictEqual(r.status, 1); assert.match(r.stderr, /web\/dades\/7\/fitxa\.json/); assert.ok(!existsSync(join(tmp, 'lloc-fitxa')));
+    // the same change, staged: still nothing is published (the guard compares with HEAD, AU2-261)
+    assert.strictEqual(git('add', 'web/dades/7/fitxa.json').status, 0);
+    r = pub(join(tmp, 'lloc-fitxa-preparada'));
+    assert.strictEqual(r.status, 1); assert.match(r.stderr, /web\/dades\/7\/fitxa\.json/); assert.ok(!existsSync(join(tmp, 'lloc-fitxa-preparada')));
     writeFileSync(join(repo, 'web/dades/7/fitxa.json'), 'web/dades/7/fitxa.json');
+    assert.strictEqual(git('add', 'web/dades/7/fitxa.json').status, 0);
     r = pub(join(tmp, 'lloc-bo-2'));
     assert.strictEqual(r.status, 0, r.stderr);
   },
@@ -432,7 +438,7 @@ const tests = {
     const ids = readdirSync(dades).filter((d) => existsSync(join(dades, d, 'fitxa.json')));
     assert.ok(ids.includes('1006') && ids.length >= 3, ids.join(' '));
     for (const id of ids) {
-      const card = checkCard(JSON.parse(readFileSync(join(dades, id, 'fitxa.json'), 'utf8')), id);
+      const card = checkCard(JSON.parse(readFileSync(join(dades, id, 'fitxa.json'), 'utf8')), id, id);
       assert.strictEqual(card.id, id);
     }
     // AUD-251: the card of world 1006 says a colony becomes established, never that it is born
@@ -451,8 +457,32 @@ const tests = {
     assert.throws(() => checkCard({ id: '7', titol: { ca: 'a', en: 'a' }, text: { ca: 'b', en: 'b' }, tria: { ca: 'c', en: '' } }), /«tria»/);
     assert.throws(() => checkCard({ ...noNotes, avisos: [{ ca: 'x' }] }), /avisos/);
     assert.throws(() => checkCard(null), /«titol»/);
+    // a text of spaces only, a card that does not say its world, a card in another world's folder: refused (AU2-261)
+    assert.throws(() => checkCard({ ...noNotes, titol: { ca: '  ', en: 'a' } }), /«titol»/);
+    assert.throws(() => checkCard({ ...noNotes, avisos: [{ ca: 'x', en: ' ' }] }), /avisos/);
+    for (const id of [undefined, null, '', ' ', ' 1006']) assert.throws(() => checkCard({ ...noNotes, id }), /de quin món/);
+    assert.throws(() => checkCard(noNotes, 'x', '1034'), /carpeta 1034/);
+    assert.strictEqual(checkCard(noNotes, 'x', '1006').id, '1006');
     // the world the viewers load (the explorer, the 2D view, the microscope) takes its texts from the card
     assert.match(readFileSync(join(root, 'web', 'js', 'dades.js'), 'utf8'), /const meta = withCard\(await r\.json\(\), await loadCard\(base\)\);/);
+  },
+  'el visor no carrega cap món sense la seva fitxa: si falta, si és incompleta o si és d\'un altre món (AU2-261)': async () => {
+    // loadWorld with a stand-in fetch: mon.json is there, and its copy's texts are never enough
+    const meta = { id: 1006, mida: [2, 2], mapes: { fitxer: 'mapes.z', sha256: '0'.repeat(64) }, fotogrames: [], families: [], titol: { ca: 'vell', en: 'old' }, text: { ca: 'vell', en: 'old' }, tria: { ca: 'hi neix', en: 'is born' } };
+    const good = { id: '1006', titol: { ca: 'a', en: 'a' }, text: { ca: 'b', en: 'b' }, tria: { ca: 'c', en: 'c' } };
+    const files = new Map([['d/1006/mon.json', meta]]);
+    const real = globalThis.fetch;
+    globalThis.fetch = async (url) => (files.has(url) ? { ok: true, status: 200, json: async () => JSON.parse(JSON.stringify(files.get(url))) } : { ok: false, status: 404 });
+    try {
+      await assert.rejects(loadWorld('d/1006'), /d\/1006\/fitxa\.json: 404/);
+      files.set('d/1006/fitxa.json', { ...good, text: { ca: 'b', en: '' } });
+      await assert.rejects(loadWorld('d/1006'), /«text»/);
+      files.set('d/1006/fitxa.json', { ...good, id: '1034' });
+      await assert.rejects(loadWorld('d/1006'), /carpeta 1006/);
+      // with its card, the world goes on to the maps (not here)
+      files.set('d/1006/fitxa.json', good);
+      await assert.rejects(loadWorld('d/1006'), /d\/1006\/mapes\.z: 404/);
+    } finally { if (real === undefined) delete globalThis.fetch; else globalThis.fetch = real; }
   },
 };
 
