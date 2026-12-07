@@ -543,10 +543,14 @@ The short note that closes what audit 49 found in the instrument, on test worlds
   within a cell and an end reached through a recombined hop are saved; the validator checks the pilot's records' SHA-256 and the state after
   a hop to the step's own cell.
 - **The first run of the checks failed** on one validator case, an impossible record built by hand for the rule of 16, which is possible
-  with 15. Corrected (built from the rule), declared, and run again: every check passes, 112 of 112 impossible records rejected. Whether
-  the correction is acceptable is for audit 50.
+  with 15. Corrected (built from the rule), declared, and run again: every check passes, 112 of 112 impossible records rejected. Audit 50
+  accepts the correction as done.
 - **Entry 32's two records, read again:** 6 of the 11 chains change their end, all by the window rule; no appearance's class changes, and
   7037's answer stands. Not ready for a confirmatory series.
+- **Audit 50:** the corrections at the holders are made, but the count of the bytes moved counts moves, not bytes, and the validator would
+  reject a valid record with a long walk; it also does not check an earlier lineage end's offset and cover (AUD-253 = AU2-259, AU2-260).
+  Under every rule from 16 to 12, no chain of A and B reaches the earlier lineage: the choice of 15 rests on d's 3 chains. Fixed before the
+  instrument is used again.
 
 See notebook [entry 33](quadern/en.html#entry-33) ([Catalan original](quadern/index.html#entrada-33)).
 
@@ -563,8 +567,9 @@ See notebook [entry 33](quadern/en.html#entry-33) ([Catalan original](quadern/in
   tested with known answers, changes 3 of 55 classes and leaves that reading as it was (6, 5 and 5). Where maturation acts, in general, is
   still not known. The instrument, decided by heredity (entry 32), is corrected and tested, at about entry 31's cost; audit 49 found it
   not yet ready for a record of every acquisition of heredity in a window, and the short note that closes it (entry 33) chooses its window
-  rule, passes its checks after a declared correction of one of them, and leaves 7037's answer as it was; audit 50 reviews it. The owner
-  chooses what comes next.
+  rule, passes its checks after a declared correction of one of them, and leaves 7037's answer as it was; audit 50 accepts the correction,
+  and found the count of the bytes moved at odds with the validator, to be fixed by a short note before the budget of that record. The
+  owner chooses what comes next.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.

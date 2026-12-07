@@ -1063,5 +1063,12 @@ moved within a cell and an end through a recombined hop are saved; the validator
 hop to the step's own cell. The first run of the checks failed on one validator case, an impossible record built by hand for the rule of 16
 and possible with 15: corrected (built from the rule), declared and run again, every check passes, 112 of 112 impossible records rejected.
 On entry 32's records, 6 of the 11 chains change their end, all by the window rule; no appearance's class changes, and 7037's answer
-stands. The rule fixed before said a failed check meant not ready; whether the correction is acceptable is for audit 50. Exploratory, not
-ready for a confirmatory series; where maturation acts is still not known (AUD-184 = AU2-151).
+stands. The rule fixed before said a failed check meant not ready; audit 50 accepts the correction as done, and the re-reading as
+exploratory. Exploratory, not ready for a confirmatory series; where maturation acts is still not known (AUD-184 = AU2-151).
+
+*Correction from audit 50 (7 December 2026):* the corrections at the holders are made, but both auditors found that the count of the bytes
+moved counts moves, not bytes, and that the validator rejects a stop with more moves than bytes followed (in synthetic histories, a valid
+record with 78 or 124); the validator also does not check an earlier lineage end's offset and cover, nor that nothing moved there, and one
+impossible record of the checks is possible with the rule of 12 (AUD-253 = AU2-259, AU2-260, AUD-254). Under every rule from 16 to 12, none
+of the 1,228 chains of A and B reaches the earlier lineage, so the choice of 15 rests on d's 3 chains and the tie-break. Fixed before the
+instrument is used again.
