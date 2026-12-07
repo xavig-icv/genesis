@@ -225,6 +225,52 @@ the bytes moved. Two windows are not a population, and nothing here classifies t
 
 ## What next
 
-The next audit (50) reviews this note with the paper's draft. After it, if both auditors accept the correction of the check, comes the
-budget of the record of every acquisition on one real window, a note of its own, which the owner chooses. Nothing more is computed until
-then.
+Audit 50 reviewed this note with the paper's draft: both auditors accept the correction of the check as done and the re-reading as
+exploratory, and both found that the count of the bytes moved and the validator disagree (below). Before the budget of the record of every
+acquisition on one real window, a short note fixes the counter, the earlier lineage end's fields and the checks that depend on the rule,
+with boundary cases, and makes entry 32's two records again with `cadena4.mjs`, validated by `valida2.mjs` (the first real records of the
+new form). The owner chooses. Nothing more is computed until then.
+
+## Corrections after audit 50 (7 December 2026)
+
+Both auditors reproduced the note and neither asks for anything to be computed again or planted. Auditor 1 ran `prova2.mjs` without the
+test worlds with the rule chosen and with 16, 14, 13 and 12, `relectura.mjs`, `elige.mjs` and `prova2.mjs` in full, and `npm test` on
+`main` and both branches; read `cadena4.mjs`, `valida2.mjs` and `elige.mjs`; compared the re-reading with their own estimate of audit 49,
+made with code of their own before the note existed (chain by chain the same: the 6 ends that change, their hops, 156 instead of 358); and
+made a synthetic history for `moved`. Auditor 2 checked both zips (21,339 and 33 files), ran `relectura.mjs`, `prova2.mjs` without the test
+worlds and `npm test`, checked the final blocks of `previ/` against git (33 and 34 of 34, AU2-257 satisfied), and ran negative cases and a
+synthetic history of their own. Claude ran every script of both again from a clean clone: the same. **The correction of the check is
+accepted as done** (both: the rule fixed before was kept, the first run stopped and the records were not read, and only a record of the
+checks changed), **and no new note is needed to read the records.** The outputs do not change; "What next" is the corrected text, and what
+the note fixed before computing is as it was, read with what follows.
+- **The bytes moved** (AUD-253 = AU2-259, open): `moved` counts moves, not bytes (`cadena4.mjs`, line 102: a followed byte that moves at two
+  steps counts twice), while this README calls it "the number of the bytes followed that moved within the cell", and `valida2.mjs`
+  (line 135) rejects a stop with more than the bytes followed. In synthetic histories a valid record is rejected: 78 with 64 bytes followed
+  (two bytes moved 39 times; auditor 1) and 124 (62 bytes moved twice; auditor 2). Case K moves 30 bytes in one step and could not show it.
+  No record of this form has been validated yet: the re-reading does not compute `moved`. Fixed before the code is used again, with the
+  case in `prova2.mjs` and a producer-to-validator test of repeated moves.
+- **The earlier lineage end's fields** (AU2-260, open): the validator checks the window's bits, not `at` and `cover`, nor `moved = 0` at an
+  end in the bytes given; an impossible offset, a false cover, a missing `at` and a `moved` of 1 there all pass (auditor 2). They can be
+  computed from the fields the record has: fixed with the above.
+- **The checks still depend on the rule** (AUD-254, open): the case's other impossible record, 12 bytes followed in all, was right for rules
+  13 to 16, as the note said, but the choice could give 12: with `--winmin 12`, 111 of 112 impossible records are rejected (with 16, 14 and
+  13, every check passes; auditor 1). Built from the rule with the above. The runs before the note used the rule of 16 only; five short
+  runs, one per rule, would have found both records before computing. **From now on, when a note chooses a parameter in its run, its checks
+  are run before the note with every value the choice can give.**
+- **A and B do not tell the rules apart** (auditor 1's N-2, and auditor 2): under every rule from 16 to 12, none of the 1,228 chains of A and
+  B ends at the earlier lineage, so the choice of 15 rests on d's 3 chains and on the tie-break (the larger number). The 1,228 chains are
+  not independent (heads of one world share a genealogy). The marker is a window matched exactly with 15 of its positions followed: not
+  15-of-16 identity, nor a certificate of a whole replicator's origin. The next note prints the distribution of `cover` in the control
+  worlds.
+- **"The instrument is closed"** is said with its scope only: **"the corrections at the holders are made (AUD-248, AUD-249, AUD-250,
+  AU2-250, N-2 and N-3, with their limits); the count of the bytes moved and the earlier lineage end's fields are not (AUD-253 = AU2-259,
+  AU2-260)"**. The note's title is read that way. Never "closed" alone, nor "ready".
+- **"Made at the copy"** is an operational class, like "assembled": never counted with the births or the descendants (auditor 1's N-5); it
+  does not mean that no inherited material is there.
+- **The runs before the note** say "looked at the pilot or a series: no", but `prova2.mjs` and `elige.mjs` read entry 32's record of 7037
+  (`../herencia/registres/7037-shuffle-all-natural.jsonl.gz`, already audited) to take R22 from it (auditor 2). It is named here; the
+  register stays as it was written.
+- **The second run's outputs** went into git 27 hours after they were made (the first's, four and a half). Git cannot show that they were
+  not read before; both auditors' runs reproduce them. Next time, the commit as soon as the run ends (auditor 1's N-4).
+- **AU2-250's check of the start capture** compares the SHA-256 on the record's first line with the list's, not the file's bytes: the next
+  run checks the bytes of each file as it reads them (auditor 2).
