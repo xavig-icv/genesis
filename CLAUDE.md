@@ -597,13 +597,40 @@ Llegeix-los abans de proposar canvis.
         - **El que ve, que tria el responsable:** una nota curta que tanqui l'instrument (les finestres, els portadors, la classe després d'un
           salt recombinat i els validadors, amb els casos J i K), als mons de prova d, A i B amb R22 i als dos registres d'ara, sense cap
           branca del pilot; després, el pressupost en una finestra de debò i el registre de totes les adquisicions. Cap sèrie confirmatòria.
+    - **L'instrument, tancat** (05-12-2026, l'entrada 33, exploratori; `fase2/resultats/arrelament/tancament/`, amb `previ/`; cap branca
+      del pilot): la finestra d'un llinatge anterior compta amb `winMin` dels seus 16 bytes entre els donats o seguits (AUD-248); es prova
+      si el portador necessita els bytes que ha donat, i si no, l'herència **es va fer en la còpia** («made at the copy», un final propi;
+      AUD-249, el cas J); els bytes moguts dins d'una cel·la, heretats per definició i comptats (N-2, el cas K); la classe d'un final diu els
+      salts recombinats (N-3); el validador, les SHA-256 del pilot i l'estat després d'un salt a la cel·la mateixa (AUD-250, AU2-250).
+      - **«La regla de la finestra de 15 de 16 manté totes les cadenes d'A i de B lluny del llinatge anterior i deixa 0 cadenes de d a la
+        plantada»** (la tria als 14 mons de prova, amb la regla fixada; amb 16, 3 de 150).
+      - **Les comprovacions van fallar a la primera passada** (`7c73156`) en un cas del validador fet a mà per a la regla de 16, possible amb
+        la de 15: per la regla fixada, llavors no era a punt i no es van llegir els registres. Corregit (el registre, fet a partir de la regla,
+        `8b407d6`), declarat i tornat a fer córrer (`a71a2e3`): totes passen, 112 de 112. **Si la correcció és acceptable, ho diu
+        l'auditoria 50;** fins llavors, sempre amb la condició: «després de la correcció declarada d'una comprovació».
+      - **Els registres de l'entrada 32, rellegits:** 6 d'11 cadenes canvien de final, totes per la regla de la finestra; cap classe
+        d'aparició no canvia, i **«la resposta del 7037 es manté amb l'instrument tancat als portadors»**. **«L'instrument és tancat pel que
+        va trobar l'auditoria 49, als portadors»**, mai «a punt» per a una sèrie confirmatòria; les finestres de la caminada i els bytes
+        moguts, a les tirades del pas següent (el pressupost del registre de totes les adquisicions en una finestra de debò, si l'auditoria 50
+        accepta la correcció; ho tria el responsable).
     - **L'article per a ALIFE 2027** (`docs/paper-plan.md`, la v0.2 després de l'auditoria 49): **tots tres d'acord en el marc**, el nucli
       confirmatori (C1–C2; la C3, descriptiva) i la paradoxa com a pregunta exploratòria (C4–C5). **La C6 surt dels resultats** (AU2-252,
       AUD-252): a la discussió, sense recomptes de classes. **La C2 és l'efecte d'una transformació composta:** la barreja fa d'entrada unes
       700 cel·les per sopa que es repliquen i 1.025 que passen la prova del cens amb companys de soroll, de les quals només 5 són hereditàries
       amb companys inerts (mai «99 sense l'ajuda del company»: «soles» és «el programa primer», AUD-175). La C5, amb Fisher (*p* = 0,097),
       exploratòria. La C8, un escenari de planificació amb les suposicions. «Adami i LaBar (2017)» és correcte (Crossref). La pregunta als
-      organitzadors sobre el quadern públic, del responsable (AU2-255); l'esborrany necessita el nom (T-105) i va a l'auditoria 50. El
+      organitzadors sobre el quadern públic, del responsable (AU2-255); l'esborrany (`docs/paper/draft.md`) va a l'auditoria 50. El
       verificador del quadern anglès és estructural (AU2-251): el quadern es llegeix sencer contra l'original abans que l'article hi remeti.
+      - **L'autor** (el responsable, T-105 i T-110, 04 i 05-12-2026): «Xavi Garcia», «Independent researcher» amb el país, el nom a
+        `CITATION.cff` amb l'àlies, i l'ORCID més endavant. Cap correu a cap fitxer del repositori.
+      - **Com es publica** (la consulta X-150, 04-12-2026, la taula de tres a `equip/consulta-article/` del repositori de les auditories):
+        tots tres, **article complet** a l'ALIFE 2027 (el 2025 i el 2026, els resums sense actes ni DOI); **Zenodo, per al DOI del
+        repositori, no per a l'article** (Google Scholar no l'indexa, segons Zenodo); l'article, a arXiv (aval personal des del gener de
+        2026); cap preimpressió abans de les regles de 2027, de l'auditoria 50 i de llegir totes les referències. Google Scholar indexa, no
+        publica. **El responsable** (T-108, 05-12-2026): cap pregunta als organitzadors per ara; **s'esperen les normes d'ALIFE 2027** (mitjans de
+        gener), i amb elles es decideix com es presenta i quan es publica res.
+      - **Les fitxes del lloc** (T-109, 05-12-2026): el visor llegirà els textos de cada fitxa (`titol`, `text`, `tria` i `avisos`) de
+        `fitxa.json`, que git segueix: la PR #39 (oberta pel responsable el 05-12-2026, les proves de GitHub en verd), revisada a
+        l'auditoria 50 abans del merge; una versió nova de les dades, només si la PR es complica.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).

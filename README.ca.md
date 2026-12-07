@@ -538,6 +538,24 @@ del pilot, i amb el cost mesurat en dues finestres de debò:
 
 Vegeu l'[entrada 32](quadern/index.html#entrada-32) (en anglès, [quadern/en.html](quadern/en.html#entry-32)).
 
+### L'instrument, tancat (exploratori)
+
+La nota curta que tanca el que l'auditoria 49 va trobar a l'instrument, als mons de prova i als dos registres de l'entrada 32, sense cap
+branca del pilot:
+- **La regla de la finestra,** triada als mons de prova amb una regla fixada abans: la finestra d'un llinatge anterior compta amb 15 dels
+  seus 16 bytes entre els bytes donats. Amb les regles de 16 a 12, cap de les 1.228 cadenes de les proves A i B de l'auditor 1 no arriba al
+  llinatge anterior; amb 16, 3 de les 150 cadenes de la prova d acaben a la plantada del replicador, i amb 15, cap.
+- **Es prova si un portador necessita els bytes que ha donat** (si no els necessita, l'herència es va fer en la còpia); es desen els bytes
+  que es mouen dins d'una cel·la i els finals als quals s'arriba per un salt recombinat; el validador comprova la SHA-256 dels registres del
+  pilot i l'estat després d'un salt a la cel·la mateixa del pas.
+- **La primera passada de les comprovacions va fallar** en un cas del validador, un registre impossible fet a mà per a la regla de 16, que
+  amb la de 15 és possible. Corregit (fet a partir de la regla), declarat i tornat a fer córrer: totes passen, 112 de 112 registres
+  impossibles rebutjats. Si la correcció és acceptable, ho ha de dir l'auditoria 50.
+- **Els dos registres de l'entrada 32, rellegits:** 6 de les 11 cadenes canvien de final, totes per la regla de la finestra; no canvia la
+  classe de cap aparició, i la resposta del 7037 es manté. No és a punt per a una sèrie confirmatòria.
+
+Vegeu l'[entrada 33](quadern/index.html#entrada-33) (en anglès, [quadern/en.html](quadern/en.html#entry-33)).
+
 ### El que estudiem ara
 
 - **La sopa abans de la vida:** la síntesi (l'entrada 25) tanca la línia dels replicadors plantats; el nul dins del món (l'entrada 26)
@@ -551,7 +569,9 @@ Vegeu l'[entrada 32](quadern/index.html#entrada-32) (en anglès, [quadern/en.htm
   l'auditoria 47 va trobar forats a la regla, i la regla corregida (l'entrada 31), provada amb casos de resposta coneguda, canvia 3 classes
   de 55 i deixa aquesta lectura com era (6, 5 i 5). On actua la maduració, en general, encara no ho sabem. L'instrument, decidit per
   l'herència (l'entrada 32), està corregit i provat, amb el cost de l'entrada 31; l'auditoria 49 el troba encara no a punt per a un
-  registre de totes les adquisicions de l'herència d'una finestra: primer, una nota curta que el tanqui. Ho tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
+  registre de totes les adquisicions de l'herència d'una finestra, i la nota curta que el tanca (l'entrada 33) en tria la regla de la
+  finestra, en passa les comprovacions després d'una correcció declarada d'una d'elles i deixa la resposta del 7037 com era; la revisa
+  l'auditoria 50. El que ve, ho tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 
