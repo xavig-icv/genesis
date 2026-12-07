@@ -1,14 +1,15 @@
 // The paper for ALIFE 2027 (docs/paper/draft.md): the numbers it derives that no analysis output prints, and its figures, from the
 // project's own outputs and records, with no new simulation and no dependency.
 //
-//   node eines/article.mjs xifres            the derived numbers (C5's Fisher test, C8's power), each with what it is computed from
+//   node eines/article.mjs xifres            the derived numbers (C5's paired test, C8's power), each with what it is computed from
 //   node eines/article.mjs figures DIR       the figures, as SVG files in DIR (it must exist): fig1-design.svg, fig2-establishment.svg,
 //                                            fig3-taking-root.svg
 //
 // What it reads, as it is: the maturation series' records and manifest (fase2/maduracio-serie.mjs, readSeries: every branch validated as
-// the decision validated it), its decision output, and the pilot's analysis output (fase2/resultats/arrelament/pilot/analisi-sortida.txt).
+// the decision validated it), its decision output, the pilot's analysis output (fase2/resultats/arrelament/pilot/analisi-sortida.txt), and
+// the end line of each of the pilot's part B records (fase2/resultats/arrelament/pilot/part-b), for C5 paired by world.
 // The figures are for print: light background, three colours told apart by marker and dash too.
-import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
 import { join, resolve } from 'path';
 import { fileURLToPath } from 'url';
 import { readSeries } from '../fase2/maduracio-serie.mjs';
@@ -17,6 +18,7 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SERIES = 'fase2/resultats/maduracio/serie';
 const TAG_COMMIT = '416f72095bbc2fb3fdb49e46350994cf66ddb0a8';   // the commit of the tag preregistre-maduracio, the series' code (docs/preregistre-maduracio/)
 const PILOT = 'fase2/resultats/arrelament/pilot/analisi-sortida.txt';
+const PART_B = 'fase2/resultats/arrelament/pilot/part-b';
 const ARMS = ['continue', 'shuffle-all', 'reinit'];
 const LABEL = { continue: 'kept (continue)', 'shuffle-all': 'shuffled (shuffle-all)', reinit: 'fresh (reinit)' };
 const COLOUR = { continue: '#1f5f99', 'shuffle-all': '#c2580a', reinit: '#555555' };
@@ -44,6 +46,37 @@ export function powerPoisson(mu, rr = 2) {
   for (let n = 1; n < 2000; n++) { const pn = Math.exp(-tot + n * Math.log(tot) - lf[n]); if (n > tot && pn < 1e-15) break; s += pn * powerGivenTotal(n, rr); }
   return s;
 }
+// McNemar's exact test, two-sided, for b and c worlds discordant one way and the other: the binomial of 1/2 on the b + c discordant
+// worlds, twice the smaller tail, at most 1 (the paired test of the design: each world is in the three soups; AU2-262, audit 50)
+export function mcnemar(b, c) {
+  const n = b + c;
+  if (n === 0) return 1;
+  let s = 0;
+  for (let j = 0; j <= Math.min(b, c); j++) s += binom(n, j, 0.5);
+  return Math.min(1, 2 * s);
+}
+// part B's worlds, paired: from [file name, end line] of each branch record, every world with its three soups once, or an error; for
+// each pair of soups, the worlds established in both, only in the first, only in the second, and in neither
+export function pairedPartB(entries) {
+  const worlds = new Map();
+  for (const [name, end] of entries) {
+    const m = /^(\d+)-(continue|shuffle-all|reinit)-natural\.jsonl$/.exec(name);
+    if (!m) throw new Error(`part B: a record that is not a branch of part B: ${name}`);
+    if (!end || end.type !== 'end') throw new Error(`part B: ${name} does not end with its end line`);
+    const w = worlds.get(m[1]) ?? {};
+    if (m[2] in w) throw new Error(`part B: world ${m[1]}, soup ${m[2]}, twice`);
+    w[m[2]] = end.event !== null && end.event !== undefined;
+    worlds.set(m[1], w);
+  }
+  for (const [id, w] of worlds) if (ARMS.some((a) => !(a in w))) throw new Error(`part B: world ${id} does not have the three soups`);
+  const ws = [...worlds.values()];
+  const pair = (a, z) => ({ both: ws.filter((w) => w[a] && w[z]).length, first: ws.filter((w) => w[a] && !w[z]).length, second: ws.filter((w) => !w[a] && w[z]).length, neither: ws.filter((w) => !w[a] && !w[z]).length });
+  return { n: ws.length, established: Object.fromEntries(ARMS.map((a) => [a, ws.filter((w) => w[a]).length])), pair };
+}
+// the records of part B, each read to its end line
+export function readPartB(dir) {
+  return readdirSync(dir).filter((f) => f.endsWith('.jsonl')).sort().map((f) => [f, JSON.parse(readFileSync(join(dir, f), 'utf8').trim().split('\n').at(-1))]);
+}
 // the pilot's establishments with nothing planted (part B): "N establiments de 60", in the order continue, shuffle-all, reinit
 export function pilotEstablishments(text) {
   const m = [...text.matchAll(/^\s+(continue|shuffle-all|reinit)\s.*;\s(\d+) establiments de (\d+)\s*$/gm)].map((x) => ({ soup: x[1], k: Number(x[2]), n: Number(x[3]) }));
@@ -56,11 +89,21 @@ function xifres() {
   out('The numbers the paper derives (eines/article.mjs xifres).');
   const B = pilotEstablishments(readFileSync(join(ROOT, PILOT), 'utf8'));
   out(`\nC5, the pilot's part B (${PILOT}, the λdet section): ${ARMS.map((a) => `${a} ${B[a].k} of ${B[a].n}`).join('; ')}`);
-  out(`   Fisher's exact test, two-sided: aged (continue) against fresh (reinit), p = ${fisher(B.continue.k, B.continue.n, B.reinit.k, B.reinit.n).toFixed(4)}; shuffled against fresh, p = ${fisher(B['shuffle-all'].k, B['shuffle-all'].n, B.reinit.k, B.reinit.n).toFixed(4)}`);
+  const P = pairedPartB(readPartB(join(ROOT, PART_B)));
+  if (P.n !== B.reinit.n || ARMS.some((a) => P.established[a] !== B[a].k)) throw new Error(`part B's records (${PART_B}) do not give the analysis output's counts`);
+  out(`   paired by world (${PART_B}, the end line of each of the ${3 * P.n} records; each world in the three soups), McNemar's exact test, two-sided:`);
+  for (const a of ['continue', 'shuffle-all']) {
+    const t = P.pair(a, 'reinit');
+    out(`   ${a === 'continue' ? 'aged (continue)' : 'shuffled (shuffle-all)'} against fresh (reinit): both ${t.both}, only ${a} ${t.first}, only reinit ${t.second}, neither ${t.neither}; p = ${mcnemar(t.first, t.second).toFixed(4)}`);
+  }
+  out(`   for comparison only, Fisher's exact test on the margins, unpaired (as if the soups were independent samples): aged against fresh, p = ${fisher(B.continue.k, B.continue.n, B.reinit.k, B.reinit.n).toFixed(4)}; shuffled against fresh, p = ${fisher(B['shuffle-all'].k, B['shuffle-all'].n, B.reinit.k, B.reinit.n).toFixed(4)}`);
   let n80 = null;
   for (let n = 2; n <= 300 && n80 === null; n++) if (powerGivenTotal(n) >= 0.8) n80 = n;
+  const below = []; let all80 = n80;
+  for (let n = n80; n <= 300; n++) if (powerGivenTotal(n) < 0.8) { below.push(n); all80 = n + 1; }
   out('\nC8, a ratio of 2 between two soups with equal exposure, two-sided 5%, the exact test conditional on the total (binomial, p = 2/3):');
   out(`   the smallest total with 80% power: ${n80} (about ${Math.round(n80 / 3)} in the fresh soup and ${Math.round((2 * n80) / 3)} in the aged one)`);
+  out(`   the power of an exact test is not monotone: below 80% again at ${below.join(', ')}; every total from ${all80} has 80% (checked to 300)`);
   out(`   the power with a total of 11 (the pilot's new origins, aged and fresh, by entry 31's exploratory instrument: 6 and 5): ${powerGivenTotal(11).toFixed(3)}`);
   out(`   with independent Poisson counts (unconditional): expected 5.5 and 11, power ${powerPoisson(5.5).toFixed(3)}; expected 25 and 50, power ${powerPoisson(25).toFixed(3)}`);
 }
@@ -77,11 +120,12 @@ function figDesign() {
   b += box(10, 95, 150, 60, ['random soup', 'epoch 0']);
   b += line(160, 125, 200, 125, { marker: true });
   b += box(200, 80, 190, 90, ['aged to epoch 8,000', 'no life, no detected', 'heritable cell', '(150 worlds)']);
-  const ys = [20, 105, 190];
+  // the three arms' boxes, and their arrows into the last box (60 to 190 high): each arrow ends inside it (AU2-263, audit 50)
+  const ys = [20, 105, 190], into = [85, 125, 165];
   ARMS.forEach((a, i) => {
     b += line(390, 125, 450, ys[i] + 30, { marker: true });
     b += box(450, ys[i], 190, 60, [LABEL[a], a === 'continue' ? 'the snapshot as it is' : a === 'shuffle-all' ? 'all bytes shuffled' : 'fresh random bytes'], '#ffffff').replace('stroke="#333333"', `stroke="${COLOUR[a]}" stroke-width="2"`);
-    b += line(640, ys[i] + 30, 690, ys[i] + 30, { marker: true });
+    b += line(640, ys[i] + 30, 690, into[i], { marker: true });
   });
   b += box(690, 60, 200, 130, ['two seeds each,', 'to epoch 16,000:', 'does life become', 'established? (1% of the', 'census heritable, twice)']);
   return svg(900, 260, b);
@@ -144,7 +188,7 @@ function figTakingRoot() {
       b += line(x, Y(c.lo), x, Y(c.hi), { stroke: COLOUR[a], width: 2 }) + marker(a, x, Y(c.p));
     });
   });
-  b += text(L + pw / 2, Hh - 8, 'planted genotype (240 plantings per soup)', { anchor: 'middle' });
+  b += text(L + pw / 2, Hh - 8, 'planted genotype (240 plantings per genotype and soup)', { anchor: 'middle' });
   ARMS.forEach((a, i) => { const ly = T + 20 + 30 * i; b += marker(a, L + pw + 30, ly) + text(L + pw + 45, ly + 4, LABEL[a]); });
   return svg(W, Hh, b);
 }
