@@ -1,9 +1,9 @@
 # A paper for ALIFE 2027: the plan
 
-*Version 0.2, 3 December 2026, after audit 49. Nothing is written yet beyond this plan. The owner decided on 2 December 2026 to write a
-paper for ALIFE 2027 (task T-104), with the plan and then the text passed to both auditors before it is submitted. Version 0.1 (2 December)
-went to audit 49; both auditors answered its six questions, and what changed is listed at the end. On the frame, the three of us agree
-(below), so the draft can start once the owner has chosen the name it is signed with (T-105).*
+*Version 0.3, 7 December 2026, after audit 50. The owner decided on 2 December 2026 to write a paper for ALIFE 2027 (task T-104), with the
+plan and then the text passed to both auditors before it is submitted. Version 0.1 (2 December) went to audit 49; both auditors answered
+its six questions, and what changed is listed at the end. On the frame, the three of us agree (below). The first draft
+(`docs/paper/draft.md`) went to audit 50 with its script (the branch `article`); what audit 50 changed is listed at the end too.*
 
 ## The venue
 
@@ -62,7 +62,7 @@ Each claim with its status, its numbers, its source and the wording it must keep
 | C2 | With the aged soup's bytes shuffled, too | Confirmatory | 82 against 40 (27.3%); +14.0 points [7.7, 20.3]; *p* = 3.05·10⁻⁵, threshold 0.009537 | the same |
 | C3 | Aged against shuffled | Descriptive, no test | −6.0 points [−13.0, 0.7]; no claim of equivalence | the same |
 | C4 | Planted replicators take root less in the aged soup than in a fresh one, and less in the shuffled soup too | Exploratory (pilot, 60 new worlds, 3,060 plantings) | 0.35 [0.28, 0.43]; shuffled 0.58 [0.48, 0.69]; depends on the genotype (G4 inconclusive) | `fase2/resultats/arrelament/pilot/analisi-sortida.txt`; entry 20 |
-| C5 | With nothing planted, life becomes established more often in the aged soup, in the series' direction | Exploratory, not significant | 15 worlds of 60 (aged and shuffled) against 7 (fresh); Fisher's exact test, aged against fresh, *p* ≈ 0.10 (0.097; to be printed by a script kept with the paper) | `pilot/analisi-sortida.txt`, the lines "15 establiments de 60" and "7 establiments de 60" (λdet section); the *p*, `pilot/README.md` (0.10); entry 20 |
+| C5 | With nothing planted, life becomes established more often in the aged soup, in the series' direction | Exploratory, not significant | 15 worlds of 60 (aged and shuffled) against 7 (fresh); paired by world (each world is in the three soups), aged against fresh 12 worlds against 4, exact two-sided McNemar test, *p* = 0.077; shuffled against fresh 13 against 5, *p* = 0.096 (after audit 50, AU2-262; Fisher on the margins, 0.097, only for comparison) | `pilot/analisi-sortida.txt`, the lines "15 establiments de 60" and "7 establiments de 60" (λdet section); the paired counts and the *p*, `node eines/article.mjs xifres` from the 180 records of part B; entry 20 |
 | C7 | The soup without life matures the same way in every world examined, and piles up instructions, mainly `<` | Descriptive, secondary (a short subsection or the supplement) | to be taken from entry 16's outputs, each with its denominator (AU2-258: the 150 aged soups of the series, by bytes and by programs' first bytes, and the 166 worlds of the logs summary, by bytes only, are two sets; not mixed) | `fase2/resultats/maduracio/descripcio/`; entry 16 |
 | C8 | With five or six new origins per soup, an aged/fresh ratio of 2 cannot be shown; a decisive test needs about 25 and 50 | A planning scenario, for the discussion | exact test conditional on the total, two-sided 5%, 80% power: 72 in all (24 and 48); with the pilot's 11, power 7.5%; with 5.5 and 11 expected (Poisson), 19.9%. Assumes equal exposure, Poisson counts, independence; a series would be planned by simulation per world, with overdispersion and the pairing (AU2-254) | a script kept with the paper (auditor 1's `potencia-a1.cjs` and auditor 2's `potencia-c8.py` agree) |
 
@@ -176,3 +176,25 @@ none of the new ones read yet.
 - **The related work,** much wider (both); auditor 2's correction of "Adami and LaBar (2017)" to "LaBar and Adami (2016)" is not taken
   (Crossref gives Adami and LaBar, 2017), and C G et al. (2017) was already in the project's bibliography, missing only from this plan.
 - **The novelty sentence** (auditor 2), conditioned on the search.
+
+## What changed after audit 50 (the first draft, version 0.3 of this plan)
+
+Both auditors checked the draft's numbers against their sources and found the central ones right; the corrections are in the draft (the
+branch `article`, draft 2) and here.
+- **C5 paired by world** (AU2-262; auditor 1 proposed it too): each world is in the three soups, so the test of the design is McNemar's
+  exact test on the worlds that differ (aged against fresh, 12 against 4, *p* = 0.077; shuffled against fresh, 13 against 5, *p* = 0.096),
+  with a reader of the 180 records of part B in `eines/article.mjs`. Fisher's test, which auditor 2 had recommended at audit 49 and now
+  withdraws, stays only for comparison. The reading does not change: exploratory, not significant.
+- **No class counts** (AUD-255): "five or six new origins" only as the motive of a planning scenario, with the instrument named as revised;
+  C8's two powers each with its name (7.5% conditional on a total of 11; about 20% with Poisson counts of 5.5 and 11 expected), and 72
+  with "every total from 77" (the power of an exact test is not monotone).
+- **The abstract** says the paradox depends on the genotype; **§4.3** gives medians of the 150 worlds; **§3.2** the power's assumption on
+  the two seeds (*rho* = 0.03); the heritability test with "at least one" child and its help from the partner; "detected" absence; the
+  branches "followed up to the horizon" (AU2-263, auditor 1).
+- **AI:** both auditors are AI assistants, not humans; "within the scope each audit states", not "every"; the models and versions by phase
+  still to be listed; an acknowledgements section with the declaration (auditor 1).
+- **The figures:** figure 1's arrows end inside the last box; figure 3's label says 240 plantings per genotype and soup; the captions say
+  what each figure is and is not (AU2-263). **The references:** Knierim's and Obryk's initials, Pigozzi and Levin's title, the 2024
+  seeding "within 128 epochs" with its source (AUD-256).
+- **The novelty,** "we know of no earlier", until the 2025–26 search is made (both).
+- **Not a submission:** the † references, the search, the venue's 2027 rules and a human reading are still ahead (both).
