@@ -627,8 +627,10 @@ Llegeix-los abans de proposar canvis.
         tots tres, **article complet** a l'ALIFE 2027 (el 2025 i el 2026, els resums sense actes ni DOI); **Zenodo, per al DOI del
         repositori, no per a l'article** (Google Scholar no l'indexa, segons Zenodo); l'article, a arXiv (aval personal des del gener de
         2026); cap preimpressió abans de les regles de 2027, de l'auditoria 50 i de llegir totes les referències. Google Scholar indexa, no
-        publica. Del responsable (T-108): la pregunta als organitzadors (el text, a la seva pàgina de tasques) i quan va la preimpressió.
+        publica. **El responsable** (T-108, 05-12-2026): cap pregunta als organitzadors per ara; **s'esperen les normes d'ALIFE 2027** (mitjans de
+        gener), i amb elles es decideix com es presenta i quan es publica res.
       - **Les fitxes del lloc** (T-109, 05-12-2026): el visor llegirà els textos de cada fitxa (`titol`, `text`, `tria` i `avisos`) de
-        `fitxa.json`, que git segueix, en una PR revisada a l'auditoria 50; una versió nova de les dades, només si la PR es complica.
+        `fitxa.json`, que git segueix: la PR #39 (oberta pel responsable el 05-12-2026, les proves de GitHub en verd), revisada a
+        l'auditoria 50 abans del merge; una versió nova de les dades, només si la PR es complica.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).
