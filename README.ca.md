@@ -550,9 +550,13 @@ branca del pilot:
   pilot i l'estat després d'un salt a la cel·la mateixa del pas.
 - **La primera passada de les comprovacions va fallar** en un cas del validador, un registre impossible fet a mà per a la regla de 16, que
   amb la de 15 és possible. Corregit (fet a partir de la regla), declarat i tornat a fer córrer: totes passen, 112 de 112 registres
-  impossibles rebutjats. Si la correcció és acceptable, ho ha de dir l'auditoria 50.
+  impossibles rebutjats. L'auditoria 50 accepta la correcció tal com es va fer.
 - **Els dos registres de l'entrada 32, rellegits:** 6 de les 11 cadenes canvien de final, totes per la regla de la finestra; no canvia la
   classe de cap aparició, i la resposta del 7037 es manté. No és a punt per a una sèrie confirmatòria.
+- **L'auditoria 50:** les correccions als portadors són fetes, però el recompte dels bytes moguts compta moviments, no bytes, i el validador
+  rebutjaria un registre vàlid amb una caminada llarga; tampoc no comprova la posició ni la cobertura d'un final «llinatge anterior»
+  (AUD-253 = AU2-259, AU2-260). Amb totes les regles, de 16 a 12, cap cadena d'A ni de B no arriba al llinatge anterior: la tria de 15
+  descansa en les 3 cadenes de d. Es corregeix abans de tornar a fer servir l'instrument.
 
 Vegeu l'[entrada 33](quadern/index.html#entrada-33) (en anglès, [quadern/en.html](quadern/en.html#entry-33)).
 
@@ -570,8 +574,9 @@ Vegeu l'[entrada 33](quadern/index.html#entrada-33) (en anglès, [quadern/en.htm
   de 55 i deixa aquesta lectura com era (6, 5 i 5). On actua la maduració, en general, encara no ho sabem. L'instrument, decidit per
   l'herència (l'entrada 32), està corregit i provat, amb el cost de l'entrada 31; l'auditoria 49 el troba encara no a punt per a un
   registre de totes les adquisicions de l'herència d'una finestra, i la nota curta que el tanca (l'entrada 33) en tria la regla de la
-  finestra, en passa les comprovacions després d'una correcció declarada d'una d'elles i deixa la resposta del 7037 com era; la revisa
-  l'auditoria 50. El que ve, ho tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
+  finestra, en passa les comprovacions després d'una correcció declarada d'una d'elles i deixa la resposta del 7037 com era; l'auditoria 50
+  n'accepta la correcció, i ha trobat que el recompte dels bytes moguts no lliga amb el validador, cosa que corregirà una nota curta abans
+  del pressupost d'aquell registre. El que ve, ho tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 

@@ -606,21 +606,42 @@ Llegeix-los abans de proposar canvis.
         plantada»** (la tria als 14 mons de prova, amb la regla fixada; amb 16, 3 de 150).
       - **Les comprovacions van fallar a la primera passada** (`7c73156`) en un cas del validador fet a mà per a la regla de 16, possible amb
         la de 15: per la regla fixada, llavors no era a punt i no es van llegir els registres. Corregit (el registre, fet a partir de la regla,
-        `8b407d6`), declarat i tornat a fer córrer (`a71a2e3`): totes passen, 112 de 112. **Si la correcció és acceptable, ho diu
-        l'auditoria 50;** fins llavors, sempre amb la condició: «després de la correcció declarada d'una comprovació».
+        `8b407d6`), declarat i tornat a fer córrer (`a71a2e3`): totes passen, 112 de 112. **L'auditoria 50 accepta la correcció tal com es
+        va fer** (tots dos), i no cal cap nota nova per llegir els registres.
       - **Els registres de l'entrada 32, rellegits:** 6 d'11 cadenes canvien de final, totes per la regla de la finestra; cap classe
-        d'aparició no canvia, i **«la resposta del 7037 es manté amb l'instrument tancat als portadors»**. **«L'instrument és tancat pel que
-        va trobar l'auditoria 49, als portadors»**, mai «a punt» per a una sèrie confirmatòria; les finestres de la caminada i els bytes
-        moguts, a les tirades del pas següent (el pressupost del registre de totes les adquisicions en una finestra de debò, si l'auditoria 50
-        accepta la correcció; ho tria el responsable).
+        d'aparició no canvia, i **«la resposta del 7037 es manté amb l'instrument tancat als portadors»**. Mai «a punt» per a una sèrie
+        confirmatòria.
+      - **L'auditoria 50** (07-12-2026; tots dos reprodueixen la nota; cap càlcul nou; les correccions, de lectura):
+        - **«L'instrument és tancat» només amb el seu abast:** «les correccions als portadors són fetes (AUD-248, AUD-249, AUD-250, AU2-250,
+          N-2 i N-3, amb els seus límits); el recompte dels bytes moguts i els camps del final «llinatge anterior», no». Mai «tancat» sol.
+        - **`moved` compta moviments, no bytes** (AUD-253 = AU2-259): el validador rebutja una parada amb més moviments que bytes seguits, i
+          un registre vàlid amb una caminada llarga hi cau (78 i 124 de 64, en històries sintètiques); el validador no comprova `at` ni
+          `cover` d'un final «llinatge anterior», ni `moved` = 0 als bytes donats (AU2-260); un registre impossible de les comprovacions és
+          possible amb la regla de 12 (AUD-254). Obertes: es corregeixen abans de tornar a fer servir l'instrument.
+        - **A i B no distingeixen les regles:** de 16 a 12, cap cadena d'A ni de B al llinatge anterior; la tria de 15 descansa en les 3
+          cadenes de d i en el desempat. **«Fet en la còpia» no es compta mai amb els naixements** (N-5). Les passades d'abans de la nota
+          llegeixen el registre del 7037 de l'entrada 32 per agafar-ne R22.
+        - **La pràctica, des d'ara:** quan una nota tria un paràmetre a la tirada, les comprovacions es fan córrer abans de la nota amb cada
+          valor que la tria pot donar; i les sortides, a git just en acabar la tirada (N-4).
+        - **El que ve, que tria el responsable:** una nota curta que corregeixi el recompte, els camps del final i les comprovacions que
+          depenen de la regla, amb casos de frontera, i que torni a fer els dos registres de l'entrada 32 amb `cadena4.mjs`, validats amb
+          `valida2.mjs` (els primers registres de debò de la forma nova); després, el pressupost del registre de totes les adquisicions.
     - **L'article per a ALIFE 2027** (`docs/paper-plan.md`, la v0.2 després de l'auditoria 49): **tots tres d'acord en el marc**, el nucli
       confirmatori (C1–C2; la C3, descriptiva) i la paradoxa com a pregunta exploratòria (C4–C5). **La C6 surt dels resultats** (AU2-252,
       AUD-252): a la discussió, sense recomptes de classes. **La C2 és l'efecte d'una transformació composta:** la barreja fa d'entrada unes
       700 cel·les per sopa que es repliquen i 1.025 que passen la prova del cens amb companys de soroll, de les quals només 5 són hereditàries
-      amb companys inerts (mai «99 sense l'ajuda del company»: «soles» és «el programa primer», AUD-175). La C5, amb Fisher (*p* = 0,097),
-      exploratòria. La C8, un escenari de planificació amb les suposicions. «Adami i LaBar (2017)» és correcte (Crossref). La pregunta als
-      organitzadors sobre el quadern públic, del responsable (AU2-255); l'esborrany (`docs/paper/draft.md`) va a l'auditoria 50. El
-      verificador del quadern anglès és estructural (AU2-251): el quadern es llegeix sencer contra l'original abans que l'article hi remeti.
+      amb companys inerts (mai «99 sense l'ajuda del company»: «soles» és «el programa primer», AUD-175). **La C5, aparellada pel món**
+      (AU2-262, l'auditoria 50): McNemar exacta, 12 contra 4 (*p* = 0,077) i 13 contra 5 (*p* = 0,096), exploratòria; Fisher (0,097), només
+      per comparar. La C8, un escenari de planificació amb les suposicions: 72 observats, «tots els totals des del 77» (no és monòtona); el
+      7,5 %, condicionada a un total d'11; el 19,9 %, de Poisson (AUD-255); cap recompte de classes. «Adami i LaBar (2017)» és correcte
+      (Crossref). La pregunta als organitzadors sobre el quadern públic, del responsable (AU2-255). El verificador del quadern anglès és
+      estructural (AU2-251): el quadern es llegeix sencer contra l'original abans que l'article hi remeti.
+      - **L'esborrany i l'auditoria 50** (07-12-2026; el pla, v0.3): les xifres centrals, bones (tots dos). L'esborrany 2, a la branca
+        `article` (la PR #40, oberta pel responsable, les proves de GitHub en verd): la C5 aparellada, amb el lector dels 180 registres de la
+        part B a `eines/article.mjs`; el resum diu que la paradoxa depèn del genotip; les medianes de la §4.3; la suposició de la potència; la
+        IA (els dos auditors, assistents d'IA, no humans; «dins de l'abast que diu cada auditoria»; una secció d'agraïments); les fletxes de la
+        figura 1; les referències (AUD-256). **L'auditor 2 hi donava NO-GO fins a aquestes esmenes;** el merge, quan tots dos les confirmin.
+        Cap GO per enviar-lo: les referències †, la cerca de 2025–26, les normes de 2027 i una lectura humana, abans.
       - **L'autor** (el responsable, T-105 i T-110, 04 i 05-12-2026): «Xavi Garcia», «Independent researcher» amb el país, el nom a
         `CITATION.cff` amb l'àlies, i l'ORCID més endavant. Cap correu a cap fitxer del repositori.
       - **Com es publica** (la consulta X-150, 04-12-2026, la taula de tres a `equip/consulta-article/` del repositori de les auditories):
@@ -630,7 +651,9 @@ Llegeix-los abans de proposar canvis.
         publica. **El responsable** (T-108, 05-12-2026): cap pregunta als organitzadors per ara; **s'esperen les normes d'ALIFE 2027** (mitjans de
         gener), i amb elles es decideix com es presenta i quan es publica res.
       - **Les fitxes del lloc** (T-109, 05-12-2026): el visor llegirà els textos de cada fitxa (`titol`, `text`, `tria` i `avisos`) de
-        `fitxa.json`, que git segueix: la PR #39 (oberta pel responsable el 05-12-2026, les proves de GitHub en verd), revisada a
-        l'auditoria 50 abans del merge; una versió nova de les dades, només si la PR es complica.
+        `fitxa.json`, que git segueix: la PR #39 (oberta pel responsable el 05-12-2026, les proves de GitHub en verd). **GO de tots dos a
+        l'auditoria 50;** abans del merge, l'AU2-261: la guarda de la publicació contra `HEAD` (un canvi preparat també es veu), la fitxa amb
+        l'identificador del seu món i de la seva carpeta, cap text només d'espais, i `loadWorld` provat amb un `fetch` de prova. L'AUD-251 es
+        tanca quan el lloc publicat mostri el text de la fitxa en totes dues llengües.
     - ***λ*det són les aparicions detectades, no el ritme de formació** (AU2-160), i el producte amb *P*(arrela | detectada), una
       aproximació (AU2-161). «Dominant»: la meitat o més de les hereditàries del cens inert, a totes dues parts (AU2-158).
