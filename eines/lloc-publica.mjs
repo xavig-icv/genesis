@@ -7,7 +7,8 @@
 // - web/, sencer;
 // - les dades generades de cada món (web/dades/ID/mon.json, mapes.z, codi/, sols/ i trobades.z), que no són a git: es baixen d'una versió
 //   de GitHub (.github/workflows/lloc.yml) i es comproven una per una amb web/dades/SHA256SUMS. Si en falta cap, en sobra cap o
-//   alguna no hi coincideix, no es publica res;
+//   alguna no hi coincideix, no es publica res. Amb les dades, cap fitxer que git segueix no pot ser diferent del de git (la versió
+//   s'extreu damunt de la còpia, i no pot substituir, per exemple, la fitxa.json d'un món, d'on el visor llegeix els textos);
 // - quadern/, sencer;
 // - de fase1/ i fase2/, només els fitxers de la carpeta (html, css i js), sense resultats/ ni les eines de Node (.mjs): el món en
 //   viu i el quadern els fan servir al navegador;
@@ -70,6 +71,14 @@ for (const need of ['web/index.html', 'quadern/index.html', 'fase1/bff.js', 'fas
 // les dades, comprovades amb web/dades/SHA256SUMS
 let data = [];
 if (!noData) {
+  // A data release is extracted over the checkout (.github/workflows/lloc.yml): it must not replace a file git follows, such as a
+  // world's fitxa.json, whose texts the viewer reads (auditor 1, consultation X-150). Every public file git follows must be as git
+  // keeps it, else nothing is published. Only with the data: without them nothing is extracted. Against HEAD, so that a change
+  // already staged is seen too (AU2-261).
+  let changed;
+  try { changed = execFileSync('git', ['diff', 'HEAD', '--name-only', '-z'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }).split('\0').filter(Boolean).filter(isPublic); }
+  catch (e) { fail(`no puc comparar els fitxers amb git a ${root}: ${e.message}`, 1); }
+  if (changed.length) { console.error(`Hi ha fitxers que git segueix canviats a la còpia (${changed.length}), i una versió de dades no en pot substituir cap:\n  ${changed.slice(0, 10).join('\n  ')}`); process.exit(1); }
   const list = join(root, 'web', 'dades', 'SHA256SUMS');
   if (!existsSync(list)) fail('no hi ha web/dades/SHA256SUMS', 1);
   const expected = new Map(readFileSync(list, 'utf8').trim().split('\n').map((l) => { const m = /^([0-9a-f]{64}) {2}(\S+)$/.exec(l); if (!m) fail(`línia estranya a SHA256SUMS: ${l}`, 1); return [`web/dades/${m[2]}`, m[1]]; }));
