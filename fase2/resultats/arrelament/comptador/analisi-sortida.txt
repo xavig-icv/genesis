@@ -1,0 +1,47 @@
+The counter: entry 32's two windows made again with this note's instrument, validated and read (exploratory). The code: dca25fb6, v16.15.1. The records' commit: 187f3f7f.
+
+1. The sources
+   the list: its SHA-256 is the note's; tria.json: the closing note's (its SHA-256), the window rule 15 of 16; the re-reading's output: its SHA-256 is the note's
+
+2. The two records, by valida3.mjs
+   7014-continue-natural and 7037-shuffle-all-natural: valid (every stop's decision made again; the pilot's records and start captures with their SHA-256 on the start lines); 11 chains
+
+3. Each chain against the closing note's re-reading (entry 32's records with its rules at the holders)
+   11 chains: 5 as the re-reading said (the end, its class, the hops and the place), 6 not; hops, 156 as it said, 150 now
+      7014-continue-natural appearance 9000:2, cell 16761: the re-reading said earlier lineage, through 1 recombined hop after 1 hop (given at 16761@8760M); now earlier lineage after 0 (walk at 16761@8958I), cover 15
+      7014-continue-natural reference 9000:3, cell 41781: the re-reading said earlier lineage after 2 hops (given at 39735@8913M); now earlier lineage after 1 (walk at 40757@8915M), cover 15
+      7014-continue-natural reference 9000:4, cell 52005: the re-reading said earlier lineage after 16 hops (given at 42802@8938M); now earlier lineage after 15 (walk at 43825@8938I), cover 15
+      7014-continue-natural reference 9000:5, cell 16776: the re-reading said earlier lineage, through 1 recombined hop after 4 hops (given at 15239@8677M); now earlier lineage after 3 (walk at 15239@8693I), cover 15
+      7014-continue-natural reference 9000:6, cell 28615: the re-reading said earlier lineage after 1 hop (given at 29637@8904M); now earlier lineage after 0 (walk at 28615@8906I), cover 15
+      7014-continue-natural reference 9000:8, cell 7075: the re-reading said earlier lineage after 1 hop (given at 7075@8959M); now earlier lineage after 0 (walk at 7075@8989I), cover 15
+
+4. The appearances' classes (the end of more than half of their cells, else mixed; with the origin rule)
+   7014-continue-natural 9000:2: earlier lineage; the cells' ends: earlier lineage
+   7014-continue-natural 9000:7: earlier lineage; the cells' ends: earlier lineage, through 2 recombined hops
+   7037-shuffle-all-natural 11000:1: earlier lineage; the cells' ends: earlier lineage
+
+5. The two counts, the covers, the tests of need, the hops to the step's own cell, and the cost
+   the stops and ends with the counts: 161; with a byte moved within the cell: 19; with more moves than bytes moved: 1
+      7014-continue-natural 9000:7, cell 12707, hop 2 (acquisition at 8724): 1 bytes moved, 1 moves
+      7014-continue-natural 8750:0, cell 20868, hop 5 (acquisition at 8632): 1 bytes moved, 1 moves
+      7014-continue-natural 8750:0, cell 20868, hop 9 (acquisition at 8615): 34 bytes moved, 34 moves
+      7014-continue-natural 8750:0, cell 20868, hop 11 (acquisition at 8607): 31 bytes moved, 31 moves
+      7014-continue-natural 8750:0, cell 20868, the end (birth): 25 bytes moved, 25 moves
+      7014-continue-natural 8750:1, cell 14738, hop 10 (acquisition at 8645): 5 bytes moved, 5 moves
+      7014-continue-natural 8750:1, cell 14738, hop 19 (acquisition at 8603): 34 bytes moved, 34 moves
+      7014-continue-natural 8750:1, cell 14738, the end (birth): 28 bytes moved, 28 moves
+      7014-continue-natural 9000:3, cell 41781, hop 0 (acquisition at 8936): 2 bytes moved, 2 moves
+      7014-continue-natural 9000:4, cell 52005, hop 0 (acquisition at 8994): 12 bytes moved, 13 moves
+      7014-continue-natural 9000:4, cell 52005, hop 5 (acquisition at 8980): 3 bytes moved, 3 moves
+      7014-continue-natural 9000:4, cell 52005, the end (earlier lineage): 1 bytes moved, 1 moves
+      7037-shuffle-all-natural 11000:1, cell 83530, hop 1 (acquisition at 10996): 1 bytes moved, 1 moves
+      7037-shuffle-all-natural 11000:1, cell 83530, hop 4 (renewal at 10981): 1 bytes moved, 1 moves
+      7037-shuffle-all-natural 11000:1, cell 83530, hop 7 (renewal at 10976): 1 bytes moved, 1 moves
+      7037-shuffle-all-natural 11000:1, cell 83530, hop 13 (acquisition at 10961): 1 bytes moved, 1 moves
+      7037-shuffle-all-natural 11000:1, cell 83530, hop 15 (acquisition at 10950): 11 bytes moved, 11 moves
+      7037-shuffle-all-natural 10500:0, cell 114707, hop 0 (renewal at 10493): 1 bytes moved, 1 moves
+      7037-shuffle-all-natural 10500:0, cell 114707, the end (birth): 18 bytes moved, 18 moves
+   the earlier lineage ends, where and their cover (the most bytes of a window among the bytes given or followed): walk: 15; given: 16; walk: 15; walk: 15; walk: 15; walk: 15; walk: 15; given: 16
+   the tests of need: 2 (the holder does not need the bytes: 0); hops to the step's own cell at its point: 4
+   the cost of 7014-continue-natural: 1270 s in all (the world run again, 168 s; the chains, 1102 s), 161 segments run again, 2890 census tests of states and 4297 of kept and inert bytes, the memory's peak 762 MB
+   the cost of 7037-shuffle-all-natural: 1430 s in all (the world run again, 775 s; the chains, 654 s), 63 segments run again, 1569 census tests of states and 2374 of kept and inert bytes, the memory's peak 641 MB

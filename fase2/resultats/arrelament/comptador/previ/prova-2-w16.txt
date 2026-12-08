@@ -1,0 +1,70 @@
+The counter: the instrument's checks (exploratory). The code: 17d9f0f3+canvis, v16.15.1. The window rule: 16 of a window's 16 bytes (given).
+
+1. The heredity of a set of bytes (carries): the state with only those bytes kept, the others inert bytes drawn at random, in 32 trials of the census's test at most
+   ok   R1: its 9 core positions carry its heredity (16 of 16); the other 55 do not (0 of 17); all 64 do (16 of 16); none does not (0 of 17)
+   ok   R22, 7037's replicator: its 10 core positions carry its heredity (16 of 17); the other 54 do not (0 of 17); all 64 do; none does not
+   ok   the same test in another instance and in another order: the same trials (the random bytes come from the state and the positions kept)
+   ok   each test stops as soon as its answer is known: 16 heritable, or 17 not
+   (103 census tests so far, 6.0 ms each)
+
+2. The rules, one case at a time, with synthetic histories
+   ok   the census test: R1, its variant and R22 are heritable, random bytes are not; R1 has a byte whose change kills its heredity (21)
+   ok   a. a copy of a heritable partner over random bytes: an acquisition, to the partner at its state before the interaction (its bytes carry the heredity); then older (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   b. a broken copy, never heritable, repaired by the cell's own '+': a birth at that interaction (63 bytes at the window's start, one made by '+': N-2) (birth by acquisition at 3@1; hops: none)
+   ok   c. heredity lost by a mutation of a core byte and repaired by '+': assembled (the 63 bytes inherited from the cell itself before the loss, and the byte '+' made, carry it only together; entry 31: inherited, by count) (assembled by acquisition at 3@2; hops: none)
+   ok   d. every byte reaches its heritable holder with no limit, its transfers count the one into the cell (1, 2, 3, 4), and the trace keeps its position in the holder (7)
+   e. 31 identical bytes in: assembled (renewal, H 33); 32 identical bytes in: assembled (renewal, H 32); 33 identical bytes in: assembled (renewal, H 31)
+   ok   e. the case "e" (31, 32 and 33 identical bytes from a partner not heritable since the window's start): assembled, for all three. R1's core is split between bytes the cell had and bytes copied from that partner, and the instrument follows copies, not values (entry 31: older, older, a birth by renewal)
+   ok   f. a heritable partner writes 64 bytes identical to the cell's: a renewal, the chain moves to the partner (older; hops: renewal@1 -> 9@1M (holder))
+   ok   g. R22 written over R1 in three steps of 22, 22 and 20 bytes by a heritable partner: the chain moves to the partner at the step whose bytes carry R22's heredity (epoch 1, its core), not at the point that gave most (entry 31: epoch 2) (older; hops: renewal@1 -> 9@1M (holder))
+   ok   h. R22, a payload renewed: a partner that is not heritable writes the 54 positions outside the core of a heritable cell, which stays heritable: older, the heredity is the cell's (entry 31: a birth by renewal) (older; hops: none)
+   ok   h. R22, a core acquired: a cell that is not heritable gets only the 10 core positions from a heritable partner: inherited, to the partner (entry 31: a birth by acquisition) (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   h. R1, a payload renewed: a partner that is not heritable writes the 55 positions outside the core of a heritable cell, which stays heritable: older, the heredity is the cell's (entry 31: a birth by renewal) (older; hops: none)
+   ok   h. R1, a core acquired: a cell that is not heritable gets only the 9 core positions from a heritable partner: inherited, to the partner (entry 31: a birth by acquisition) (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   h. the inverse: R22's core from a partner that is not heritable, 45 bytes of payload from a heritable one: a birth at the step that brought the core (entry 31: inherited, by count) (birth by acquisition at 3@2; hops: none)
+   ok   i. a copy from a heritable partner that misses one core byte, completed by a mutation: assembled (inherited and new bytes carry the heredity only together) (assembled by acquisition at 3@2; hops: none)
+   i. neither R1 nor R22 has a core byte that a mutation can change, keeping it heritable, where the variant needs the byte written: that case cannot be built with them
+   ok   i. a mutation of R1's core byte 28 (to 0) that keeps the cell heritable, where an inert byte there works too: older (the heredity rests on the bytes the cell had) (older; hops: none)
+   ok   j. a recombination: two heritable donors, each with part of R1's core: neither's bytes alone carry the heredity; the hop is marked recombined and goes on along the one that gave most (the later of two that gave 32) (older; hops: acquisition@2 -> 6@2M (recombined))
+   ok   j. a minority donor: three heritable donors give 30, 25 and 9 bytes, the 9 R1's core: the chain moves to the one whose bytes carry the heredity, the third (entry 31: the first) (older; hops: acquisition@3 -> 7@3M (holder))
+   ok   j. a donor at two points: one cell gives half of R1's core at each of two epochs (16 bytes each): neither point alone carries the heredity, the cell's two points together do; the chain moves to the cell, at its later point (the tie) (older; hops: acquisition@2 -> 9@2M (cell))
+   ok   k. a holder gave R22's first 32 bytes; a lineage detected before shares its bytes 40 to 55, which the holder did not give: noted on the hop as the holder's context, and the chain goes on (AU2-244; prova-4: an end there sent R22's carriers to the replicator whose remnants they held) (older; hops: acquisition@1 -> 9@1M (holder); context bits 1)
+   ok   k. the same, with the lineage sharing R22's bytes 0 to 15, which the holder gave: an earlier lineage of the bytes given (earlier lineage (given); hops: acquisition@1 -> 9@1M (holder))
+   ok   k. the window in the bytes followed, one step back in the cell's own history: an earlier lineage, on the walk (earlier lineage (walk); hops: none)
+   ok   k. the same window in bytes that entered the cell later (not followed back), while the bytes still its own carry R1's heredity: not an earlier lineage (older; hops: none)
+   ok   k. a chimera holder: it gave only R22's core, which a mutation made there, and holds R1's, heritable since the window's start (heritable without R22's bytes: true): the chain follows the bytes it gave, to a birth by renewal at its mutation, not to R1's lineage (prova-4) (birth by renewal at 9@2; hops: acquisition@3 -> 9@3M (holder))
+   ok   l. a line of 4096 copies: older after 4096 hops; of 4097: unresolved at the last hop (older, 4096; unresolved, 4097)
+   ok   m. the class of an appearance: the end of more than half of its cells, else mixed
+   ok   m. a birth that an earlier lineage's chains also reach is that lineage's origin; another birth stays
+   ok   n. J (auditor 1, audit 49): R1's core values, in an order that does nothing, in a holder heritable by R22 that does not need them (heritable without them: true), make R1 where received: made at the copy (entry 32: older, R22's lineage) (made at the copy by acquisition at 3@1; hops: none)
+   ok   n. the counterpart: R1 gives one of its two copy loops, each byte twice, which make R1's core where received; in R1 the loop alone does not carry its heredity (false), and R1 without it is not heritable (false): needed, R1's whole state followed, to the window's start, as at 7037's hop 15 (older; hops: acquisition@1 -> 9@1M (holder, needed: true))
+   ok   o. K (auditor 1, audit 49): a heritable cell makes R1 from its own bytes, moved (none entered): inherited by definition (older; a rule by arrangement would stop 7037's deletion too), with the bytes followed that moved within the cell saved (30) and the moves (30: each moved once)
+   ok   p. AUD-248: a holder gives 15 of the 16 bytes of a window of a lineage detected before (and R22's core); with the window rule of 16 bytes: not an earlier lineage (the window noted as the holder's context) (older; hops: acquisition@1 -> 9@1M (holder))
+   ok   q. N-3: an end reached through a recombined hop says so (older, through 1 recombined hop); one with none does not
+   ok   r. auditor 1's history (bytes 61 and 62 swapped at 39 interactions): older, with 2 bytes moved and 78 moves (older; hops: none; moved 2, moves 78); cadena4.mjs's count on it: 78, more than the 64 bytes followed
+   ok   r. auditor 2's history (bytes 2 to 63 turned by one place at 2 interactions): older, with 62 bytes moved and 124 moves (moved 62, moves 124); cadena4.mjs's count on it: 124
+   ok   r. a stop after 62 bytes moved at two interactions: a birth by acquisition at epoch 1, with 62 bytes moved and 124 moves saved on it (birth by acquisition at 3@1; hops: none; moved 62, moves 124)
+   ok   s. the producer to the validator: the 8 chains of J, its counterpart, K, the window missing one byte, the end through a recombined hop and the three of the counter, with their states, valid by valida3.mjs's chain check
+   ok   s. auditor 1's chain with cadena4.mjs's count as the bytes moved (78 of 64), rejected (older, more bytes moved within the cell than the bytes followed); with 79 moves of 2 bytes in 39 interactions, rejected (older, moves that are not between the bytes moved (2) and the bytes moved times the walk's 39 interactions)
+   (20876 census tests so far, 70 s)
+
+3. The chains in test worlds whose genealogy is known by construction
+   (not run: --without-worlds)
+   (20876 census tests so far, 70 s)
+
+4. The validator fails closed (valida3.mjs), with a synthetic record and impossible variants of it
+   ok   the synthetic earlier lineage's window is in its state; the stand-in test says heritable and not heritable as built
+   ok   the synthetic record is valid (no problems)
+   ok   134 of 134 impossible records rejected (those of audits 47 to 50 among them)
+   ok   holders that can be (after the step's point with bytes that entered during the walk, one cell at two points, the step's own cell before a later interaction), each chosen by the heredity of its bytes, a holder with an earlier lineage in its context, a birth at a holder of the bytes it gave, a holder whose bytes given do not carry its heredity in its state (needed: its whole state followed; not needed: made at the copy), a renewal where every byte followed entered (no holder in the cell itself), a recombined hop to the step's own cell then older, a walk's earlier lineage with exactly the window rule's bytes, and the counts of audit 50 (78 moves of 2 bytes, 124 of 62, 960 of 64, 7 of 3 on a walk): accepted
+   ok   a reference lineage first detected at the window's start, each cell older there with no bytes moved and no moves: accepted (no problems)
+   ok   no record: rejected
+   ok   a file more in the folder: rejected
+   ok   AU2-250 (auditor 2's counterexample): pilotFacts hashes the pilot record it reads: the record as listed, accepted (no problems); with one measure's ops changed, rejected (b1: the pilot record read is not the list's (its SHA-256))
+
+5. The reading of an interval (AU2-249)
+   ok   [0.2, 0.8], [0.8, 1.2], [1.2, 2], none, [1, 1], [NaN, 2]: below 1; contains 1; above 1; not computable; contains 1; not computable
+
+(20876 census tests in all, 71 s)
+
+every check passes (3, the test worlds, not run)
