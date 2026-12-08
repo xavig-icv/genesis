@@ -640,7 +640,20 @@ Llegeix-los abans de proposar canvis.
         manté amb l'instrument fet córrer»**. Bytes moguts a 19 de 161 parades i finals; una parada amb 13 moviments de 12 bytes.
       - **«El recompte dels bytes moguts, els camps del final "llinatge anterior" i les comprovacions amb cada regla són corregits** (AUD-253 =
         AU2-259, AU2-260, AUD-254), i l'instrument ha fet els seus primers registres de debò d'aquesta forma»; mai «a punt» per a una sèrie
-        confirmatòria. El que ve: l'auditoria 51; després, el pressupost del registre de totes les adquisicions en una finestra de debò.
+        confirmatòria.
+      - **L'auditoria 51** (08-12-2026; tots dos reprodueixen la nota, l'auditor 1 també les dues finestres des de les captures inicials; cap
+        càlcul nou; les correccions, de lectura): **tancades l'AUD-253 = AU2-259, l'AU2-260 i l'AUD-254** (i l'AU2-261).
+        - **La regla decideix on acaben 6 de les 11 cadenes** (N-2): els sis finals nous són a `cover` 15, i amb la de 16 cap no s'hi aturaria;
+          cap classe no canvia, i «cap canvi de classe» no és «cap canvi de trajectòria». El `cover` d'A i de B és 0 per construcció (N-5).
+          **Les dues finestres donen «una primera idea del cost d'una cadena», mai «el cost» ni el pressupost:** 11 cadenes triades no són una
+          mostra. Un byte que es mou i després surt de la cel·la compta a `moved`.
+        - **Obertes, abans que el validador doni per vàlid cap registre nou:** un final en una caminada pot declarar més posicions a `held` que
+          les que el portador va donar (AU2-264, la P-1 de l'auditor 1: `held` ≤ `passed` sempre, i dins de `passed` si `moved` = 0, també amb
+          `followed` = tots); el camp `tria` de la línia d'inici, sense comprovar (AU2-265); i la prova negativa d'un recompte negatiu o amb
+          decimals (X-156). Els registres reals les compleixen: no es tornen a fer.
+        - **El que ve, que tria el responsable:** la nota del pressupost, que fixa primer què es compta i per a què (l'univers de les adquisicions,
+          l'objectiu, una finestra triada a cegues, un recompte de les adquisicions abans de cap cadena, el mostreig, el `cover` de cada mirada,
+          els límits), amb les esmenes del validador primer; i un control amb la resposta coneguda als 12 a 16 bytes per a la regla de la finestra.
     - **L'article per a ALIFE 2027** (`docs/paper-plan.md`, la v0.2 després de l'auditoria 49): **tots tres d'acord en el marc**, el nucli
       confirmatori (C1–C2; la C3, descriptiva) i la paradoxa com a pregunta exploratòria (C4–C5). **La C6 surt dels resultats** (AU2-252,
       AUD-252): a la discussió, sense recomptes de classes. **La C2 és l'efecte d'una transformació composta:** la barreja fa d'entrada unes
@@ -655,8 +668,8 @@ Llegeix-los abans de proposar canvis.
         `article` (la PR #40, oberta pel responsable, les proves de GitHub en verd): la C5 aparellada, amb el lector dels 180 registres de la
         part B a `eines/article.mjs`; el resum diu que la paradoxa depèn del genotip; les medianes de la §4.3; la suposició de la potència; la
         IA (els dos auditors, assistents d'IA, no humans; «dins de l'abast que diu cada auditoria»; una secció d'agraïments); les fletxes de la
-        figura 1; les referències (AUD-256). **L'auditor 2 hi donava NO-GO fins a aquestes esmenes;** el merge, quan tots dos les confirmin.
-        Cap GO per enviar-lo: les referències †, la cerca de 2025–26, les normes de 2027 i una lectura humana, abans.
+        figura 1; les referències (AUD-256). **L'auditor 2 hi donava NO-GO fins a aquestes esmenes;** **GO de merge de tots dos com a esborrany
+        2** (X-156, X-157 i l'auditoria 51); el merge de la PR #40, del responsable. Cap GO per enviar-lo: les referències †, la cerca de 2025–26, les normes de 2027 i una lectura humana, abans.
       - **L'autor** (el responsable, T-105 i T-110, 04 i 05-12-2026): «Xavi Garcia», «Independent researcher» amb el país, el nom a
         `CITATION.cff` amb l'àlies, i l'ORCID més endavant. Cap correu a cap fitxer del repositori.
       - **Com es publica** (la consulta X-150, 04-12-2026, la taula de tres a `equip/consulta-article/` del repositori de les auditories):

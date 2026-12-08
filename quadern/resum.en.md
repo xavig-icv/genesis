@@ -1074,6 +1074,9 @@ of the 1,228 chains of A and B reaches the earlier lineage, so the choice of 15 
 instrument is used again.
 The owner chose that short note (done: [entry 34](#entry-34)).
 
+*Note from audit 51 (8 December 2026):* with the instrument run (entry 34), 6 of these 11 chains end one hop sooner, at an earlier lineage on
+a walk (15 of a window's 16 bytes, the rule's minimum): 150 hops, not 156. No appearance's class changes.
+
 <a id="entry-34"></a>
 ## Entry 34 · 8 December 2026 · The soup before life, part seventeen: the counter, and the instrument's first real records (exploratory)
 
@@ -1090,3 +1093,10 @@ re-reading, applying the rule only at the holders, could not see. No appearance'
 instrument run. Bytes moved within a cell at 19 of 161 stops and ends; at one stop a byte moved twice (13 moves of 12 bytes). Exploratory,
 not ready for a confirmatory series; where maturation acts is still not known (AUD-184 = AU2-151). Next, after the audit, the budget of the
 record of every acquisition on one real window; the owner chooses.
+
+*Correction from audit 51 (8 December 2026):* both auditors reproduce the note (auditor 1 also made the two windows again from their start
+captures) and close the counter, the earlier lineage end's fields and the checks under every rule (AUD-253 = AU2-259, AU2-260, AUD-254). The
+6 new ends are all at a cover of 15, the rule's minimum: with the rule of 16 none would stop there, so the rule decides where 6 of the 11
+chains end, though no class changes. The cover of A and B is 0 by construction. The two windows give a first idea of a chain's cost, not the
+budget: 11 chosen chains are not a sample. Before the validator validates any new record it gets two checks: a walk's end cannot hold more
+positions than the holder gave (AU2-264), and the start line's `tria` field is checked (AU2-265). The two records here meet both.

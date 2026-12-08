@@ -575,6 +575,9 @@ validades amb el seu validador:
   relectura no podia veure. No canvia la classe de cap aparició, i la resposta del 7037 es manté amb l'instrument fet córrer.
 - **A punt?** El comptador, els camps del final «llinatge anterior» i les comprovacions amb cada regla són corregits (AUD-253 = AU2-259,
   AU2-260, AUD-254), i l'instrument ha fet els seus primers registres de debò d'aquesta forma. No és a punt per a una sèrie confirmatòria.
+- **L'auditoria 51** (08-12-2026): tots dos auditors reprodueixen la nota i tanquen aquestes tres troballes. Els 6 finals nous són tots al
+  mínim de la regla (15 de 16): la regla decideix on acaben 6 de les 11 cadenes, encara que no canviï cap classe. Abans que el validador
+  doni per vàlid cap registre nou, s'hi afegeixen dues comprovacions (AU2-264, AU2-265); els dos registres d'aquí les compleixen totes dues.
 
 Vegeu l'[entrada 34](quadern/index.html#entrada-34) (en anglès, [quadern/en.html](quadern/en.html#entry-34)).
 

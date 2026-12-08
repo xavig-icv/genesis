@@ -264,5 +264,49 @@ and `registre.txt` has each file's SHA-256 from the first run after it existed, 
 ## What next
 
 The step the three of us agreed at audit 50 comes next: the budget of the record of every acquisition on one real window. These two windows
-give its cost: 24 minutes for both at once, with 11 chains. The record of every acquisition follows every cell that acquires heredity in a
-window, not 11. The owner chooses, after the next audit reviews this note. Nothing more is computed until then.
+give a first idea of a chain's cost (24 minutes for both at once, with 11 chains), not the budget: 11 chains chosen for their appearances are
+not a sample of the acquisitions. The record of every acquisition follows every cell that acquires heredity in a window, not 11. Before it
+validates any new record, the validator gets the two checks audit 51 asks for (below). The owner chooses. Nothing more is computed until then.
+
+## Corrections after audit 51 (8 December 2026)
+
+Both auditors reproduced the note and neither asks for anything to be computed again, made again or planted. Auditor 1 ran `prova3.mjs`
+without the test worlds with the rule chosen and with 16, 14, 13 and 12 (134 of 134 each, the same as `previ/`), made entry 32's two windows
+again from their start captures (git's records but for the code's commit, the Node version, the seconds and the memory), ran the analysis on
+git's records and on theirs (the same), `npm test` on `main` (407) and on the branch `article` (417), and `prova3.mjs` in full; checked the
+lane with git (the final block, 33 of 33; 31 modules followed through imports and re-exports; the outputs in git 81 seconds after the run
+ended); and tested the counter on two synthetic cases of their own (a copy within the cell; a byte that moves and then comes from the
+partner). Auditor 2 checked both zips, ran the checks without the test worlds under every rule, the analysis, the paper's figures and tests,
+and two negative cases of their own. Claude ran every script of both again from a clean worktree: the same. **AUD-253 = AU2-259, AU2-260 and
+AUD-254 are closed** (both). The outputs do not change; "What next" is the corrected text (it said "these two windows give its cost"), and
+what the note fixed before computing is as it was, read with what follows.
+- **The rule decides where 6 of the 11 chains end** (auditor 1, N-2): the 6 new ends of 7014 are all at a cover of 15, the rule's minimum.
+  With the rule of 16 none would stop there, and the walk would go on. No appearance's class changes, and "no class changes" is not "no
+  trajectory changes" (auditor 2).
+- **`moved` and the bytes that leave:** a byte followed that moves within the cell and then stops being the cell's own (it comes from the
+  partner or is made anew) counts in `moved`: it moved while the chain followed it (`cadena5.mjs`, line 73: the mark is set at the move).
+- **The counts' bound is exact and tight** (auditor 1, N-1; auditor 2's derivation gives the same formula): the tightest without the walk.
+  It does not catch a wrong count that fits within it: in the real records it is up to 508 times the value. The exact values are checked by
+  making the branch again, which auditor 1 did.
+- **Where the bytes moved are:** 13 of the 19 stops and ends with a byte moved are in the reference lineages' chains, with blocks of 25 to 34
+  bytes moved (around epoch 8,600 of 7014): for auditor 1, where a rule "by arrangement" would have given births and N-2's definition gives
+  heredity. The appearances have little (1 to 11 bytes), and their classes do not depend on it. 161 = 150 hops and 11 ends.
+- **`cover` in A and B is 0 by construction** (auditor 1, N-5): it counts only inside a whole window of the earlier lineage already in the
+  state, which A and B never hold. A control that tests the rule needs a known answer at 12 to 16 bytes covered: auditor 1 proposes the
+  variant planted inside the earlier lineage's colony (false ends) and d in a mixed colony (lost ends); auditor 2, two holders of independent
+  origins with an identical neutral window and transfers of 12 to 16 positions. Auditor 1 also proposes saving the cover of every look, so
+  one run gives the ends under every rule.
+- **A walk's earlier lineage end can declare more positions held than the holder gave** (AU2-264, auditor 1's P-1; open): the producer
+  marks `held` only for the bytes of `passed` (the bytes the last hop's holder gave; all 64 with no hop), so `popcount(held)` ≤
+  `popcount(passed)`; and if the walk moved no byte (`moved` = 0), `held` lies inside `passed`, position by position, also when `followed`
+  is all 64 (`passed` always lies inside `followed`). The validator checks neither: a record that starts with 10 positions and declares 64
+  (cover 16) passes. The 6 walk ends here meet both bounds (56/64, 40/53, 45/47, 45/46, 52/64, 60/64; the 5 with `moved` = 0 inside).
+- **The start line's `tria` field is not checked** (AU2-265; open): absent or with a false SHA-256, `validate` accepts it. The rule was
+  checked (the start line's rules must be `tria.json`'s, read with its SHA-256); both records carry the right hash.
+- **Before the validator validates any new record:** both bounds of AU2-264, with negative cases at the three kinds of hop and with none;
+  the `tria` field required and equal to `tria.json`'s SHA-256, with a declared synthetic mode for the checks under another rule; a negative
+  case with a negative or fractional count (X-156); and auditor 1's copy within the cell. The two records here are not made again.
+- **The budget note** fixes first what is counted and why (both auditors): the universe of acquisitions (transient ones within an epoch,
+  renewals and losses apart, the heritable cells present at the start left out, ties and deduplication), the purpose, a window chosen by a
+  rule that does not look at its outcome, a count of the acquisitions before any chain (the denominator), a sampling fixed before if they are
+  too many, the cover of every look, and the limits of CPU, memory and disk, with an incomplete output never validated as complete.

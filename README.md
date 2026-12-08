@@ -567,6 +567,9 @@ The short note that fixes what audit 50 found, then makes entry 32's two windows
   appearance's class changes, and 7037's answer stands with the instrument run.
 - **Ready?** The counter, an earlier lineage end's fields and the checks under every rule are corrected (AUD-253 = AU2-259, AU2-260,
   AUD-254), and the instrument has made its first real records of this form. Not ready for a confirmatory series.
+- **Audit 51** (8 December 2026): both auditors reproduce the note and close those three findings. The 6 new ends are all at the rule's
+  minimum (15 of 16), so the rule decides where 6 of the 11 chains end, though no class changes. Before the validator validates any new
+  record it gets two checks (AU2-264, AU2-265); the two records here meet both.
 
 See notebook [entry 34](quadern/en.html#entry-34) ([Catalan original](quadern/index.html#entrada-34)).
 
