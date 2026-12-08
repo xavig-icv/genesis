@@ -46,6 +46,7 @@
     <a href="#entry-31">Entry 31</a>
     <a href="#entry-32">Entry 32</a>
     <a href="#entry-33">Entry 33</a>
+    <a href="#entry-34">Entry 34</a>
   </nav>
 
   <div class="pending" id="translation">
@@ -3200,6 +3201,57 @@
     <div class="pending">
       <p><strong>Correction from audit 50 (7 December 2026).</strong> Both auditors reproduce the note (auditor 1 has also run the checks with every rule the choice could give, and the choice and the checks in full, and compared the re-reading, chain by chain, with an estimate of their own made at audit 49 before the note existed; auditor 2 has checked both packages and run negative cases of their own) and accept the correction of the check as done and the re-reading as exploratory; neither asks for anything to be computed again or planted, and no new note is needed to read the records. The outputs do not change; the text above is the corrected one. It said “the instrument is closed for what audit 49 found, at the holders”: the corrections at the holders are made, but both auditors found that the count of the bytes moved counts moves, not bytes (a byte that moves at two steps counts twice), and that the validator rejects a stop with more moves than bytes followed: in synthetic histories it rejects a valid record with 78 or 124 (AUD-253 = AU2-259). The validator also does not check the offset and the cover of an earlier lineage in the bytes given, nor that nothing moved there (AU2-260), and one impossible record of the checks is possible with the rule of 12, which the choice could give (AUD-254). Open, and fixed before the instrument is used again. Also: under every rule from 16 to 12, none of the 1,228 chains of A and B ends at the earlier lineage, so the choice of 15 rests on d's 3 chains and on the tie-break; “made at the copy” is never counted with the births; and the runs before the note read entry 32's record of 7037 to take its replicator.</p>
     </div>
+  </article>
+
+  <article id="entry-34">
+    <header>
+      <p class="date">Entry 34 · 8 December 2026 · exploratory</p>
+      <h1>The soup before life, part seventeen: the counter, and the instrument's first real records</h1>
+      <p class="lede">At audit 50, both auditors found that the instrument of <a href="#entry-33">entry 33</a> counted the bytes moved within a cell as moves, and that its validator did not check an earlier lineage end's fields. This short note fixes both, runs the checks under every window rule, and makes entry 32's two windows again with the instrument, validated by its validator. Every check passes and both records are valid. 5 of the 11 chains end where the re-reading of entry 33 said; the other 6 end one hop sooner, at an earlier lineage's window on a walk, which the re-reading could not see. No appearance's class changes, and 7037's answer stands. It is exploratory.</p>
+    </header>
+
+    <h2>Where it comes from</h2>
+    <p>At audit 50 (7 December 2026) both auditors reproduced the note that closed the instrument at its holders and accepted it as exploratory. Both found that what the instrument saved as the bytes moved within a cell were moves: a byte that moves at two interactions counted twice. The validator rejected a stop with more of them than the bytes followed, so in synthetic histories a valid record was rejected (78 and 124 against 64; AUD-253 = AU2-259). The validator also did not check an earlier lineage end's offsets and cover, nor that nothing moved in the bytes given (AU2-260). And one impossible record of the checks is possible under the rule of 12, which the choice could have given (AUD-254). The three of us agreed on a short note before the budget of the record of every acquisition, and on 7 December 2026 the owner chose it. The note (<code>fase2/resultats/arrelament/comptador/</code>) was written before computing; everything run for it before it went into git is in <code>previ/</code>, with the SHA-256 of the code as git keeps it. No pilot branch is run but entry 32's two, nothing is planted and the simulator is not touched.</p>
+
+    <h2>What changes</h2>
+    <ul>
+      <li><strong>Two counts.</strong> A walk now saves <strong>the bytes moved</strong> (the distinct bytes followed that moved within the cell, at most the bytes followed) and <strong>the moves</strong> (one per byte and interaction, the old count). The validator bounds both: the moves are at least the bytes moved, and at most the bytes moved times the interactions the walk went through.</li>
+      <li><strong>An earlier lineage's fields.</strong> The validator makes its offsets and its cover again from the holder's state, and requires no move at an end in the bytes given.</li>
+      <li><strong>The checks under every rule.</strong> Every impossible record is built from the rule in use, and the checks ran before the note with each rule from 16 to 12: all pass, and 134 of 134 impossible records are rejected under each.</li>
+      <li><strong>The producer to the validator.</strong> Every chain made in the test worlds is checked by the validator, with the states of every step. The records carry the SHA-256 of what they read.</li>
+    </ul>
+
+    <h2>How it went</h2>
+    <p>The checks ran from 00:03 to 04:01 on 8 December 2026 (14,265 s), and then entry 32's two windows, both at once, in 24 minutes (entry 32's took 37). Everything ended with exit code 0. The outputs went into git before anything was read, and then the analysis, as it came out. Nothing stopped and nothing was run again.</p>
+
+    <h2>What came out</h2>
+    <ul>
+      <li><strong>The checks:</strong> every check passes. On auditor 1's history the instrument saves 2 bytes moved and 78 moves, on auditor 2's 62 and 124. In the test worlds, <strong>2,578 of 2,578 chains are valid by the validator</strong>; of their 75,745 stops and ends, 3,516 have a byte moved within the cell and 194 more moves than bytes moved.</li>
+      <li><strong>The control worlds' cover</strong> (the most bytes of the earlier lineage's window a chain looked at): 0 in all 450 chains of A and all 178 of B with the variant; in B with R22, 0 in 531 chains and 1 in 69. In d, where the earlier lineage is the ancestor, 16 in 147 chains and 15 in 3.</li>
+      <li><strong>Entry 32's two windows:</strong> both records are valid by the validator. <strong>5 of the 11 chains end where the re-reading said.</strong> The other 6, all in 7014, end at an earlier lineage on a walk, one hop sooner, with 15 of a window's 16 bytes among the bytes followed; the end class stays “earlier lineage”, and the hops go from 156 to 150. <strong>No appearance's class changes</strong>, and 7037's chain is the re-reading's.</li>
+      <li><strong>The bytes moved</strong> in these two windows: at 19 of 161 stops and ends, mostly in the reference lineages' chains; at one stop a byte moved at two interactions (13 moves of 12 bytes).</li>
+    </ul>
+
+    <h2>What we take from it</h2>
+    <ul>
+      <li><strong>By the fixed rules:</strong> “5 of the 11 chains end where the re-reading said”. The 6 that differ end at a walk's earlier lineage, which the re-reading could not see: it applied the rule only at the holders, because entry 32's records save the walks' stops, not the states in between. And “7037's answer stands with the instrument run”.</li>
+      <li><strong>The control worlds:</strong> “no rule from 12 to 16 could have sent a chain of A or B to the earlier lineage in these worlds: they do not test the rule”. The rule of 15 rests on d's 3 chains and on the tie-break, as audit 50 said.</li>
+      <li><strong>Ready?</strong> “The count of the bytes moved, an earlier lineage end's fields and the checks under every rule are corrected (AUD-253 = AU2-259, AU2-260, AUD-254), and the instrument has made its first real records of this form, valid by its validator.”</li>
+    </ul>
+
+    <h2>The limits</h2>
+    <ul>
+      <li><strong>The validator checks the counts' bounds,</strong> not their exact values: that needs the walk, which a re-run of the branch checks. The counter's synthetic histories use a stand-in for the census's test.</li>
+      <li><strong>Known answers</strong> exist only where the tests made them, and the control worlds A and B do not test the window rule.</li>
+      <li><strong>Two windows are not a population:</strong> they say where the bytes moved are counted, not how often, and the 55 appearances are not classified again. A chain's end is the instrument's operational class, not a genealogy of the whole program.</li>
+      <li><strong>Exploratory,</strong> and not ready for a confirmatory series. Where maturation acts is still not known (AUD-184 = AU2-151).</li>
+    </ul>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><strong>The next audit</strong> reviews this note.</li>
+      <li><strong>Then the budget of the record of every acquisition</strong> on one real window, the step the three of us agreed at audit 50. These two windows give its cost: 24 minutes for 11 chains. The owner chooses.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>

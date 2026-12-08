@@ -1072,3 +1072,21 @@ record with 78 or 124); the validator also does not check an earlier lineage end
 impossible record of the checks is possible with the rule of 12 (AUD-253 = AU2-259, AU2-260, AUD-254). Under every rule from 16 to 12, none
 of the 1,228 chains of A and B reaches the earlier lineage, so the choice of 15 rests on d's 3 chains and the tie-break. Fixed before the
 instrument is used again.
+The owner chose that short note (done: [entry 34](#entry-34)).
+
+<a id="entry-34"></a>
+## Entry 34 · 8 December 2026 · The soup before life, part seventeen: the counter, and the instrument's first real records (exploratory)
+
+The short note that fixes what audit 50 found, then makes entry 32's two windows again with the instrument, validated by its validator. A
+walk now saves two counts: the bytes moved within the cell (distinct, at most the bytes followed) and the moves (one per byte and
+interaction, the old count). The validator bounds both, makes an earlier lineage's offsets and cover again, and requires no move at an end
+in the bytes given. Every impossible record is built from the rule in use: before the note, the checks passed under each rule from 16 to 12,
+with 134 of 134 impossible records rejected under each. The full checks (14,265 s) pass. On the test worlds, 2,578 of 2,578 chains are valid
+by the validator; of their 75,745 stops and ends, 3,516 have a byte moved and 194 more moves than bytes moved. The control worlds' cover is
+0 in A and in B with the variant, and at most 1 in B with R22: no rule from 12 to 16 could have sent a chain of A or B to the earlier
+lineage, so they do not test the rule. Entry 32's two windows ran in 24 minutes, and both records are valid. 5 of the 11 chains end where
+entry 33's re-reading said. The other 6, all in 7014, end one hop sooner at a walk's earlier lineage (15 of 16 bytes followed), which the
+re-reading, applying the rule only at the holders, could not see. No appearance's class changes, and 7037's answer stands with the
+instrument run. Bytes moved within a cell at 19 of 161 stops and ends; at one stop a byte moved twice (13 moves of 12 bytes). Exploratory,
+not ready for a confirmatory series; where maturation acts is still not known (AUD-184 = AU2-151). Next, after the audit, the budget of the
+record of every acquisition on one real window; the owner chooses.

@@ -560,6 +560,24 @@ branca del pilot:
 
 Vegeu l'[entrada 33](quadern/index.html#entrada-33) (en anglès, [quadern/en.html](quadern/en.html#entry-33)).
 
+### El comptador, i els primers registres de debò de l'instrument (exploratori)
+
+La nota curta que corregeix el que va trobar l'auditoria 50, i després torna a fer les dues finestres de l'entrada 32 amb l'instrument,
+validades amb el seu validador:
+- **Dos recomptes:** una caminada desa els bytes moguts dins de la cel·la (diferents, com a molt els bytes seguits) i els moviments (un per
+  byte i interacció), tots dos amb límits al validador, que ara també torna a fer la posició i la cobertura d'un llinatge anterior. Cada
+  registre impossible es fa a partir de la regla que es fa servir, i les comprovacions passen amb cada regla de 16 a 12 (134 de 134
+  registres impossibles rebutjats amb cadascuna).
+- **Les comprovacions passen** senceres. Als mons de prova, 2.578 de 2.578 cadenes són vàlides pel validador. La cobertura als mons de
+  control és com a molt 1: A i B no posen a prova la regla de la finestra.
+- **Les dues finestres de l'entrada 32,** tornades a fer en 24 minuts: tots dos registres són vàlids. 5 de les 11 cadenes acaben on deia la
+  relectura de l'entrada 33. Les altres 6 acaben un salt abans, en el llinatge anterior d'una caminada (15 de 16 bytes seguits), que la
+  relectura no podia veure. No canvia la classe de cap aparició, i la resposta del 7037 es manté amb l'instrument fet córrer.
+- **A punt?** El comptador, els camps del final «llinatge anterior» i les comprovacions amb cada regla són corregits (AUD-253 = AU2-259,
+  AU2-260, AUD-254), i l'instrument ha fet els seus primers registres de debò d'aquesta forma. No és a punt per a una sèrie confirmatòria.
+
+Vegeu l'[entrada 34](quadern/index.html#entrada-34) (en anglès, [quadern/en.html](quadern/en.html#entry-34)).
+
 ### El que estudiem ara
 
 - **La sopa abans de la vida:** la síntesi (l'entrada 25) tanca la línia dels replicadors plantats; el nul dins del món (l'entrada 26)
@@ -575,8 +593,10 @@ Vegeu l'[entrada 33](quadern/index.html#entrada-33) (en anglès, [quadern/en.htm
   l'herència (l'entrada 32), està corregit i provat, amb el cost de l'entrada 31; l'auditoria 49 el troba encara no a punt per a un
   registre de totes les adquisicions de l'herència d'una finestra, i la nota curta que el tanca (l'entrada 33) en tria la regla de la
   finestra, en passa les comprovacions després d'una correcció declarada d'una d'elles i deixa la resposta del 7037 com era; l'auditoria 50
-  n'accepta la correcció, i ha trobat que el recompte dels bytes moguts no lliga amb el validador, cosa que corregirà una nota curta abans
-  del pressupost d'aquell registre. El que ve, ho tria el responsable. Tornar a plantar demana una decisió nova i l'acord dels tres.
+  n'accepta la correcció, i ha trobat que el recompte dels bytes moguts no lliga amb el validador; la nota curta que el corregeix (l'entrada
+  34) torna a fer les dues finestres de l'entrada 32 amb l'instrument, vàlides pel seu validador, i la resposta del 7037 es manté. Després de
+  l'auditoria, el pressupost del registre de totes les adquisicions en una finestra de debò. Ho tria el responsable. Tornar a plantar demana
+  una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.
 

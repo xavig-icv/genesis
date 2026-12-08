@@ -626,6 +626,21 @@ Llegeix-los abans de proposar canvis.
         - **El que ve, que tria el responsable:** una nota curta que corregeixi el recompte, els camps del final i les comprovacions que
           depenen de la regla, amb casos de frontera, i que torni a fer els dos registres de l'entrada 32 amb `cadena4.mjs`, validats amb
           `valida2.mjs` (els primers registres de debò de la forma nova); després, el pressupost del registre de totes les adquisicions.
+    - **El comptador** (08-12-2026, l'entrada 34, exploratori; `fase2/resultats/arrelament/comptador/`, amb `previ/`; el responsable: «endavant
+      amb la nota curta que corregeix el comptador», T-115): `cadena5.mjs` (la cadena de `cadena4.mjs` amb dos recomptes: **`moved`**, els bytes
+      seguits diferents que s'han mogut dins de la cel·la, i **`moves`**, un per byte i interacció; tots dos 0 als bytes donats), `valida3.mjs`
+      (els límits dels dos recomptes, `at` i `cover` d'un llinatge anterior tornats a fer, la SHA-256 del registre del pilot a la línia d'inici;
+      `checkChain`), `prova3.mjs` (134 impossibles, fets a partir de la regla; cada cadena dels mons de prova pel validador; la cobertura als mons
+      de control), `cadenes.mjs` (els dos registres de l'entrada 32 amb la regla de `tria.json`) i `analisi.mjs --code`. Abans de la nota, les
+      comprovacions amb cada regla de 16 a 12 (`previ/`). La tirada, `187f3f7f` (3 h 58 min les comprovacions; 24 min les dues finestres).
+      - **Totes les comprovacions passen i tots dos registres són vàlids;** als mons de prova, 2.578 de 2.578 cadenes vàlides pel validador. **La
+        cobertura a A i B és com a molt 1:** «no posen a prova la regla».
+      - **«5 de les 11 cadenes acaben on deia la relectura»;** les altres 6, al 7014, un salt abans, al llinatge anterior d'una caminada (15 de
+        16 bytes seguits), que la relectura, només als portadors, no podia veure. Cap classe d'aparició no canvia, i **«la resposta del 7037 es
+        manté amb l'instrument fet córrer»**. Bytes moguts a 19 de 161 parades i finals; una parada amb 13 moviments de 12 bytes.
+      - **«El recompte dels bytes moguts, els camps del final "llinatge anterior" i les comprovacions amb cada regla són corregits** (AUD-253 =
+        AU2-259, AU2-260, AUD-254), i l'instrument ha fet els seus primers registres de debò d'aquesta forma»; mai «a punt» per a una sèrie
+        confirmatòria. El que ve: l'auditoria 51; després, el pressupost del registre de totes les adquisicions en una finestra de debò.
     - **L'article per a ALIFE 2027** (`docs/paper-plan.md`, la v0.2 després de l'auditoria 49): **tots tres d'acord en el marc**, el nucli
       confirmatori (C1–C2; la C3, descriptiva) i la paradoxa com a pregunta exploratòria (C4–C5). **La C6 surt dels resultats** (AU2-252,
       AUD-252): a la discussió, sense recomptes de classes. **La C2 és l'efecte d'una transformació composta:** la barreja fa d'entrada unes
