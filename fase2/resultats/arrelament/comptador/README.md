@@ -1,6 +1,6 @@
 # The counter: the bytes moved, an earlier lineage's fields, the checks under every rule, and entry 32's two windows made again (exploratory)
 
-*The note, written before computing (the exploration lane: `docs/disseny.md`); the run, what came out and the reading are added after it
+*The note, written before computing (the exploration lane: `docs/disseny.md`); the run, what came out and the reading were added after it
 (from "How the run went" on). Everything run for it before it went into git is in `previ/`, with the SHA-256 of the code as git keeps it,
 the modules imported or re-exported from other folders included.*
 
@@ -171,3 +171,98 @@ Not where maturation acts (AUD-184 = AU2-151).
 
 Between prova-1 and prova-2 only `prova3.mjs` changed (above); `analisi.mjs`, `llanca.sh` and this README were written while the runs went,
 and `registre.txt` has each file's SHA-256 from the first run after it existed, and in its final block, as it goes into the note's commit.
+
+## How the run went
+
+- **The computation** (`llanca.sh` from the note's commit, `187f3f7f`, a clean copy, at low priority, Node 16.15.1, 8 December 2026;
+  `llanca.log`): the checks from 00.03 to 04.01 (14,265 s, exit code 0, an empty stderr, the last line "every check passes"); then entry
+  32's two windows, both at once, from 04.01 to 04.22 (7014) and 04.25 (7037), each with exit code 0 and an end line. Nothing stopped and
+  nothing was run again.
+- **Into git before anything was read** (`dca25fb6`): `prova-sortida.txt` and its empty stderr, `registres/`, `consola/` and `llanca.log`.
+  The consoles carry only the progress lines.
+- **The analysis** (`analisi.mjs --code 187f3f7f`, from the clean copy at `dca25fb6`, exit code 0, an empty stderr), as it came out:
+  `analisi-sortida.txt` (SHA-256 `124040da…154e`, `bd5960fe`).
+
+## What came out
+
+**The checks** (`prova-sortida.txt`): every check passes.
+- **The counter's histories:** auditor 1's gives 2 bytes moved and 78 moves, auditor 2's 62 and 124, and `cadena4.mjs`'s count gives 78 and
+  124 on the same histories. The producer to the validator: the 8 synthetic chains are valid, and auditor 1's chain with `cadena4.mjs`'s count
+  as the bytes moved (78 of 64), or with one move more than its 39 interactions allow, is rejected.
+- **The test worlds** give their known answers, each within its stated allowance (1 chain of 150 at most), as in the closing note.
+  **2,578 of their 2,578 chains are valid by the validator's chain check,** with the states of every step (every decision made again).
+  - **The counts:** of their 75,745 stops and ends, 3,516 have a byte moved within the cell, and 194 have more moves than bytes moved (a byte
+    moved at more than one interaction). The most is 5.50 moves per byte moved.
+  - **`cover` per chain:**
+
+    | Group | Chains | `cover` |
+    |---|---|---|
+    | d | 150 | 16 in 147, 15 in 3 |
+    | A | 450 | 0 in all |
+    | B with the variant | 178 | 0 in all |
+    | B with R22 | 600 | 0 in 531, 1 in 69 |
+- **The validator** rejects 134 of 134 impossible records. Under each rule from 16 to 12 it already did, in `previ/`.
+
+**Entry 32's two windows, made again** (`analisi-sortida.txt`):
+- **The sources** have their SHA-256: the list, the pilot's records, `tria.json` (the rule of 15 of 16) and the re-reading's output.
+  **Both records are valid by `valida3.mjs`:** 11 chains, every stop's decision made again, and the pilot records' and start captures'
+  SHA-256 on the start lines.
+- **5 of the 11 chains end where the re-reading said:** the end, its class, the hops and the place. They are the 5 it had not changed:
+  7014's 9000:7 and its reference lineages 8750:0 and 8750:1, and 7037's 11000:1 and its reference lineage 10500:0.
+- **The other 6 all end at an earlier lineage on a walk,** with 15 of a window's 16 bytes among the bytes followed (`cover` 15), one hop
+  before the holder where the re-reading put them. They are the 6 the re-reading had changed, all in 7014:
+
+  | Chain | The re-reading | Now |
+  |---|---|---|
+  | appearance 9000:2, cell 16761 | after 1 hop, given at 16761@8760M (1 recombined hop) | after 0, walk at 16761@8958I |
+  | reference 9000:3, cell 41781 | after 2, given at 39735@8913M | after 1, walk at 40757@8915M |
+  | reference 9000:4, cell 52005 | after 16, given at 42802@8938M | after 15, walk at 43825@8938I |
+  | reference 9000:5, cell 16776 | after 4, given at 15239@8677M (1 recombined hop) | after 3, walk at 15239@8693I |
+  | reference 9000:6, cell 28615 | after 1, given at 29637@8904M | after 0, walk at 28615@8906I |
+  | reference 9000:8, cell 7075 | after 1, given at 7075@8959M | after 0, walk at 7075@8989I |
+
+  The end class stays "earlier lineage" in all 6. The two with a recombined hop now end before reaching it. The hops go from 156, as the
+  re-reading said, to 150. The earlier lineage ends' `cover`: 15 on the 6 walks, 16 at the 2 ends in the bytes given (7014's 9000:7 and
+  7037's 11000:1).
+- **The appearances' classes do not change:** 7014's 9000:2 and 9000:7, and 7037's 11000:1, all three earlier lineage.
+- **The counts:** 161 stops and ends; 19 with a byte moved within the cell; 1 with more moves than bytes moved (7014's reference 9000:4,
+  cell 52005, its first hop: 12 bytes moved, 13 moves, so `cadena4.mjs` would have saved 13). Most of the bytes moved are in the reference
+  lineages' chains: 7014's 8750:0 and 8750:1 (up to 34 bytes at a stop, and 25 and 28 at their births) and 7037's 10500:0 (18 at its
+  birth). The appearances' chains have 1 to 11 at a stop: one stop in 7014's 9000:7, five in 7037's 11000:1.
+- **The tests of need:** 2, and both holders need the bytes they gave. Hops to the step's own cell at its point: 4, each checked by the
+  validator against the step's saved state (AUD-250).
+- **The cost:**
+
+  | Branch | In all | The world run again | The chains | Segments run again | Census tests (states / kept and inert bytes) | Memory peak |
+  |---|---|---|---|---|---|---|
+  | 7014 | 1,270 s | 168 s | 1,102 s (0.54 times entry 32's) | 161 (entry 32: 297) | 2,890 / 4,297 | 762 MB |
+  | 7037 | 1,430 s | 775 s | 654 s (0.98 times) | 63 (63) | 1,569 / 2,374 | 641 MB |
+
+  Both at once took 24 minutes (entry 32's took 37). 7014's chains are shorter: 150 hops in all, against entry 32's 358.
+
+## The reading, by the rules fixed in the note
+
+- **The checks:** every check passes, with the closing note's rule; the instrument is ready for this step's records.
+- **The records:** valid by `valida3.mjs`, with every source's SHA-256: read. The producer and the validator agree on two real records.
+- **Against the re-reading:** **"5 of the 11 chains end where the re-reading said"**. The 6 that differ all end at **a walk's earlier
+  lineage**, which the re-reading could not see. It applied the rule only at the holders: entry 32's records save the walks' stops, not the
+  states in between. Each of the 6 ends one hop sooner, on the walk to the holder where the re-reading put it, with 15 of 16 bytes followed
+  (under the rule of 16 that walk would have gone on). That is the closing note's "the walk's windows … are exercised by the next step's
+  runs", now seen on two real windows.
+- **7037:** its appearance (11000:1) is earlier lineage: **"7037's answer stands with the instrument run"**. Its chain is the
+  re-reading's: the same end, the same 17 hops, the same place.
+- **The counts:** in these two windows, a byte moves within a cell at 19 of 161 stops and ends. That is where N-2's definition is at work:
+  the bytes moved within a cell stay the same material. Mostly it is in the reference lineages' chains. At one stop a byte moved at two
+  interactions (13 moves of 12 bytes). Two windows say where the definition is used, not how often.
+- **`cover` in the control worlds:** the largest in A and B is 1, so **"no rule from 12 to 16 could have sent a chain of A or B to the
+  earlier lineage in these worlds: they do not test the rule"**. The rule rests on d's 3 chains (15 of 16) and on the tie-break, as audit 50
+  said.
+- **Ready?** Every check passes and both records are valid: **"the count of the bytes moved, an earlier lineage end's fields and the checks
+  under every rule are corrected (AUD-253 = AU2-259, AU2-260, AUD-254), and the instrument has made its first real records of this form,
+  valid by its validator"**. **Nothing here makes the instrument ready for a confirmatory series.**
+
+## What next
+
+The step the three of us agreed at audit 50 comes next: the budget of the record of every acquisition on one real window. These two windows
+give its cost: 24 minutes for both at once, with 11 chains. The record of every acquisition follows every cell that acquires heredity in a
+window, not 11. The owner chooses, after the next audit reviews this note. Nothing more is computed until then.
