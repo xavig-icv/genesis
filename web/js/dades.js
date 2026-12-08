@@ -23,6 +23,31 @@ export async function loadMeta(base) {
   if (!r.ok) throw new Error(`${base}/mon.json: ${r.status}`);
   return r.json();
 }
+
+// The card's texts (the title, the text, why the world is shown, and the notes) come from fitxa.json, which git follows and the
+// site publishes, not from the copy in mon.json, which comes with the data release: a correction of a text then needs no new
+// release (consultation X-150, T-109; AUD-251). If fitxa.json is missing, or lacks a text in either language, the world does not
+// load: the copy's text is never shown instead. A text of spaces only is no text; the card must say its world, and, where the folder
+// it comes from is known, be that folder's (AU2-261).
+export function checkCard(card, where = 'fitxa.json', dir) {
+  const both = (x) => !!x && typeof x.ca === 'string' && typeof x.en === 'string' && x.ca.trim() !== '' && x.en.trim() !== '';
+  for (const k of ['titol', 'text', 'tria']) if (!both(card?.[k])) throw new Error(`${where}: la fitxa no té el text «${k}» en català i en anglès`);
+  if (card.avisos !== undefined && !(Array.isArray(card.avisos) && card.avisos.every(both))) throw new Error(`${where}: els avisos de la fitxa no tenen el text en català i en anglès`);
+  const id = card.id === undefined || card.id === null ? '' : String(card.id);
+  if (id.trim() === '' || id !== id.trim()) throw new Error(`${where}: la fitxa no diu de quin món és`);
+  if (dir !== undefined && id !== String(dir)) throw new Error(`${where}: la fitxa és del món ${id}, i és a la carpeta ${dir}`);
+  return { id, titol: card.titol, text: card.text, tria: card.tria, avisos: card.avisos ?? [] };
+}
+export async function loadCard(base) {
+  const r = await fetch(`${base}/fitxa.json`);
+  if (!r.ok) throw new Error(`${base}/fitxa.json: ${r.status}`);
+  return checkCard(await r.json(), `${base}/fitxa.json`, base.split('/').filter(Boolean).pop());
+}
+// mon.json with the card's texts in place of its copy's
+export function withCard(meta, card) {
+  if (card.id !== String(meta.id)) throw new Error(`la fitxa és del món ${card.id}, i mon.json, del ${meta.id}`);
+  return Object.assign(meta, { titol: card.titol, text: card.text, tria: card.tria, avisos: card.avisos });
+}
 // Un fotograma sol (AUD-161): la portada en pinta un, i no baixa els mapes de tots. Té la forma d'un món d'un sol
 // fotograma: fam(0), k(0), palette(0, colors) i familyAt(0, cel·la)
 export async function loadFrame(base, meta, e) {
@@ -48,7 +73,7 @@ export async function loadFrame(base, meta, e) {
 export async function loadWorld(base) {
   const r = await fetch(`${base}/mon.json`);
   if (!r.ok) throw new Error(`${base}/mon.json: ${r.status}`);
-  const meta = await r.json();
+  const meta = withCard(await r.json(), await loadCard(base));
   const [W, H] = meta.mida, n = W * H;
   const { buf, checked } = await fetchChecked(`${base}/${meta.mapes.fitxer}`, meta.mapes.sha256);
   const maps = new Uint8Array(await inflate(buf));

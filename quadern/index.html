@@ -45,6 +45,7 @@
     <a href="#entrada-31">Entrada 31</a>
     <a href="#entrada-32">Entrada 32</a>
     <a href="#entrada-33">Entrada 33</a>
+    <a href="#entrada-34">Entrada 34</a>
   </nav>
 
   <article id="entrada-1">
@@ -3186,6 +3187,57 @@
     <div class="pending">
       <p><strong>Correcció de l'auditoria 50 (07-12-2026).</strong> Tots dos auditors reprodueixen la nota (l'auditor 1 hi ha passat també les comprovacions amb cada regla que podia donar la tria, i la tria i les comprovacions senceres, i ha comparat la relectura, cadena per cadena, amb una estimació seva feta a l'auditoria 49, abans que la nota existís; l'auditor 2 ha comprovat els dos paquets i hi ha passat casos negatius seus) i accepten la correcció de la comprovació tal com es va fer i la relectura com a exploratòria; cap no demana tornar a calcular res ni plantar, i no cal cap nota nova per llegir els registres. Les sortides no canvien; el text de dalt és el corregit. Deia «l'instrument és tancat pel que va trobar l'auditoria 49, als portadors»: les correccions als portadors són fetes, però tots dos auditors han trobat que el recompte dels bytes moguts compta moviments, no bytes (un byte que es mou a dos passos compta dues vegades), i que el validador rebutja una parada amb més moviments que bytes seguits: en històries sintètiques, rebutja un registre vàlid amb 78 o 124 (AUD-253 = AU2-259). El validador tampoc no comprova la posició ni la cobertura d'un llinatge anterior als bytes donats, ni que allà no s'hagi mogut res (AU2-260), i un registre impossible de les comprovacions és possible amb la regla de 12, que la tria podia donar (AUD-254). Obertes, i es corregeixen abans de tornar a fer servir l'instrument. I també: amb totes les regles, de 16 a 12, cap de les 1.228 cadenes d'A i de B no acaba al llinatge anterior, i per tant la tria de 15 descansa en les 3 cadenes de d i en el desempat; «fet en la còpia» no es compta mai amb els naixements; i les passades d'abans de la nota llegeixen el registre del 7037 de l'entrada 32 per agafar-ne el replicador.</p>
     </div>
+  </article>
+
+  <article id="entrada-34">
+    <header>
+      <p class="date">Entrada 34 · 8 de desembre de 2026 · exploratori</p>
+      <h1>La sopa abans de la vida, dissetena part: el comptador, i els primers registres de debò de l'instrument</h1>
+      <p class="lede">A l'auditoria 50, tots dos auditors van trobar que l'instrument de l'<a href="#entrada-33">entrada 33</a> comptava els bytes moguts dins d'una cel·la com a moviments, i que el seu validador no comprovava els camps del final «llinatge anterior». Aquesta nota curta corregeix totes dues coses, passa les comprovacions amb cada regla de la finestra, i torna a fer les dues finestres de l'entrada 32 amb l'instrument, validades amb el seu validador. Totes les comprovacions passen i tots dos registres són vàlids. 5 de les 11 cadenes acaben on deia la relectura de l'entrada 33; les altres 6 acaben un salt abans, a la finestra d'un llinatge anterior en una caminada, que la relectura no podia veure. No canvia la classe de cap aparició, i la resposta del 7037 es manté. És exploratori.</p>
+    </header>
+
+    <h2>D'on surt</h2>
+    <p>A l'auditoria 50 (7 de desembre de 2026) tots dos auditors van reproduir la nota que tancava l'instrument als portadors i la van acceptar com a exploratòria. Tots dos van trobar que el que l'instrument desava com a bytes moguts dins d'una cel·la eren moviments: un byte que es mou a dues interaccions comptava dues vegades. El validador rebutjava una parada amb més moviments que bytes seguits, i per tant, en històries sintètiques, rebutjava un registre vàlid (78 i 124 contra 64; AUD-253 = AU2-259). El validador tampoc no comprovava la posició ni la cobertura d'un llinatge anterior, ni que no s'hagués mogut res als bytes donats (AU2-260). I un registre impossible de les comprovacions és possible amb la regla de 12, que la tria podia haver donat (AUD-254). Tots tres vam acordar una nota curta abans del pressupost del registre de totes les adquisicions, i el 7 de desembre de 2026 el responsable la va triar. La nota (<code>fase2/resultats/arrelament/comptador/</code>) es va escriure abans de calcular; tot el que s'hi va fer córrer abans que anés a git és a <code>previ/</code>, amb la SHA-256 del codi tal com el desa git. No es fa córrer cap branca del pilot fora de les dues de l'entrada 32, no es planta res i el simulador no es toca.</p>
+
+    <h2>Què canvia</h2>
+    <ul>
+      <li><strong>Dos recomptes.</strong> Ara una caminada desa <strong>els bytes moguts</strong> (els bytes seguits diferents que s'han mogut dins de la cel·la, com a molt els bytes seguits) i <strong>els moviments</strong> (un per byte i interacció, el recompte d'abans). El validador posa límits a tots dos: els moviments són com a mínim els bytes moguts, i com a molt els bytes moguts per les interaccions per on ha passat la caminada.</li>
+      <li><strong>Els camps d'un llinatge anterior.</strong> El validador en torna a fer la posició i la cobertura a partir de l'estat del portador, i demana cap moviment en un final als bytes donats.</li>
+      <li><strong>Les comprovacions amb cada regla.</strong> Cada registre impossible es fa a partir de la regla que es fa servir, i abans de la nota les comprovacions es van passar amb cada regla de 16 a 12: totes passen, i es rebutgen 134 de 134 registres impossibles amb cadascuna.</li>
+      <li><strong>Del productor al validador.</strong> Cada cadena feta als mons de prova la comprova el validador, amb els estats de cada pas. Els registres porten la SHA-256 del que han llegit.</li>
+    </ul>
+
+    <h2>Com va anar</h2>
+    <p>Les comprovacions van córrer de les 00.03 a les 04.01 del 8 de desembre de 2026 (14.265 s), i després les dues finestres de l'entrada 32, totes dues alhora, en 24 minuts (les de l'entrada 32 en van trigar 37). Tot va acabar amb el codi 0. Les sortides van anar a git abans de llegir res, i després l'anàlisi, tal com va sortir. No es va aturar res ni es va tornar a fer córrer res.</p>
+
+    <h2>Què en surt</h2>
+    <ul>
+      <li><strong>Les comprovacions:</strong> totes passen. A la història de l'auditor 1, l'instrument desa 2 bytes moguts i 78 moviments; a la de l'auditor 2, 62 i 124. Als mons de prova, <strong>2.578 de 2.578 cadenes són vàlides pel validador</strong>; de les seves 75.745 parades i finals, 3.516 tenen un byte mogut dins de la cel·la i 194, més moviments que bytes moguts.</li>
+      <li><strong>La cobertura als mons de control</strong> (el màxim de bytes de la finestra del llinatge anterior que ha mirat una cadena): 0 a totes les 450 cadenes d'A i a totes les 178 de B amb la variant; a B amb R22, 0 a 531 cadenes i 1 a 69. A d, on el llinatge anterior és l'avantpassat, 16 a 147 cadenes i 15 a 3.</li>
+      <li><strong>Les dues finestres de l'entrada 32:</strong> tots dos registres són vàlids pel validador. <strong>5 de les 11 cadenes acaben on deia la relectura.</strong> Les altres 6, totes al 7014, acaben en un llinatge anterior en una caminada, un salt abans, amb 15 dels 16 bytes d'una finestra entre els bytes seguits; la classe del final continua sent «llinatge anterior», i els salts passen de 156 a 150. <strong>No canvia la classe de cap aparició</strong>, i la cadena del 7037 és la de la relectura.</li>
+      <li><strong>Els bytes moguts</strong> en aquestes dues finestres: a 19 de 161 parades i finals, sobretot a les cadenes dels llinatges de referència; en una parada, un byte es va moure a dues interaccions (13 moviments de 12 bytes).</li>
+    </ul>
+
+    <h2>Què en traiem</h2>
+    <ul>
+      <li><strong>Per les regles fixades:</strong> «5 de les 11 cadenes acaben on deia la relectura». Les 6 que no hi coincideixen acaben en el llinatge anterior d'una caminada, que la relectura no podia veure: només aplicava la regla als portadors, perquè els registres de l'entrada 32 desen les parades de les caminades, no els estats d'entremig. I «la resposta del 7037 es manté amb l'instrument fet córrer».</li>
+      <li><strong>Els mons de control:</strong> «cap regla de 12 a 16 no podia enviar cap cadena d'A ni de B al llinatge anterior en aquests mons: no posen a prova la regla». La regla de 15 descansa en les 3 cadenes de d i en el desempat, com va dir l'auditoria 50.</li>
+      <li><strong>A punt?</strong> «El recompte dels bytes moguts, els camps del final "llinatge anterior" i les comprovacions amb cada regla són corregits (AUD-253 = AU2-259, AU2-260, AUD-254), i l'instrument ha fet els seus primers registres de debò d'aquesta forma, vàlids pel seu validador.»</li>
+    </ul>
+
+    <h2>Els límits</h2>
+    <ul>
+      <li><strong>El validador comprova els límits dels recomptes,</strong> no els valors exactes: això demana la caminada, que comprova tornar a fer la branca. Les històries sintètiques del comptador fan servir una prova que fa el paper de la del cens.</li>
+      <li><strong>Les respostes conegudes</strong> només hi són on les han fetes les proves, i els mons de control A i B no posen a prova la regla de la finestra.</li>
+      <li><strong>Dues finestres no són una població:</strong> diuen on es compten els bytes moguts, no amb quina freqüència, i les 55 aparicions no es tornen a classificar. El final d'una cadena és la classe operativa de l'instrument, no una genealogia del programa sencer.</li>
+      <li><strong>Exploratori,</strong> i no a punt per a una sèrie confirmatòria. On actua la maduració, encara no ho sabem (AUD-184 = AU2-151).</li>
+    </ul>
+
+    <h2>El que ve</h2>
+    <ul>
+      <li><strong>L'auditoria següent</strong> revisa aquesta nota.</li>
+      <li><strong>Després, el pressupost del registre de totes les adquisicions</strong> en una finestra de debò, el pas que vam acordar tots tres a l'auditoria 50. Aquestes dues finestres en donen el cost: 24 minuts per a 11 cadenes. Ho tria el responsable.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>

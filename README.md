@@ -554,6 +554,22 @@ The short note that closes what audit 49 found in the instrument, on test worlds
 
 See notebook [entry 33](quadern/en.html#entry-33) ([Catalan original](quadern/index.html#entrada-33)).
 
+### The counter, and the instrument's first real records (exploratory)
+
+The short note that fixes what audit 50 found, then makes entry 32's two windows again with the instrument, validated by its validator:
+- **Two counts:** a walk saves the bytes moved within the cell (distinct, at most the bytes followed) and the moves (one per byte and
+  interaction), both bounded by the validator, which now also makes an earlier lineage's offsets and cover again. Every impossible record is
+  built from the rule in use, and the checks pass under each rule from 16 to 12 (134 of 134 impossible records rejected under each).
+- **The checks pass** in full. In the test worlds, 2,578 of 2,578 chains are valid by the validator. The control worlds' cover is at most 1,
+  so A and B do not test the window rule.
+- **Entry 32's two windows,** made again in 24 minutes: both records are valid. 5 of the 11 chains end where entry 33's re-reading said.
+  The other 6 end one hop sooner, at a walk's earlier lineage (15 of 16 bytes followed), which the re-reading could not see. No
+  appearance's class changes, and 7037's answer stands with the instrument run.
+- **Ready?** The counter, an earlier lineage end's fields and the checks under every rule are corrected (AUD-253 = AU2-259, AU2-260,
+  AUD-254), and the instrument has made its first real records of this form. Not ready for a confirmatory series.
+
+See notebook [entry 34](quadern/en.html#entry-34) ([Catalan original](quadern/index.html#entrada-34)).
+
 ### What we study now
 
 - **The soup before life:** the synthesis (entry 25) closes the line of planted replicators; the within-world null (entry 26) left the
@@ -568,8 +584,9 @@ See notebook [entry 33](quadern/en.html#entry-33) ([Catalan original](quadern/in
   still not known. The instrument, decided by heredity (entry 32), is corrected and tested, at about entry 31's cost; audit 49 found it
   not yet ready for a record of every acquisition of heredity in a window, and the short note that closes it (entry 33) chooses its window
   rule, passes its checks after a declared correction of one of them, and leaves 7037's answer as it was; audit 50 accepts the correction,
-  and found the count of the bytes moved at odds with the validator, to be fixed by a short note before the budget of that record. The
-  owner chooses what comes next.
+  and found the count of the bytes moved at odds with the validator; the short note that fixes it (entry 34) makes entry 32's two windows
+  again with the instrument, valid by its validator, and 7037's answer stands. Next, after the audit, the budget of the record of every
+  acquisition on one real window. The owner chooses.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.
