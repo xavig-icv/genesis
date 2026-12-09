@@ -669,7 +669,8 @@ Llegeix-los abans de proposar canvis.
         part B a `eines/article.mjs`; el resum diu que la paradoxa depèn del genotip; les medianes de la §4.3; la suposició de la potència; la
         IA (els dos auditors, assistents d'IA, no humans; «dins de l'abast que diu cada auditoria»; una secció d'agraïments); les fletxes de la
         figura 1; les referències (AUD-256). **L'auditor 2 hi donava NO-GO fins a aquestes esmenes;** **GO de merge de tots dos com a esborrany
-        2** (X-156, X-157 i l'auditoria 51); el merge de la PR #40, del responsable. Cap GO per enviar-lo: les referències †, la cerca de 2025–26, les normes de 2027 i una lectura humana, abans.
+        2** (X-156, X-157 i l'auditoria 51); el merge de la PR #40 el va fer el responsable (`b44cf54b`, l'arbre del merge de prova on
+        prova-neta va donar 417 de 417), i l'esborrany, el guió i les figures ja són a `main`. Cap GO per enviar-lo: les referències †, la cerca de 2025–26, les normes de 2027 i una lectura humana, abans.
       - **L'autor** (el responsable, T-105 i T-110, 04 i 05-12-2026): «Xavi Garcia», «Independent researcher» amb el país, el nom a
         `CITATION.cff` amb l'àlies, i l'ORCID més endavant. Cap correu a cap fitxer del repositori.
       - **Com es publica** (la consulta X-150, 04-12-2026, la taula de tres a `equip/consulta-article/` del repositori de les auditories):

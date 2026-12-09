@@ -3,7 +3,9 @@
 *Version 0.3, 7 December 2026, after audit 50. The owner decided on 2 December 2026 to write a paper for ALIFE 2027 (task T-104), with the
 plan and then the text passed to both auditors before it is submitted. Version 0.1 (2 December) went to audit 49; both auditors answered
 its six questions, and what changed is listed at the end. On the frame, the three of us agree (below). The first draft
-(`docs/paper/draft.md`) went to audit 50 with its script (the branch `article`); what audit 50 changed is listed at the end too.*
+(`docs/paper/draft.md`) went to audit 50 with its script (the branch `article`); what audit 50 changed is listed at the end too. Draft 2,
+with its script, figures and tests, has the GO of both auditors to merge as a draft, not to submit (X-156, X-157, audit 51), and is on
+`main` since the merge of PR #40 (`b44cf54b`).*
 
 ## The venue
 
