@@ -1,0 +1,55 @@
+The budget: the checks of valida4.mjs (exploratory). The code: 7ef5437d+canvis, v16.15.1. The window rule: 15 of a window's 16 bytes (tria.json).
+
+1. The counter note's two real records, by valida4.mjs
+   ok   the list is entry 31's (its SHA-256)
+   ok   both records valid, 11 chains (11; no problems)
+   the walk ends at an earlier lineage: 6, 3 after a hop (held/passed: 56/64, 40/53, 45/47, 45/46, 52/64, 60/64)
+   ok   six walk ends, three after a hop (entry 34)
+   ok   all six meet both bounds of AU2-264 (walkHeldProblems: no problem)
+   ok   both start lines carry the closing note's tria.json SHA-256
+
+2. Impossible variants of the real records, each rejected for its own reason
+   ok   7014-continue-natural 40757: held 64 of 53 passed (the window made again: bits 1, cover 16): rejected for that reason
+   ok   7014-continue-natural 40757: no byte moved, position 0 held outside the 53 passed (bits 1, cover 15): rejected for that reason
+   ok   7014-continue-natural 43825: held 64 of 47 passed (the window made again: bits 1, cover 16): rejected for that reason
+   (7014-continue-natural 43825: a byte moved on its walk, so a position held outside the bytes passed can be; the case is not built)
+   ok   7014-continue-natural 15239: held 64 of 46 passed (the window made again: bits 1, cover 16): rejected for that reason
+   ok   7014-continue-natural 15239: no byte moved, position 0 held outside the 46 passed (bits 1, cover 15): rejected for that reason
+   ok   7014-continue-natural: a start line with no tria: rejected for that reason
+   ok   7014-continue-natural: a start line with a false tria (64 zeros): rejected for that reason
+   ok   the real records against another tria expected (the synthetic mode given one that is not theirs): rejected, for that reason only
+   ok   a stop with moved = -1: rejected for that reason
+   ok   a stop with moves = -1: rejected for that reason
+   ok   a stop with moved = 0.5: rejected for that reason
+   ok   a stop with moves = 1.5: rejected for that reason
+
+3. walkHeldProblems() on its own, at the three kinds of hop and with no hop
+   ok   a holder whose bytes given carry its heredity (the walk follows them): held = the 20 bytes passed, no byte moved: accepted
+   ok   a holder whose bytes given carry its heredity (the walk follows them): held inside the bytes passed (16 of 20): accepted
+   ok   a holder whose bytes given carry its heredity (the walk follows them): 21 held of 20 passed: rejected
+   ok   a holder whose bytes given carry its heredity (the walk follows them): 20 held, one outside the bytes passed, no byte moved: rejected
+   ok   a holder whose bytes given carry its heredity (the walk follows them): the same with a byte moved on the walk: accepted (a byte that moved can be held elsewhere)
+   ok   a holder whose bytes given carry its heredity (the walk follows them): a hop with no bytes given: rejected
+   ok   a holder whose bytes given do not (the walk follows all 64): held = the 20 bytes passed, no byte moved: accepted
+   ok   a holder whose bytes given do not (the walk follows all 64): held inside the bytes passed (16 of 20): accepted
+   ok   a holder whose bytes given do not (the walk follows all 64): 21 held of 20 passed: rejected
+   ok   a holder whose bytes given do not (the walk follows all 64): 20 held, one outside the bytes passed, no byte moved: rejected
+   ok   a holder whose bytes given do not (the walk follows all 64): the same with a byte moved on the walk: accepted (a byte that moved can be held elsewhere)
+   ok   a holder whose bytes given do not (the walk follows all 64): a hop with no bytes given: rejected
+   ok   recombined: held = the 20 bytes passed, no byte moved: accepted
+   ok   recombined: held inside the bytes passed (16 of 20): accepted
+   ok   recombined: 21 held of 20 passed: rejected
+   ok   recombined: 20 held, one outside the bytes passed, no byte moved: rejected
+   ok   recombined: the same with a byte moved on the walk: accepted (a byte that moved can be held elsewhere)
+   ok   recombined: a hop with no bytes given: rejected
+   ok   no hop: all 64 passed, so 64 held is accepted (no case of either bound can be built)
+
+4. The producer to the validator: auditor 1's synthetic histories C and L
+   ok   C, a copy within the cell: moved 2, moves 3 (as auditor 1 found: 2 and 3)
+   ok   C, a copy within the cell: valid as it comes
+   ok   C, a copy within the cell: with 7 moves (one more than 2 bytes times 3 interactions): rejected
+   ok   L, a byte that moves and then comes from the partner: moved 1, moves 1 (as auditor 1 found: 1 and 1)
+   ok   L, a byte that moves and then comes from the partner: valid as it comes
+   ok   L, a byte that moves and then comes from the partner: with 4 moves (one more than 1 bytes times 3 interactions): rejected
+
+every check passes

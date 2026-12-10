@@ -1,0 +1,11 @@
+The budget: the check of a census record (exploratory). The code: 7ef5437d+canvis, v16.15.1. The record: temps-3.census.jsonl.gz.
+
+1. The record: 7014-continue-natural, the window (8000, 9000], counted in (8950, 9000] only; 50 epochs, 10413 acquisitions and losses, 2 status lines
+   the lines agree with each other
+
+2. Every event made again by the census's test (a fresh cache): 10413 of 10413 as the record says
+
+3. The completeness on whole segments (S, S + 50]: 8950
+   (8950, 9000]: 10413 events (5551 acquisitions, 4862 losses), the record's 10413: the same, one by one; the cells changed at each phase and the changes of heritable cells, the same at every epoch; the status at the end, the same (1273722 census tests so far)
+
+valid

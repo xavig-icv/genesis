@@ -1,0 +1,27 @@
+TEST (the runs before the note; not the note's analysis). The budget: the census of every acquisition of three windows, and the chains of a sample of each (exploratory). The code: 7ef5437d+canvis, v16.15.1. The records' commit: not required (TEST).
+
+1. The sources
+   the list: its SHA-256 is the note's; tria.json: the closing note's, the window rule 15 of 16
+   TEST: the window of the records given, 7014-continue-natural:9000, not drawn
+   the census records: of the computation's commit, with their end lines, none stopped by the note's limit; the sample records: of the computation's commit, with their end lines; the three census checks: valid
+
+2. The census of each window (every cell, both phases of every epoch)
+   continue, 7014-continue-natural:9000: the window (8000, 9000], 50 epochs counted; heritable at its start 4,504 cells of 131,072
+      acquisitions 5,551 (35 at the mutations, 5,516 at the interactions); losses 4,862; changes of a heritable cell 67,713
+      acquisitions per 50 epochs: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5551
+      the status made again from the start and the events, phase by phase: every status line the same, cell by cell (1)
+      acquisitions 5551: at the mutations 35; at the interactions 5516, the partner heritable just before 3557, not 1959 (the partner's status, not a genealogy)
+      lost at the next phase 19, within 50 epochs 3111, later 0; still heritable at the end 2421; a lifetime's median, of the ones lost, 11 phases
+      cost: 300 s at the start, 2,825 s in the window (per epoch: median 56.0 s, max 60.0 s); 1,410,795 census tests (3,114 s of them); memory 313 MB; the record 0.7 MB
+
+3. The sample of each window, by valida4.mjs (validateSample)
+   continue, 7014-continue-natural:9000: valid, 3 chains of 5,551 acquisitions
+      a chain's cost: mean 85.7 s, median 78.8 s, 90th percentile 141.2 s, max 141.2 s; hops: median 1, max 1
+      the world again 181 s; 36 segments run again; memory at the end 477 MB; the record 0.0 MB (1 KB a chain)
+      how they end (descriptive, 3 chains, not the window's classes): earlier lineage, through 1 recombined hop 1, earlier lineage 2
+
+4. The budget of the record of every acquisition, per window (the limit: 48 hours of one process)
+   continue, 7014-continue-natural:9000: the census 0.9 h; from 3 chains, the chains of all 5,551 acquisitions 132.1 h at the mean [78.6; 185.7], 217.8 h at the 90th percentile; in all 133.0 h: over the limit; the chains that fit after the census, at the mean: 1,978 (35.6 %)
+      the records: the census 0.7 MB; the chains of all, at the sample's size per chain, 4 MB
+
+The reading is the note's (README.md, "What would change my mind"), by the rules fixed before.

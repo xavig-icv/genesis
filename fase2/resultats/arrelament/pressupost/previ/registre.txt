@@ -1,0 +1,684 @@
+== temps-1
+command: node fase2/resultats/arrelament/pressupost/adquisicions.mjs 7014-continue-natural 9000 --epochs 20 --out fase2/resultats/arrelament/pressupost/previ/temps-1.census.jsonl.gz
+start: 2026-12-10 01:47:48 +0100
+looked at the pilot or a series: yes: the 7014 window of entry 32 (already read; out of the draw): only the counts and the cost
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  93c233bdc75005b8e8a0062f4ff3e2680541f8d0925792f38b0358a743980338  (working copy: 93c233bdc75005b8e8a0062f4ff3e2680541f8d0925792f38b0358a743980338)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  1c7e29ac84de6862dd0da0d05bf2e919bd0a62ed6bba7c30ff10f649ba62ad54  (working copy: 1c7e29ac84de6862dd0da0d05bf2e919bd0a62ed6bba7c30ff10f649ba62ad54)  fase2/resultats/arrelament/pressupost/comu.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+== prova-1
+command: node fase2/resultats/arrelament/pressupost/prova4.mjs
+start: 2026-12-10 01:51:12 +0100
+looked at the pilot or a series: yes: the counter note's two records of entry 34 (already read), and their pilot records' facts
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  93c233bdc75005b8e8a0062f4ff3e2680541f8d0925792f38b0358a743980338  (working copy: 93c233bdc75005b8e8a0062f4ff3e2680541f8d0925792f38b0358a743980338)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  1c7e29ac84de6862dd0da0d05bf2e919bd0a62ed6bba7c30ff10f649ba62ad54  (working copy: 1c7e29ac84de6862dd0da0d05bf2e919bd0a62ed6bba7c30ff10f649ba62ad54)  fase2/resultats/arrelament/pressupost/comu.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  d23fbb2648b660d4ec2814fe00fc76b5158dd744af5c0eb382a44575b132ce9b  (working copy: d23fbb2648b660d4ec2814fe00fc76b5158dd744af5c0eb382a44575b132ce9b)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  3ba7df1a86cd4742c6782a0c443bf00b7db0b849fc646e424fff6de21942a756  (working copy: 3ba7df1a86cd4742c6782a0c443bf00b7db0b849fc646e424fff6de21942a756)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of prova-1: 2026-12-10 01:51:29 +0100; exit code: 0
+== prova-2
+command: node fase2/resultats/arrelament/pressupost/prova4.mjs
+start: 2026-12-10 01:51:59 +0100
+looked at the pilot or a series: yes: the counter note's two records of entry 34 (already read), and their pilot records' facts
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  93c233bdc75005b8e8a0062f4ff3e2680541f8d0925792f38b0358a743980338  (working copy: 93c233bdc75005b8e8a0062f4ff3e2680541f8d0925792f38b0358a743980338)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  1c7e29ac84de6862dd0da0d05bf2e919bd0a62ed6bba7c30ff10f649ba62ad54  (working copy: 1c7e29ac84de6862dd0da0d05bf2e919bd0a62ed6bba7c30ff10f649ba62ad54)  fase2/resultats/arrelament/pressupost/comu.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16  (working copy: cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  3ba7df1a86cd4742c6782a0c443bf00b7db0b849fc646e424fff6de21942a756  (working copy: 3ba7df1a86cd4742c6782a0c443bf00b7db0b849fc646e424fff6de21942a756)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of prova-2: 2026-12-10 01:52:16 +0100; exit code: 0
+end of temps-1: 2026-12-10 02:12:13 +0100; exit code: 0
+== temps-2
+command: node fase2/resultats/arrelament/pressupost/adquisicions.mjs 7037-shuffle-all-natural 11000 --epochs 60 --cache 200000 --out fase2/resultats/arrelament/pressupost/previ/temps-2.census.jsonl.gz
+start: 2026-12-10 02:14:38 +0100
+looked at the pilot or a series: yes: the 7037 window of entry 32 (already read; out of the draw): only the counts and the cost
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  c6f0176ca6ffc5eef05b332b476e2eeb0a3bb93c289b7dfa8d33d5ce0a04540e  (working copy: c6f0176ca6ffc5eef05b332b476e2eeb0a3bb93c289b7dfa8d33d5ce0a04540e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  a8997e7ea644a32f6f1db3ed490218bd66fd99c8d0cc3f0285e183ade70df446  (working copy: a8997e7ea644a32f6f1db3ed490218bd66fd99c8d0cc3f0285e183ade70df446)  fase2/resultats/arrelament/pressupost/comu.mjs
+  2c1041872ac1889ad6011608a57bd053e8a62c071c3bd49f6333f3e7ff097e7f  (working copy: 2c1041872ac1889ad6011608a57bd053e8a62c071c3bd49f6333f3e7ff097e7f)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16  (working copy: cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  3ba7df1a86cd4742c6782a0c443bf00b7db0b849fc646e424fff6de21942a756  (working copy: 3ba7df1a86cd4742c6782a0c443bf00b7db0b849fc646e424fff6de21942a756)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of temps-2: 2026-12-10 03:36:46 +0100; exit code: 0
+== by hand (declared): commands run by hand in the session, outside executa.sh, between the end of temps-2 (03:36) and finestres-1, for this note
+looked at the pilot or a series: yes: the list (entry 31's) and the pilot records' 'inert' lines of every census window of the list (the heritable cells in the inert census's sample of 4,096), which the pilot's analysis and the notes of entries 30 to 34 have read; nothing of this note's census but temps-1's and temps-2's own outputs
+their outputs were not kept as files; what they printed:
+  1. node -e: temps-1's and temps-2's records (previ/), the line types, the start, w0 and end lines, the first and last epoch lines, the seconds per epoch (the counts and the costs, as the registry's runs saved them)
+  2. node -e: the list's keys, a branch's keys and its first census (7014-continue-natural:9000, entry 32's, out of the draw); grep of 'tests' in adquisicions.mjs
+  3. node -e: the line types of 7014-continue-natural's pilot record (start, lineage, measure, census, inert, event, end) and its first census line
+  4. node -e: the fields of its first 'inert' line: a TypeError (exit code 1), nothing printed
+  5. node -e: the fields of its first 'inert' line (epoch 8250: sample 4,096, heritable 0)
+  6. node -e: the table of the inert census over each census window of the list; finestres-1 prints it again (previ/finestres.mjs, with a column for the draw and the most at a window's end)
+  7. sha256sum of comu.mjs without the two lines of CENSUS_HOURS (21060169..., the SHA-256 of no run here), and grep of comu.mjs's lines in this registry: comu.mjs changed between prova-2 and temps-2, and again after temps-2 started
+then, before finestres-1: CENSUS_HOURS in comu.mjs (the census's limit, not fixed yet), and adquisicions.mjs's --from, --hours and its record written at every status line, and comprova-cens.mjs reading them; the draws' seeds (WINDOW_SEED to BOOT_SEED) were written in comu.mjs at 02:18, while temps-2 ran and before any of the commands above; the registry's SHA-256 of comu.mjs at temps-2 (02:14) is of the file before them, so nothing here proves it, and the first with them is finestres-1's; no draw has been computed
+== finestres-1
+command: node fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+start: 2026-12-10 03:42:24 +0100
+looked at the pilot or a series: yes: the list and the pilot records' 'inert' lines of every census window of the list (already read by the pilot's analysis and entries 30 to 34)
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  ffdd5f50eb3f427dbe50b98c70c9bfaa7552caac1684fac36a96a422f00f04fa  (working copy: ffdd5f50eb3f427dbe50b98c70c9bfaa7552caac1684fac36a96a422f00f04fa)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  4d31e2daa7b79ed68ba464dbcc11233b7fa5e2b5b1a5b8056559d61c3ee543a6  (working copy: 4d31e2daa7b79ed68ba464dbcc11233b7fa5e2b5b1a5b8056559d61c3ee543a6)  fase2/resultats/arrelament/pressupost/comu.mjs
+  1aec9d2a943244157158219dc75cc73751dc1509824621a39332693e483f37b9  (working copy: 1aec9d2a943244157158219dc75cc73751dc1509824621a39332693e483f37b9)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16  (working copy: cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a448f7fb51b67c05f04d051f0fd4f59c9e739a6a29cc4e65f05a1bda23c938b3  (working copy: a448f7fb51b67c05f04d051f0fd4f59c9e739a6a29cc4e65f05a1bda23c938b3)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  222e25953f9df9f76b463fb89b41252886964c2138e6f59348764c74a06a2ca2  (working copy: 222e25953f9df9f76b463fb89b41252886964c2138e6f59348764c74a06a2ca2)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of finestres-1: 2026-12-10 03:42:25 +0100; exit code: 0
+== temps-3
+command: node fase2/resultats/arrelament/pressupost/adquisicions.mjs 7014-continue-natural 9000 --from 8950 --out fase2/resultats/arrelament/pressupost/previ/temps-3.census.jsonl.gz
+start: 2026-12-10 03:42:40 +0100
+looked at the pilot or a series: yes: the end of the 7014 window of entry 32 (already read; out of the draw): only the counts and the cost
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  ffdd5f50eb3f427dbe50b98c70c9bfaa7552caac1684fac36a96a422f00f04fa  (working copy: ffdd5f50eb3f427dbe50b98c70c9bfaa7552caac1684fac36a96a422f00f04fa)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  4d31e2daa7b79ed68ba464dbcc11233b7fa5e2b5b1a5b8056559d61c3ee543a6  (working copy: 4d31e2daa7b79ed68ba464dbcc11233b7fa5e2b5b1a5b8056559d61c3ee543a6)  fase2/resultats/arrelament/pressupost/comu.mjs
+  1aec9d2a943244157158219dc75cc73751dc1509824621a39332693e483f37b9  (working copy: 1aec9d2a943244157158219dc75cc73751dc1509824621a39332693e483f37b9)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16  (working copy: cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a448f7fb51b67c05f04d051f0fd4f59c9e739a6a29cc4e65f05a1bda23c938b3  (working copy: a448f7fb51b67c05f04d051f0fd4f59c9e739a6a29cc4e65f05a1bda23c938b3)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  222e25953f9df9f76b463fb89b41252886964c2138e6f59348764c74a06a2ca2  (working copy: 222e25953f9df9f76b463fb89b41252886964c2138e6f59348764c74a06a2ca2)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+== comprova-1
+command: node fase2/resultats/arrelament/pressupost/comprova-cens.mjs fase2/resultats/arrelament/pressupost/previ/temps-2.census.jsonl.gz --segment 9750
+start: 2026-12-10 03:43:00 +0100
+looked at the pilot or a series: yes: temps-2's record, of the 7037 window of entry 32 (already read; out of the draw)
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  ffdd5f50eb3f427dbe50b98c70c9bfaa7552caac1684fac36a96a422f00f04fa  (working copy: ffdd5f50eb3f427dbe50b98c70c9bfaa7552caac1684fac36a96a422f00f04fa)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  4d31e2daa7b79ed68ba464dbcc11233b7fa5e2b5b1a5b8056559d61c3ee543a6  (working copy: 4d31e2daa7b79ed68ba464dbcc11233b7fa5e2b5b1a5b8056559d61c3ee543a6)  fase2/resultats/arrelament/pressupost/comu.mjs
+  1aec9d2a943244157158219dc75cc73751dc1509824621a39332693e483f37b9  (working copy: 1aec9d2a943244157158219dc75cc73751dc1509824621a39332693e483f37b9)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16  (working copy: cef714049b665274c0f6d2082e00112e5e1c936b043f54bb026109fa3b5b2b16)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a448f7fb51b67c05f04d051f0fd4f59c9e739a6a29cc4e65f05a1bda23c938b3  (working copy: a448f7fb51b67c05f04d051f0fd4f59c9e739a6a29cc4e65f05a1bda23c938b3)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  222e25953f9df9f76b463fb89b41252886964c2138e6f59348764c74a06a2ca2  (working copy: 222e25953f9df9f76b463fb89b41252886964c2138e6f59348764c74a06a2ca2)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+== by hand 2 (declared): commands run by hand in the session, outside executa.sh, while temps-3 and comprova-1 ran
+looked at the pilot or a series: no (only temps-3's own output: its w0 line, 4,504 heritable cells at 8950)
+their outputs were not kept as files; what they printed:
+  1. node --input-type=module -e: comu.mjs's new drawOrder, sorted, against eines/tria.mjs's pick, 4 seeds (1, 7, 20261211, 99) and 4 sizes (0, 1, 5, 30) of 200 items: the same in all 16 (prova4.mjs's section 5 now checks it)
+  2. node --check of the scripts edited (adquisicions.mjs, comprova-cens.mjs, mostra.mjs, valida4.mjs, analisi.mjs, prova4.mjs: one SyntaxError, a name declared twice, fixed) and bash -n llanca.sh; one import of valida4.mjs to list its exports
+  3. the Windows Update pause, read from the registry (until 2027-01-11): not the note's data
+meanwhile: mostra.mjs's --hours and its chains in the draw's order, valida4.mjs's validateSample with the order and the limit, analisi.mjs and llanca.sh with both limits, prova4.mjs's section 5, CENSUS_HOURS 38 and SAMPLE_HOURS 5 in comu.mjs, and README.md, the note's draft
+end of temps-3: 2026-12-10 04:37:33 +0100; exit code: 0
+== mostra-1
+command: node fase2/resultats/arrelament/pressupost/mostra.mjs 7014-continue-natural 9000 --k 3 --seed 7 --census fase2/resultats/arrelament/pressupost/previ/temps-3.census.jsonl.gz --out fase2/resultats/arrelament/pressupost/previ/mostra-1.sample.jsonl.gz --test
+start: 2026-12-10 04:38:07 +0100
+looked at the pilot or a series: yes: temps-3's census of the end of the 7014 window of entry 32 (already read; out of the draw), and its branch run again
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  83301dfdcec081bfb9962917b52b0382780912b03369323c15cef05081b1d44a  (working copy: 83301dfdcec081bfb9962917b52b0382780912b03369323c15cef05081b1d44a)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+== comprova-2
+command: node fase2/resultats/arrelament/pressupost/comprova-cens.mjs fase2/resultats/arrelament/pressupost/previ/temps-3.census.jsonl.gz --segment 8950
+start: 2026-12-10 04:38:22 +0100
+looked at the pilot or a series: yes: temps-3's record, of the end of the 7014 window of entry 32 (already read; out of the draw)
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  83301dfdcec081bfb9962917b52b0382780912b03369323c15cef05081b1d44a  (working copy: 83301dfdcec081bfb9962917b52b0382780912b03369323c15cef05081b1d44a)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+== descriu-1
+command: node fase2/resultats/arrelament/pressupost/descriu.mjs fase2/resultats/arrelament/pressupost/previ/temps-3.census.jsonl.gz
+start: 2026-12-10 04:39:32 +0100
+looked at the pilot or a series: yes: temps-3's record (the end of the 7014 window of entry 32, out of the draw)
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  08da44e0dcc043b6ab64322682daec8f3808aa83d96e2ea285a7d36fcab50207  (working copy: 08da44e0dcc043b6ab64322682daec8f3808aa83d96e2ea285a7d36fcab50207)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23  (working copy: 7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23)  fase2/resultats/arrelament/pressupost/descriu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of descriu-1: 2026-12-10 04:39:33 +0100; exit code: 0
+== descriu-2
+command: node fase2/resultats/arrelament/pressupost/descriu.mjs fase2/resultats/arrelament/pressupost/previ/temps-2.census.jsonl.gz
+start: 2026-12-10 04:39:40 +0100
+looked at the pilot or a series: yes: temps-2's record (the 7037 window of entry 32, out of the draw)
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  08da44e0dcc043b6ab64322682daec8f3808aa83d96e2ea285a7d36fcab50207  (working copy: 08da44e0dcc043b6ab64322682daec8f3808aa83d96e2ea285a7d36fcab50207)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23  (working copy: 7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23)  fase2/resultats/arrelament/pressupost/descriu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of descriu-2: 2026-12-10 04:39:41 +0100; exit code: 0
+end of mostra-1: 2026-12-10 04:45:27 +0100; exit code: 0
+== prova-3
+command: node fase2/resultats/arrelament/pressupost/prova4.mjs
+start: 2026-12-10 04:46:07 +0100
+looked at the pilot or a series: yes: the counter note's two records of entry 34 (already read), their pilot records' facts, and temps-3's census and mostra-1's sample (out of the draw)
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  08da44e0dcc043b6ab64322682daec8f3808aa83d96e2ea285a7d36fcab50207  (working copy: 08da44e0dcc043b6ab64322682daec8f3808aa83d96e2ea285a7d36fcab50207)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23  (working copy: 7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23)  fase2/resultats/arrelament/pressupost/descriu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of prova-3: 2026-12-10 04:46:27 +0100; exit code: 0
+end of comprova-1: 2026-12-10 04:49:20 +0100; exit code: 0
+end of comprova-2: 2026-12-10 05:28:20 +0100; exit code: 0
+== analisi-1
+command: node fase2/resultats/arrelament/pressupost/analisi.mjs --test fase2/resultats/arrelament/pressupost/previ/temps-3.census.jsonl.gz fase2/resultats/arrelament/pressupost/previ/mostra-1.sample.jsonl.gz fase2/resultats/arrelament/pressupost/previ/comprova-2.txt
+start: 2026-12-10 05:28:38 +0100
+looked at the pilot or a series: yes: temps-3's census, mostra-1's sample and comprova-2's output (the end of the 7014 window of entry 32, out of the draw), and the pilot records' facts
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  113bd8dfe3530a12d2888f0e4f9dfefb127f7999753a5f2ce51b4670fd5b00c3  (working copy: 113bd8dfe3530a12d2888f0e4f9dfefb127f7999753a5f2ce51b4670fd5b00c3)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23  (working copy: 7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23)  fase2/resultats/arrelament/pressupost/descriu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of analisi-1: 2026-12-10 05:28:40 +0100; exit code: 0
+== analisi-2
+command: node fase2/resultats/arrelament/pressupost/analisi.mjs --test fase2/resultats/arrelament/pressupost/previ/temps-3.census.jsonl.gz fase2/resultats/arrelament/pressupost/previ/mostra-1.sample.jsonl.gz fase2/resultats/arrelament/pressupost/previ/comprova-2.txt
+start: 2026-12-10 05:29:04 +0100
+looked at the pilot or a series: yes: temps-3's census, mostra-1's sample and comprova-2's output (the end of the 7014 window of entry 32, out of the draw), and the pilot records' facts
+commit: 7ef5437d; changed or untracked anywhere in the repository (but previ/): 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  202c0bc490465a0aaae1ca89b22b2e91429854d54a7e5965a2ec2fa25deb39b6  (working copy: 202c0bc490465a0aaae1ca89b22b2e91429854d54a7e5965a2ec2fa25deb39b6)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23  (working copy: 7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23)  fase2/resultats/arrelament/pressupost/descriu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+end of analisi-2: 2026-12-10 05:29:05 +0100; exit code: 0
+== final: the code as it enters the note's commit (2026-12-10 05:30:30 +0100)
+in the note's folder, not staged: 0; untracked: 0
+  f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017  (working copy: f6e7d27e2d79bf870e003a547f73167b64103433865093e9f2ac3675d2feb017)  eines/arrelament-analisi.mjs
+  5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e  (working copy: 5e2ca4ead84756171febf501e214d3aedc8ce5d3486438a7c452c9291ef5510e)  eines/arrelament.mjs
+  30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e  (working copy: 30317cdc8d2db951782301582ba055e37a34ff0780251d2d0a17584cc03c0b0e)  eines/b1-comu.mjs
+  f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e  (working copy: f453ae468bb7741cffb42a65f42bfdefd2f4e114124455dd31a3bb284b1bf81e)  eines/llindars-maduracio.mjs
+  3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66  (working copy: 3fe842d6b69486551514664427efd140b14d409206686ec1755f16ff99b09f66)  eines/pilot.mjs
+  d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955  (working copy: d223e9d46f2f999f0d283ded912f35a750aec5e2ad2ec9eb83b79fc901051955)  eines/sembra.mjs
+  366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a  (working copy: 366ab925aeb49c07f44b8d6e6b083065a26bf11fda1e38f4491fd1cdf390241a)  eines/tria.mjs
+  dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e  (working copy: dc1a52d249488d8851e2f5d1993da17572d7bdf07cb9b4cf0ae8b551d3f7d26e)  fase1/bff.js
+  40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1  (working copy: 40d3278918b5ccab632890ca3ce4e3a300b0a47f5bfe29dd5066e036831cafd1)  fase1/soup.js
+  b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4  (working copy: b4b05e870ea7a41003f232583de17cf732fd67ff9c056d2154093eb840ea16d4)  fase2/b2-serie.mjs
+  3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179  (working copy: 3b8be23e5cdeb08ef3fe86166e174595889e834aa7b1d0320a0c165de5e06179)  fase2/census.js
+  1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e  (working copy: 1ded7336740b3e5f7cf8bd9a59cb31818f0d0fa830a26150a79bd37246bff19e)  fase2/families.js
+  bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed  (working copy: bc97fe79b8f8b3eb37ff89a17a10d291ae557b7a5071fabeef48fce1779519ed)  fase2/inert.js
+  17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe  (working copy: 17e40cd346809548d1a365133daaca831b4978e5b969349d591f64172b9a8fbe)  fase2/llinatge.js
+  1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd  (working copy: 1006d04fc33180f0e0a2a5ba4e9f9a7842ca5c0ba3f6baec272aaf644de467dd)  fase2/maduracio-serie.mjs
+  9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b  (working copy: 9238a0ae6e22669d813e6a43667bbb70452b9ad0bc98f604c083691bbda5b81b)  fase2/replication.js
+  97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5  (working copy: 97658e3e235dcd0e1c418ca8e7e2a8b47d57f0f490d1c8570d9caf85a4895de5)  fase2/resultats/arrelament/comptador/cadena5.mjs
+  b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d  (working copy: b4f3e53fbd38100697630b9656dc4cad375e9593bd0f9980cde145711f09e59d)  fase2/resultats/arrelament/comptador/comu.mjs
+  b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7  (working copy: b2b677e1310a63f12119d9059dd5955222ab29bd588f80947094d3184902bac7)  fase2/resultats/arrelament/comptador/valida3.mjs
+  5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c  (working copy: 5eaf324d89c1914d3056f9880102bd6d15cccf217555182269bf002c86813b0c)  fase2/resultats/arrelament/esdeveniments/cadena.mjs
+  f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550  (working copy: f0cf01fdb4494024168ce4a39a9910f4ce158a64b6738118d0ef1ec593e2f550)  fase2/resultats/arrelament/esdeveniments/mon.mjs
+  9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d  (working copy: 9d08d1cd3a17dd7b1c49890c58cadfa025b4203bff829bc83b22d0c07f0c750d)  fase2/resultats/arrelament/herencia/cadena3.mjs
+  45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40  (working copy: 45f9038245a30cd7a0d6b4f2d3dfc55ba36862e51d59f576ec240bf79ad42f40)  fase2/resultats/arrelament/herencia/comu.mjs
+  7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e  (working copy: 7624ddaca39625ac35834ed20effea7ca9bd42891e97e54bac7bab453c6a7d4e)  fase2/resultats/arrelament/pressupost/adquisicions.mjs
+  202c0bc490465a0aaae1ca89b22b2e91429854d54a7e5965a2ec2fa25deb39b6  (working copy: 202c0bc490465a0aaae1ca89b22b2e91429854d54a7e5965a2ec2fa25deb39b6)  fase2/resultats/arrelament/pressupost/analisi.mjs
+  b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022  (working copy: b3fffe97439f2276eff78a0a7a0f6eb6a77c90516bdcc0088d993c6cdcc09022)  fase2/resultats/arrelament/pressupost/censa.mjs
+  e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29  (working copy: e406acf9d12e64706b95a8aec710464f9ed23327ce74a58fe5fe1a7e07f41c29)  fase2/resultats/arrelament/pressupost/comprova-cens.mjs
+  b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097  (working copy: b91d07956946b117646fa3b1b575d4491ba6b41decc39a6408eba0ead77ab097)  fase2/resultats/arrelament/pressupost/comu.mjs
+  7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23  (working copy: 7db856bf2077197589bd2b34f866ee25d2cdae38f21439947b80981a354d4d23)  fase2/resultats/arrelament/pressupost/descriu.mjs
+  624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923  (working copy: 624967cf6c9b85e02db825b53d8a424cbfc2507c8bd907adf2f9f119c1d5b923)  fase2/resultats/arrelament/pressupost/mostra.mjs
+  76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054  (working copy: 76cfdfe364177db551be8d9c08719ed90585f6de1b925f363da4633a6a636054)  fase2/resultats/arrelament/pressupost/previ/finestres.mjs
+  82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88  (working copy: 82b066bc7aeb4edbaef4c3c24d16983adba515f247f7986ae2c474e744c7ed88)  fase2/resultats/arrelament/pressupost/previ/moduls.mjs
+  758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630  (working copy: 758c3b7bcaeaf0bc8a476c1c6075efc12fbfc5acd0d2395ed33c054ff8806630)  fase2/resultats/arrelament/pressupost/prova4.mjs
+  a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f  (working copy: a0b216240f5f81626570470be5e49f7dc4cda33d2b4b34b9035b7ad1fa44e24f)  fase2/resultats/arrelament/pressupost/valida4.mjs
+  bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0  (working copy: bcc0def304342f2b6eee63fc6f195f242f0c6c7f37accfdc0b3b5662c031f5f0)  fase2/resultats/arrelament/registre-copies/dades.mjs
+  e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0  (working copy: e8ad4c3b6a876ac83090e608177fd416b75c6c701a5d26d79eeb8e51a81395a0)  fase2/resultats/arrelament/registre-copies/traca.mjs
+  ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44  (working copy: ea66e7da4da3fc7b05b2bb6acb2bc39f3bb14a66e10c61c60dea0a8e89da6f44)  fase2/resultats/arrelament/regla-corregida/mon2.mjs
+  c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774  (working copy: c95382f421f31a4891500758c0c18c8b50c2f27efc7ca8810dd8179295f31774)  fase2/resultats/arrelament/tancament/cadena4.mjs
+  2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035  (working copy: 2cda6aebf477cb01459b6bef8a29b357bba71cda9b4532d374fe527e1bfac035)  fase2/world.js
+  9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b  (working copy: 9dcec85e36be4e37f9a7f94a2f085c8b156f8f3cabb15302a24d6f8d14a8a30b)  fase2/resultats/arrelament/pressupost/llanca.sh
+  d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3  (working copy: d7c0449baa9103ccf284e5aa3af931e030af88bce353c00c334ecdc058e1f7e3)  fase2/resultats/arrelament/pressupost/previ/executa.sh
+changed since the last run (as git keeps it):
+  (end of the list)
