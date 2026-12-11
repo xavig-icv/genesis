@@ -1,0 +1,11 @@
+The budget: the check of a census record (exploratory). The code: 1898b868, v16.15.1. The record: 7018-shuffle-all-natural-15250.census.jsonl.gz.
+
+1. The record: 7018-shuffle-all-natural, the window (14000, 15250]; 1250 epochs, 14217 acquisitions and losses, 26 status lines
+   the lines agree with each other
+
+2. Every event made again by the census's test (a fresh cache): 14217 of 14217 as the record says
+
+3. The completeness on whole segments (S, S + 50]: 15200 (drawn with the seed 20261212 from 25)
+   (15200, 15250]: 6390 events (3807 acquisitions, 2583 losses), the record's 6390: the same, one by one; the cells changed at each phase and the changes of heritable cells, the same at every epoch; the status at the end, the same (1333515 census tests so far)
+
+valid

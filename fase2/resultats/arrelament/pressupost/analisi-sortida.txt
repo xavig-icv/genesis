@@ -1,0 +1,53 @@
+The budget: the census of every acquisition of three windows, and the chains of a sample of each (exploratory). The code: 5a1df2eb, v16.15.1. The records' commit: 1898b868.
+
+1. The sources
+   the list: its SHA-256 is the note's; tria.json: the closing note's, the window rule 15 of 16
+   the windows drawn (eines/tria.mjs, the seed 20261210, one per soup, entry 32's two left out): continue 7016-continue-natural:13250 (of 16); shuffle-all 7018-shuffle-all-natural:15250 (of 12); reinit 7027-reinit-natural:8750 (of 8)
+   the census records: of the computation's commit, with their end lines, none stopped by the note's limit; the sample records: of the computation's commit, with their end lines; the three census checks: valid
+
+2. The census of each window (every cell, both phases of every epoch)
+   continue, 7016-continue-natural:13250: the window (12000, 13250], 1250 epochs counted; heritable at its start 0 cells of 131,072
+      acquisitions 260 (0 at the mutations, 260 at the interactions); losses 210; changes of a heritable cell 96
+      acquisitions per 50 epochs: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 258
+      the status made again from the start and the events, phase by phase: every status line the same, cell by cell (25)
+      acquisitions 260: at the mutations 0; at the interactions 260, the partner heritable just before 257, not 3 (the partner's status, not a genealogy)
+      lost at the next phase 1, within 50 epochs 209, later 0; still heritable at the end 50; a lifetime's median, of the ones lost, 6 phases
+      cost: 291 s at the start, 70,050 s in the window (per epoch: median 55.9 s, max 65.8 s); 31,598,777 census tests (70,092 s of them); memory 408 MB; the record 0.1 MB
+   shuffle-all, 7018-shuffle-all-natural:15250: the window (14000, 15250], 1250 epochs counted; heritable at its start 0 cells of 131,072
+      acquisitions 8,662 (34 at the mutations, 8,628 at the interactions); losses 5,555; changes of a heritable cell 59,909
+      acquisitions per 50 epochs: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 29 165 861 1350 2450 3807
+      the status made again from the start and the events, phase by phase: every status line the same, cell by cell (25)
+      acquisitions 8662: at the mutations 34; at the interactions 8628, the partner heritable just before 7715, not 913 (the partner's status, not a genealogy)
+      lost at the next phase 27, within 50 epochs 5069, later 459; still heritable at the end 3107; a lifetime's median, of the ones lost, 18 phases
+      cost: 293 s at the start, 73,731 s in the window (per epoch: median 59.0 s, max 72.1 s); 33,319,694 census tests (73,771 s of them); memory 434 MB; the record 1.1 MB
+   reinit, 7027-reinit-natural:8750: the window (8000, 8750], 750 epochs counted; heritable at its start 0 cells of 131,072
+      acquisitions 353 (0 at the mutations, 353 at the interactions); losses 334; changes of a heritable cell 75
+      acquisitions per 50 epochs: 0 0 0 1 0 0 0 0 0 0 0 0 0 122 230
+      the status made again from the start and the events, phase by phase: every status line the same, cell by cell (15)
+      acquisitions 353: at the mutations 0; at the interactions 353, the partner heritable just before 351, not 2 (the partner's status, not a genealogy)
+      lost at the next phase 0, within 50 epochs 334, later 0; still heritable at the end 19; a lifetime's median, of the ones lost, 6 phases
+      cost: 298 s at the start, 38,424 s in the window (per epoch: median 50.0 s, max 77.3 s); 17,090,062 census tests (38,596 s of them); memory 405 MB; the record 0.1 MB
+
+3. The sample of each window, by valida4.mjs (validateSample)
+   continue, 7016-continue-natural:13250: valid, 30 chains of 260 acquisitions
+      a chain's cost: mean 96.0 s, median 29.8 s, 90th percentile 290.1 s, max 322.3 s; hops: median 19, max 25
+      the world again 1,623 s; 315 segments run again; memory at the end 819 MB; the record 40 KB (1.3 KB a chain)
+      how they end (descriptive, 30 chains, not the window's classes): birth 30
+   shuffle-all, 7018-shuffle-all-natural:15250: valid, 20 chains of 8,662 acquisitions (STOPPED by the note's limit, 5 h, after 20 of the 30 drawn: a random part of them, the draw's order)
+      a chain's cost: mean 829.8 s, median 869.3 s, 90th percentile 1,330.8 s, max 1,581.4 s; hops: median 53, max 79
+      the world again 1,999 s; 2,261 segments run again; memory at the end 828 MB; the record 150 KB (7.5 KB a chain)
+      how they end (descriptive, 20 chains, not the window's classes): birth 7, birth, through 2 recombined hops 9, birth, through 6 recombined hops 1, birth, through 4 recombined hops 1, birth, through 1 recombined hop 1, birth, through 5 recombined hops 1
+   reinit, 7027-reinit-natural:8750: valid, 30 chains of 353 acquisitions
+      a chain's cost: mean 16.2 s, median 0.6 s, 90th percentile 65.8 s, max 201.6 s; hops: median 16, max 26
+      the world again 1,396 s; 56 segments run again; memory at the end 518 MB; the record 35 KB (1.2 KB a chain)
+      how they end (descriptive, 30 chains, not the window's classes): birth 30
+
+4. The budget of the record of every acquisition, per window (the limit: 48 hours of one process)
+   continue, 7016-continue-natural:13250: the census 19.8 h; from 30 chains, the chains of all 260 acquisitions 6.9 h at the mean [4.5; 9.6], 21.0 h at the 90th percentile; in all 26.7 h: inside the limit
+      the records: the census 0.1 MB; the chains of all, at the sample's size per chain, 0 MB
+   shuffle-all, 7018-shuffle-all-natural:15250: the census 20.9 h; from 20 chains (the sample stopped by its limit, of 30), the chains of all 8,662 acquisitions 1,996.5 h at the mean [1,628.6; 2,357.9], 3,202.1 h at the 90th percentile; in all 2,017.4 h: over the limit; the chains that fit after the census, at the mean: 117 (1.4 %)
+      the records: the census 1.1 MB; the chains of all, at the sample's size per chain, 64 MB
+   reinit, 7027-reinit-natural:8750: the census 11.0 h; from 30 chains, the chains of all 353 acquisitions 1.6 h at the mean [0.4; 3.1], 6.5 h at the 90th percentile; in all 12.6 h: inside the limit
+      the records: the census 0.1 MB; the chains of all, at the sample's size per chain, 0 MB
+
+The reading is the note's (README.md, "What would change my mind"), by the rules fixed before.
