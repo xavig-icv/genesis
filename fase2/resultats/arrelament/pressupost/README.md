@@ -1,8 +1,8 @@
 # The budget: the census of every acquisition in three windows, and what their chains cost (exploratory)
 
-*The note, written before computing (the exploration lane: `docs/disseny.md`); the run, what came out and the reading will be added after
-it (from "How the run went" on). Everything run for it before it went into git is in `previ/`, with the SHA-256 of the code as git keeps it,
-the modules imported or re-exported from other folders included.*
+*The note, written before computing (the exploration lane: `docs/disseny.md`); the run, what came out and the reading were added after
+it (from "How the run went" on). Everything run for it before it went into git, and after it outside the planned steps, is in `previ/`,
+with the SHA-256 of the code as git keeps it, the modules imported or re-exported from other folders included.*
 
 ## Where it comes from
 
@@ -206,3 +206,117 @@ a confirmatory series (both auditors at audits 48 to 51). Auditor 2's control wi
 (comprova-2), a sample (mostra-1), the validator on it (prova-3) and the analysis (analisi-2). **Before the note,** also: the 31 start
 captures of the list that the working copy did not have, copied from the pilot's copy and checked against the list's SHA-256 (33 of 33);
 and `node --check` of every script.
+
+## How the run went
+
+- **The run:** launched from the app on 10 December 2026 at 05:31:07 (`llanca.sh 1898b868…`, at low priority) and finished on
+  11 December at 07:35:34, 26 h 4 min: every step with exit code 0, every error stream empty, no restart (`llanca.log`, `consola/`,
+  `comprova/`).
+- **The checks** (`prova4.mjs`): every check passes, 69 of 69 (`prova-sortida.txt`).
+- **The windows drawn** (the seed 20261210): `7016-continue-natural:13250` (of 16), `7018-shuffle-all-natural:15250` (of 12) and
+  `7027-reinit-natural:8750` (of 8).
+- **The three censuses,** at once from 05:31:27: 7027's ended on 10 December at 16:31 (11.0 h), 7016's on 11 December at 01:19
+  (19.8 h) and 7018's at 02:25 (20.9 h). None was stopped by the 38-hour limit.
+- **The census checks and the samples,** at once from 02:25:33. The three checks: valid. 7027's sample, 30 chains, ended at 02:57, and
+  7016's, 30, at 03:40. **7018's was stopped by its 5-hour limit after 20 of its 30 chains** (the 20th started at 07:21 and ran to its end
+  at 07:35); it is read with those 20, as the note fixed.
+- **Into git before anything was read from them** (`5a1df2eb`); then the analysis (07:37 to 07:38, exit code 0, stderr empty) as it came
+  out: `analisi-sortida.txt` (`18008ef0`, SHA-256 `0eed5681…6206`). It names the code `5a1df2eb`: the commit of the outputs, with no code
+  changed since the note's.
+- **One seed for three draws** (found after the analysis, while writing this; declared, with `previ/sorteig-1` and the hand runs of
+  `previ/registre.txt`). The note drew the three soups' windows with one seed and the three windows' check segments with one seed.
+  `pick` draws one item at its seed's first number times the list's length, so each kind of draw fell at the same place of its three
+  lists. The seed 20261210's first number is 0.057: **each soup's window is the first of its list.** The seed 20261212's is 0.969: **each
+  window's check segment is its last 50 epochs.** Each draw alone is uniform and was blind; the three are not independent of each other.
+  The checks' segments hold 467 of 7016's 470 events, 6,390 of 7018's 14,217 and 461 of 7027's 687; before them, the censuses were
+  checked by their lines' agreement, every event made again with a fresh cache, and the status made again from the events, not by a
+  segment made again with the chains' world. The samples' draws (one seed, 30 of each window's own acquisitions) are each a uniform draw
+  of their window, which is what the budget uses. A later note draws each list with its own seed.
+
+## What came out
+
+**The censuses** (every cell, both phases of every epoch; the analysis's §2):
+
+| | 7016 (continue) | 7018 (shuffle-all) | 7027 (reinit) |
+|---|---|---|---|
+| the window | (12,000, 13,250] | (14,000, 15,250] | (8,000, 8,750] |
+| heritable at its start (of 131,072) | 0 | 0 | 0 |
+| acquisitions (at the mutations) | 260 (0) | 8,662 (34) | 353 (0) |
+| in the window's last 50 epochs | 258 | 3,807 | 230 |
+| at an interaction, the partner heritable just before | 257 of 260 | 7,715 of 8,628 | 351 of 353 |
+| losses; changes of a heritable cell | 210; 96 | 5,555; 59,909 | 334; 75 |
+| lost at the next phase; within 50 epochs; later; still heritable at the end | 1; 209; 0; 50 | 27; 5,069; 459; 3,107 | 0; 334; 0; 19 |
+| the census: hours; seconds an epoch (median) | 19.8; 55.9 | 20.9; 59.0 | 11.0; 50.0 |
+| the census tests; memory; the record | 31.6 million; 408 MB; 0.1 MB | 33.3 million; 434 MB; 1.1 MB | 17.1 million; 405 MB; 0.1 MB |
+
+- **In none of the three windows was any cell of the world heritable at its start** (by the census's test, every cell: the pilot's inert
+  census, a sample of 4,096, said none either). The acquisitions come at the end: 7016's and 7027's almost all in their last 50 to 100
+  epochs; 7018's grow over its last 300 (29, 165, 861, 1,350, 2,450 and 3,807 per 50 epochs).
+- **The census's cost is the same in an empty window and in a full one** (50 to 59 s an epoch), as temps-1 to temps-3 had shown: it is the
+  cells that change, heritable or not. A 1,250-epoch window's census takes some 20 hours of one process.
+- **Every census is complete where it was checked:** the three checks valid (every event made again, 470, 14,217 and 687; the last 50
+  epochs made again with `mon2.mjs`, the same events one by one), and each record's status made again from its events, every status line
+  the same, cell by cell (25, 25 and 15).
+- The partner's status is the census's test, not a genealogy.
+
+**The samples** (by `validateSample`, all three valid; the analysis's §3):
+
+| | 7016 | 7018 | 7027 |
+|---|---|---|---|
+| chains | 30 of 260 | 20 of 8,662 (stopped by the limit) | 30 of 353 |
+| a chain's seconds: mean; median; 90th percentile; max | 96.0; 29.8; 290.1; 322.3 | 829.8; 869.3; 1,330.8; 1,581.4 | 16.2; 0.6; 65.8; 201.6 |
+| hops: median; max | 19; 25 | 53; 79 | 16; 26 |
+| segments run again; the world again | 315; 1,623 s | 2,261; 1,999 s | 56; 1,396 s |
+| memory at the end; the record | 819 MB; 40 KB | 828 MB; 150 KB | 518 MB; 35 KB |
+
+- **A chain's seconds follow the segments it runs again** (about 9, 7 and 9 s a segment), and the segments the hops: in 7018, where
+  heredity has spread through thousands of cells, a chain has some 50 hops and takes some 14 minutes.
+- **How they end** (a description of 80 chains drawn for their cost, not the windows' classes, and not a count of births: several chains
+  can end at the same one): every chain ends at a birth in its window, 13 of 7018's 20 through recombined hops (1 to 6). With no cell
+  heritable at a window's start, no chain could end "older than the window"; none ended at an earlier lineage.
+
+**The budget** (the analysis's §4; 48 hours of one process):
+
+| | the census | the chains of every acquisition: at the mean [90 %]; at the 90th percentile | in all, at the mean |
+|---|---|---|---|
+| 7016 | 19.8 h | 6.9 h [4.5; 9.6]; 21.0 h | 26.7 h (40.8 h at the 90th percentile) |
+| 7018 | 20.9 h | 1,996.5 h [1,628.6; 2,357.9]; 3,202.1 h | 2,017.4 h: 117 chains fit after the census (1.4 %) |
+| 7027 | 11.0 h | 1.6 h [0.4; 3.1]; 6.5 h | 12.6 h (17.5 h at the 90th percentile) |
+
+The records of every acquisition would be small: the census's 0.1 to 1.1 MB, and all the chains' some 64 MB for 7018 at the sample's size
+per chain.
+
+## The reading (by the rules fixed before)
+
+- **The validator:** every check passes (69 of 69): `valida4.mjs` finds the counter note's two real records valid and rejects each impossible
+  variant for its own reason (AU2-264, AU2-265, X-156's counts), where `valida3.mjs` accepted the AU2-264 and AU2-265 ones.
+- **The census checks:** none finds a difference, and the status made again from every record's events is its status lines: the budget is
+  read. No census was stopped by its limit.
+- **7016 (continue): "the record of every acquisition of this window fits in the lane's two days"** (26.7 h at the mean, 40.8 h at the
+  90th percentile); **but "a chain's cost is uneven: the budget at the mean is uncertain"** (its 90th percentile, 290.1 s, is 9.7 times its
+  median).
+- **7027 (reinit): "the record of every acquisition of this window fits in the lane's two days"** (12.6 h; 17.5 h at the 90th
+  percentile), **and "a chain's cost is uneven: the budget at the mean is uncertain"** (65.8 s against a median of 0.6 s).
+- **7018 (shuffle-all): "it does not fit: 117 chains would, after the census"** (1.4 % of its 8,662 acquisitions): the chains alone at
+  the mean are some 2,000 hours, about forty times the limit, and the interval's lower end, 1,629 hours. Its cost is not uneven by the rule
+  (the 90th percentile, 1.5 times the median). Its sample was stopped by its limit: the budget is from its 20 chains, a random part of the
+  30 drawn.
+- **Three windows:** the budget is of these three, each the first of its soup's list (one seed); it says nothing of the rest of each
+  soup's windows.
+
+In plain words: where a window's heredity is a few hundred acquisitions at its end, the census and every chain fit in two days of one
+process; where heredity spreads through thousands of cells, the census still fits (some 21 hours) but the chains do not, by some forty
+times. The record of every acquisition of such a window needs a sample of its acquisitions, a cheaper chain or more machine first; which
+of them, the note does not decide.
+
+## What next (the owner chooses)
+
+- **The record of every acquisition of 7016's and 7027's windows** fits (the censuses are in git; their chains, some 7 and 2 hours at the
+  mean, with the uncertainty the rule says). But the instrument is not ready for a confirmatory series (audits 48 to 51), auditor 2's
+  control with a known answer at 12 to 16 bytes for the window rule is still missing, and in these two windows heredity had only begun
+  to spread at their census (260 and 353 acquisitions, almost all in the last 50 to 100 epochs).
+- **For a full window like 7018's,** before any record of every acquisition: a record of a random sample of its acquisitions (117 chains
+  fit after the census, at the mean), or a cheaper chain (its seconds follow the segments it runs again), or more machine.
+- **Auditor 2's control** at 12 to 16 bytes, which this note did not include.
+- **Any later note draws each list with its own seed.**
+- First, the audit of this note, in one round (the exploration lane).
