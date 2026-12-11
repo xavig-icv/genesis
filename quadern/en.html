@@ -47,6 +47,7 @@
     <a href="#entry-32">Entry 32</a>
     <a href="#entry-33">Entry 33</a>
     <a href="#entry-34">Entry 34</a>
+    <a href="#entry-35">Entry 35</a>
   </nav>
 
   <div class="pending" id="translation">
@@ -3258,6 +3259,62 @@
     <div class="pending">
       <p><strong>Correction from audit 51 (8 December 2026).</strong> Both auditors reproduce the note (auditor 1 has also made entry 32's two windows again from their start captures, and got git's records but for the code's commit, the seconds and the memory) and close what audit 50 asked: the counter (AUD-253 = AU2-259), the earlier lineage end's fields (AU2-260) and the checks under every rule (AUD-254); neither asks for anything to be computed again or planted, and no record is made again. The outputs do not change; the text above is the corrected one. It said “these two windows give its cost”: 11 chosen chains are a first idea of a chain's cost, not the budget, which the next note measures with a count of the acquisitions before any chain. Also: the 6 new ends are all at a cover of 15, the rule's minimum, and with the rule of 16 none would stop there: the rule decides where 6 of the 11 chains end, though no class changes. A byte that moves within the cell and then leaves it (it comes from the partner or is made anew) counts in <code>moved</code>. The cover of A and B is 0 by construction (it counts only inside a whole window already in the state). Two checks are still missing from the validator, and both auditors ask for them before it validates any new record: a walk's end can declare more positions held than the holder gave (AU2-264), and the start line's <code>tria</code> field is not checked (AU2-265). The two records here meet both.</p>
     </div>
+  </article>
+
+
+  <article id="entry-35">
+    <header>
+      <p class="date">Entry 35 · 11 December 2026 · exploratory</p>
+      <h1>The soup before life, part eighteen: the budget of the record of every acquisition</h1>
+      <p class="lede">Before following every acquisition of heredity in a window, this note fixes first what is counted and what it costs. It adds to the validator the two checks both auditors asked for at audit 51; counts every acquisition of heredity in three windows of the pilot's part B, drawn blind (one per soup), at every cell and both phases of every epoch; checks each count by other means; and times the chains of a random sample of each window's acquisitions. Every check passes. In none of the three windows was any cell heritable at its start, and the acquisitions come at the end (260, 8,662 and 353). A window's census takes 11 to 21 hours. The chains of every acquisition fit in two days of one process in two of the windows, with an uneven cost, and not in the third, where heredity spreads through thousands of cells: there, 117 chains would. It is exploratory.</p>
+    </header>
+
+    <h2>Where it comes from</h2>
+    <p>At audit 51 (8 and 9 December 2026) both auditors reproduced the counter note (<a href="#entry-34">entry 34</a>) and found two checks missing from its validator: a walk's end could declare more positions held than its holder gave (AU2-264), and the start line's <code>tria</code> field was not checked (AU2-265); auditor 2 also asked for a test of a count that is negative or not an integer (X-156). Both auditors' next step was the same: before the record of every acquisition of a window, a note that fixes first what is counted and for what (the universe of the acquisitions, a window chosen blind, a count of the acquisitions before any chain, the sampling, the limits). On 10 December 2026 the owner chose it. The note (<code>fase2/resultats/arrelament/pressupost/</code>) was written before computing; everything run for it outside the planned steps is in <code>previ/</code>, with the SHA-256 of the code as git keeps it. Nothing is planted and the simulator is not touched.</p>
+
+    <h2>What is done</h2>
+    <ul>
+      <li><strong>The validator</strong> (<code>valida4.mjs</code>): the positions held at a walk's end must be among the bytes its holder gave; the start line's <code>tria</code> is checked; and a test tries the negative and fractional counts. A new check, <code>validateSample</code>, makes a sample's draw and its order again from the seed.</li>
+      <li><strong>The census:</strong> an acquisition is a cell not heritable before a phase and heritable after it, by the inert census's test, which depends on a cell's 64 bytes alone. So the census is exact: every cell is tested at the window's start, and then every cell whose bytes changed at a phase. Every cell, both phases of every epoch, the acquisitions that last a single phase included.</li>
+      <li><strong>Three windows, drawn blind:</strong> one per soup among the census windows of entry 31's list, but entry 32's two, with a seed fixed before.</li>
+      <li><strong>Each census, checked by other means:</strong> every event made again with a fresh cache; one 50-epoch segment drawn in each window, made again with the chains' world; and the status of every cell made again from the events, which must be every status line the census saved.</li>
+      <li><strong>The chains' cost:</strong> 30 of each window's acquisitions drawn at random after its census, each chain made with entry 34's instrument as it is.</li>
+      <li><strong>The limits, fixed before:</strong> 38 hours for each census and 5 for each sample; the budget against 48 hours of one process, at the mean (with a bootstrap interval) and at the 90th percentile.</li>
+    </ul>
+
+    <h2>How it went</h2>
+    <p>The run went from 05:31 on 10 December 2026 to 07:35 on 11 December 2026, 26 hours, every step with exit code 0. The three censuses took 11.0, 19.8 and 20.9 hours, none stopped by its limit. 7018's sample was stopped by its limit after 20 of its 30 chains, and is read with them, as fixed. The outputs went into git before anything was read, and then the analysis, as it came out. Found after it, and declared: the note drew the three windows with one seed, and the three check segments with another, and its draw takes one item at the seed's first number times the list's length. So each soup's window is the first of its list, and each check segment is its window's last 50 epochs. Each draw alone is uniform and blind; the three are not independent of each other.</p>
+
+    <h2>What came out</h2>
+    <ul>
+      <li><strong>The checks:</strong> every check passes (69 of 69); the three census checks are valid, and each record's status made again from its events is every status line, cell by cell.</li>
+      <li><strong>The windows:</strong> 7016 (continue), 7018 (shuffle-all) and 7027 (reinit). <strong>In none was any cell of the world heritable at its start</strong> (0 of 131,072).</li>
+      <li><strong>The acquisitions:</strong> 260, 8,662 and 353, at the end of each window: 258 of 7016's in its last 50 epochs, 352 of 7027's in its last 100, and 7018's growing over its last 300. Almost all at an interaction whose partner was heritable just before (the partner's status, not a genealogy), and most lost within 50 epochs; 50, 3,107 and 19 still heritable at the window's end.</li>
+      <li><strong>The census's cost</strong> is the same in an empty window and in a full one, 50 to 59 seconds an epoch: it is the cells that change. A window of 1,250 epochs takes some 20 hours. The records are small (0.1 to 1.1 MB).</li>
+      <li><strong>A chain's cost</strong> follows the segments of the world it runs again: a mean of 96, 830 and 16 seconds, with medians of 30, 869 and 0.6 seconds and of 19, 53 and 16 hops. All 80 chains end at a birth in their window: a description of chains drawn for their cost, not a count of births.</li>
+      <li><strong>The budget:</strong> 7016, the census and every chain, 26.7 hours at the mean (40.8 at the 90th percentile); 7027, 12.6 hours (17.5); 7018, some 2,017 hours, about forty times the limit: 117 chains fit after the census, 1.4 % of its acquisitions.</li>
+    </ul>
+
+    <h2>What we take from it</h2>
+    <ul>
+      <li><strong>By the fixed rules:</strong> for 7016 and 7027, “the record of every acquisition of this window fits in the lane's two days”, but “a chain's cost is uneven: the budget at the mean is uncertain” (the 90th percentile is 9.7 and 110 times the median). For 7018, “it does not fit: 117 chains would, after the census”.</li>
+      <li><strong>In plain words:</strong> where a window's heredity is a few hundred acquisitions at its end, the census and every chain fit in two days of one process; where heredity spreads through thousands of cells, the census still fits, but the chains do not, by some forty times. The record of every acquisition of such a window needs a sample of its acquisitions, a cheaper chain or more machine first.</li>
+      <li><strong>The validator</strong> has the two checks of audit 51 (AU2-264, AU2-265) and the test of X-156.</li>
+    </ul>
+
+    <h2>The limits</h2>
+    <ul>
+      <li><strong>Three windows,</strong> each the first of its soup's list: the budget is of these three, not of the soups.</li>
+      <li><strong>A budget, not a result about the soups:</strong> what it costs to follow every acquisition, not where maturation acts (AUD-184 = AU2-151). An acquisition is any cell that becomes heritable, a copy into a partner included: not a birth of a replicator from nothing, and not an appearance.</li>
+      <li><strong>The check segments</strong> are each window's last 50 epochs: they hold 467 of 7016's 470 events, 461 of 7027's 687 and 6,390 of 7018's 14,217.</li>
+      <li><strong>Exploratory.</strong> The instrument is entry 34's, not ready for a confirmatory series, and auditor 2's control with a known answer at 12 to 16 bytes for the window rule is still missing.</li>
+    </ul>
+
+    <h2>What comes next</h2>
+    <ul>
+      <li><strong>Audit 52,</strong> in one round, as the exploration lane says.</li>
+      <li><strong>Then, the owner chooses:</strong> the record of every acquisition of 7016's and 7027's windows (it fits); for a full window like 7018's, a record of a sample of its acquisitions or a cheaper chain first; auditor 2's control at 12 to 16 bytes. We propose to audit 52 that any later note draw each list with its own seed.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>

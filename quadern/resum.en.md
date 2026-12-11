@@ -1100,3 +1100,25 @@ captures) and close the counter, the earlier lineage end's fields and the checks
 chains end, though no class changes. The cover of A and B is 0 by construction. The two windows give a first idea of a chain's cost, not the
 budget: 11 chosen chains are not a sample. Before the validator validates any new record it gets two checks: a walk's end cannot hold more
 positions than the holder gave (AU2-264), and the start line's `tria` field is checked (AU2-265). The two records here meet both.
+The owner chose the budget note (done: [entry 35](#entry-35)).
+
+<a id="entry-35"></a>
+## Entry 35 · 11 December 2026 · The soup before life, part eighteen: the budget of the record of every acquisition (exploratory)
+
+Before following every acquisition of heredity in a window, a note that fixes first what is counted and what it costs. The validator gets
+audit 51's two checks (AU2-264, AU2-265) and a test of negative and fractional counts (X-156); every check passes, 69 of 69. An acquisition
+is a cell not heritable before a phase and heritable after it, by the inert census's test, which depends on a cell's 64 bytes alone, so the
+census is exact: every cell at the window's start, then every cell whose bytes changed at a phase. Three windows of the pilot's part B,
+drawn blind, one per soup (7016, continue; 7018, shuffle-all; 7027, reinit), each census checked by other means (every event made again,
+one 50-epoch segment made again with the chains' world, the status made again from the events): all valid. In none of the three windows
+was any cell of the world heritable at its start (0 of 131,072); the acquisitions come at the end: 260, 8,662 and 353, almost all at an
+interaction whose partner was heritable just before (its status, not a genealogy), most lost within 50 epochs. A window's census takes 11
+to 21 hours, 50 to 59 seconds an epoch, empty or full. The chains of a random sample of each window's acquisitions (30, 20 stopped by the
+5-hour limit, and 30): a mean of 96, 830 and 16 seconds, following the segments of the world each runs again; all 80 end at a birth in
+their window (a description, not a count of births). By the rules fixed before: for 7016 and 7027, "the record of every acquisition of
+this window fits in the lane's two days" (26.7 and 12.6 hours at the mean), but "a chain's cost is uneven: the budget at the mean is
+uncertain"; for 7018, where heredity spreads through thousands of cells, "it does not fit: 117 chains would, after the census" (1.4 %),
+the chains alone some forty times the limit. Found after the analysis and declared: the windows were drawn with one seed, and so were the
+check segments, so each soup's window is the first of its list and each check segment its window's last 50 epochs. A budget of three
+windows, not a result about the soups; exploratory, the instrument not ready for a confirmatory series, and auditor 2's control at 12 to
+16 bytes still missing. Next, audit 52; then the owner chooses.

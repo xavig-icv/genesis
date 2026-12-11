@@ -581,6 +581,25 @@ validades amb el seu validador:
 
 Vegeu l'[entrada 34](quadern/index.html#entrada-34) (en anglès, [quadern/en.html](quadern/en.html#entry-34)).
 
+### El pressupost del registre de totes les adquisicions (exploratori)
+
+Abans de seguir totes les adquisicions de l'herència d'una finestra, una nota que fixa primer què es compta i quant costa:
+- **El validador** té les dues comprovacions de l'auditoria 51: el final d'una caminada no pot guardar més posicions que les que va donar
+  el portador (AU2-264), i es comprova el camp `tria` de la línia d'inici (AU2-265); una prova hi passa recomptes negatius i amb decimals
+  (X-156). Totes les comprovacions passen, 69 de 69.
+- **El cens de totes les adquisicions** (una cel·la que es torna hereditària en una fase, per la prova del cens inert) en tres finestres de
+  la part B del pilot, triades a cegues, una per sopa, a cada cel·la i a totes dues fases de cada època; cada cens comprovat per altres
+  mitjans, tots vàlids. **En cap de les tres finestres no hi havia cap cel·la hereditària al principi;** les adquisicions arriben al final:
+  260, 8.662 i 353. El cens d'una finestra triga d'11 a 21 hores d'un procés, gairebé igual si la finestra és buida o plena.
+- **El cost de les cadenes,** a partir d'una mostra a l'atzar de les adquisicions de cada finestra (30, 20 aturada pel límit, i 30): una
+  mitjana de 96, 830 i 16 segons per cadena, que segueix els trossos del món que torna a fer cadascuna.
+- **El pressupost, per les regles fixades abans:** el registre de totes les adquisicions cap en dos dies d'un procés en dues finestres
+  (26,7 i 12,6 hores a la mitjana, amb un cost desigual per cadena), i no en la tercera, on l'herència s'escampa per milers de cel·les: allà,
+  després del cens, hi cabrien 117 cadenes (l'1,4 %). Les tres finestres es van sortejar amb una sola llavor: cadascuna és la primera de la
+  llista de la seva sopa (declarat).
+
+Vegeu l'[entrada 35](quadern/index.html#entrada-35) (en anglès, [quadern/en.html](quadern/en.html#entry-35)).
+
 ### El que estudiem ara
 
 - **La sopa abans de la vida:** la síntesi (l'entrada 25) tanca la línia dels replicadors plantats; el nul dins del món (l'entrada 26)
@@ -597,8 +616,10 @@ Vegeu l'[entrada 34](quadern/index.html#entrada-34) (en anglès, [quadern/en.htm
   registre de totes les adquisicions de l'herència d'una finestra, i la nota curta que el tanca (l'entrada 33) en tria la regla de la
   finestra, en passa les comprovacions després d'una correcció declarada d'una d'elles i deixa la resposta del 7037 com era; l'auditoria 50
   n'accepta la correcció, i ha trobat que el recompte dels bytes moguts no lliga amb el validador; la nota curta que el corregeix (l'entrada
-  34) torna a fer les dues finestres de l'entrada 32 amb l'instrument, vàlides pel seu validador, i la resposta del 7037 es manté. Després de
-  l'auditoria, el pressupost del registre de totes les adquisicions en una finestra de debò. Ho tria el responsable. Tornar a plantar demana
+  34) torna a fer les dues finestres de l'entrada 32 amb l'instrument, vàlides pel seu validador, i la resposta del 7037 es manté. La nota del
+  pressupost (l'entrada 35) compta totes les adquisicions de l'herència de tres finestres triades a cegues: el registre de totes les
+  adquisicions cap en dos dies en dues d'elles, i no on l'herència s'escampa per milers de cel·les. Després de l'auditoria, ho tria el
+  responsable. Tornar a plantar demana
   una decisió nova i l'acord dels tres.
 - **Els ingredients de la química:** el càlcul exploratori ja és fet (l'entrada 17). El nivell 2, la sopa, si es fa,
   amb un disseny preregistrat.

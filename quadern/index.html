@@ -46,6 +46,7 @@
     <a href="#entrada-32">Entrada 32</a>
     <a href="#entrada-33">Entrada 33</a>
     <a href="#entrada-34">Entrada 34</a>
+    <a href="#entrada-35">Entrada 35</a>
   </nav>
 
   <article id="entrada-1">
@@ -3244,6 +3245,62 @@
     <div class="pending">
       <p><strong>Correcció de l'auditoria 51 (08-12-2026).</strong> Tots dos auditors reprodueixen la nota (l'auditor 1 ha tornat a fer també les dues finestres de l'entrada 32 des de les captures inicials, i n'han sortit els registres de git llevat del commit del codi, els segons i la memòria) i tanquen el que demanava l'auditoria 50: el comptador (AUD-253 = AU2-259), els camps del final «llinatge anterior» (AU2-260) i les comprovacions amb cada regla (AUD-254); cap no demana tornar a calcular res ni plantar, i no es torna a fer cap registre. Les sortides no canvien; el text de dalt és el corregit. Deia «aquestes dues finestres en donen el cost»: 11 cadenes triades són una primera idea del cost d'una cadena, no el pressupost, que la nota següent mesura amb un recompte de les adquisicions abans de cap cadena. I també: els 6 finals nous són tots a una cobertura de 15, el mínim de la regla, i amb la regla de 16 cap no s'hi aturaria: la regla decideix on acaben 6 de les 11 cadenes, encara que no canviï cap classe. Un byte que es mou dins de la cel·la i després en surt (ve del company o es fa de nou) compta a <code>moved</code>. La cobertura d'A i de B és 0 per construcció (només compta dins d'una finestra sencera que ja és a l'estat). Al validador encara li falten dues comprovacions, i tots dos auditors les demanen abans que doni per vàlid cap registre nou: el final d'una caminada pot declarar més posicions que les que el portador va donar (AU2-264), i el camp <code>tria</code> de la línia d'inici no es comprova (AU2-265). Els dos registres d'aquí les compleixen totes dues.</p>
     </div>
+  </article>
+
+
+  <article id="entrada-35">
+    <header>
+      <p class="date">Entrada 35 · 11 de desembre de 2026 · exploratori</p>
+      <h1>La sopa abans de la vida, divuitena part: el pressupost del registre de totes les adquisicions</h1>
+      <p class="lede">Abans de seguir totes les adquisicions de l'herència d'una finestra, aquesta nota fixa primer què es compta i quant costa. Afegeix al validador les dues comprovacions que van demanar tots dos auditors a l'auditoria 51; compta totes les adquisicions de l'herència de tres finestres de la part B del pilot, triades a cegues (una per sopa), a cada cel·la i a totes dues fases de cada època; comprova cada recompte per altres mitjans; i mesura el temps de les cadenes d'una mostra a l'atzar de les adquisicions de cada finestra. Totes les comprovacions passen. En cap de les tres finestres no hi havia cap cel·la hereditària al principi, i les adquisicions arriben al final (260, 8.662 i 353). El cens d'una finestra triga d'11 a 21 hores. Les cadenes de totes les adquisicions caben en dos dies d'un procés en dues de les finestres, amb un cost desigual, i no en la tercera, on l'herència s'escampa per milers de cel·les: allà n'hi cabrien 117. És exploratori.</p>
+    </header>
+
+    <h2>D'on surt</h2>
+    <p>A l'auditoria 51 (8 i 9 de desembre de 2026) tots dos auditors van reproduir la nota del comptador (<a href="#entrada-34">entrada 34</a>) i hi van trobar dues comprovacions que faltaven al seu validador: el final d'una caminada podia declarar més posicions guardades que les que havia donat el portador (AU2-264), i el camp <code>tria</code> de la línia d'inici no es comprovava (AU2-265); l'auditor 2 també va demanar una prova d'un recompte negatiu o amb decimals (X-156). El pas següent de tots dos auditors era el mateix: abans del registre de totes les adquisicions d'una finestra, una nota que fixi primer què es compta i per a què (l'univers de les adquisicions, una finestra triada a cegues, un recompte de les adquisicions abans de cap cadena, el mostreig, els límits). El 10 de desembre de 2026 el responsable la va triar. La nota (<code>fase2/resultats/arrelament/pressupost/</code>) es va escriure abans de calcular; tot el que s'hi ha fet córrer fora dels passos previstos és a <code>previ/</code>, amb la SHA-256 del codi tal com el desa git. No es planta res ni es toca el simulador.</p>
+
+    <h2>Què es fa</h2>
+    <ul>
+      <li><strong>El validador</strong> (<code>valida4.mjs</code>): les posicions guardades al final d'una caminada han de ser entre els bytes que va donar el portador; es comprova el camp <code>tria</code> de la línia d'inici; i una prova hi passa els recomptes negatius i amb decimals. Una comprovació nova, <code>validateSample</code>, torna a fer el sorteig d'una mostra i el seu ordre a partir de la llavor.</li>
+      <li><strong>El cens:</strong> una adquisició és una cel·la que no és hereditària abans d'una fase i ho és després, per la prova del cens inert, que només depèn dels 64 bytes de la cel·la. Per això el cens és exacte: es prova cada cel·la al principi de la finestra, i després cada cel·la amb bytes canviats a cada fase. Totes les cel·les, a totes dues fases de cada època, també les adquisicions que només duren una fase.</li>
+      <li><strong>Tres finestres, triades a cegues:</strong> una per sopa entre les finestres de cens de la llista de l'entrada 31, llevat de les dues de l'entrada 32, amb una llavor fixada abans.</li>
+      <li><strong>Cada cens, comprovat per altres mitjans:</strong> cada esdeveniment refet amb una memòria cau nova; un tros de 50 èpoques sortejat a cada finestra, refet amb el món de les cadenes; i l'estat de cada cel·la refet a partir dels esdeveniments, que ha de ser cada línia d'estat que va desar el cens.</li>
+      <li><strong>El cost de les cadenes:</strong> 30 de les adquisicions de cada finestra, sortejades després del seu cens, cada cadena feta amb l'instrument de l'entrada 34 tal com és.</li>
+      <li><strong>Els límits, fixats abans:</strong> 38 hores per a cada cens i 5 per a cada mostra; el pressupost, contra 48 hores d'un procés, a la mitjana (amb un interval de bootstrap) i al percentil 90.</li>
+    </ul>
+
+    <h2>Com va anar</h2>
+    <p>La tirada va anar de les 05.31 del 10 de desembre de 2026 a les 07.35 de l'11 de desembre de 2026, 26 hores, tots els passos amb el codi 0. Els tres censos van trigar 11,0, 19,8 i 20,9 hores, cap aturat pel seu límit. La mostra del 7018 la va aturar el seu límit després de 20 de les seves 30 cadenes, i es llegeix amb aquestes, com estava fixat. Les sortides van anar a git abans de llegir res, i després l'anàlisi, tal com va sortir. Trobat després, i declarat: la nota va sortejar les tres finestres amb una llavor, i els tres trossos de la comprovació amb una altra, i el seu sorteig pren un element al primer nombre de la llavor per la llargada de la llista. Per això la finestra de cada sopa és la primera de la seva llista, i el tros de la comprovació de cada finestra en són les últimes 50 èpoques. Cada sorteig sol és uniforme i a cegues; els tres no són independents entre ells.</p>
+
+    <h2>Què en surt</h2>
+    <ul>
+      <li><strong>Les comprovacions:</strong> totes passen (69 de 69); les tres comprovacions dels censos són vàlides, i l'estat de cada registre refet a partir dels seus esdeveniments és cada línia d'estat, cel·la a cel·la.</li>
+      <li><strong>Les finestres:</strong> 7016 (continue), 7018 (shuffle-all) i 7027 (reinit). <strong>En cap no hi havia cap cel·la del món hereditària al principi</strong> (0 de 131.072).</li>
+      <li><strong>Les adquisicions:</strong> 260, 8.662 i 353, al final de cada finestra: 258 de les del 7016 en les seves últimes 50 èpoques, 352 de les del 7027 en les últimes 100, i les del 7018 creixen al llarg de les últimes 300. Gairebé totes en una interacció amb un company que era hereditari just abans (l'estat del company, no una genealogia), i la majoria perdudes en menys de 50 èpoques; 50, 3.107 i 19 encara hereditàries al final de la finestra.</li>
+      <li><strong>El cost del cens</strong> és el mateix en una finestra buida i en una de plena, de 50 a 59 segons per època: són les cel·les que canvien. Una finestra de 1.250 èpoques en triga unes 20 hores. Els registres són petits (de 0,1 a 1,1 MB).</li>
+      <li><strong>El cost d'una cadena</strong> segueix els trossos del món que torna a fer: una mitjana de 96, 830 i 16 segons, amb medianes de 30, 869 i 0,6 segons i de 19, 53 i 16 salts. Totes 80 cadenes acaben en un naixement dins de la seva finestra: una descripció de cadenes sortejades pel seu cost, no un recompte de naixements.</li>
+      <li><strong>El pressupost:</strong> el 7016, el cens i totes les cadenes, 26,7 hores a la mitjana (40,8 al percentil 90); el 7027, 12,6 hores (17,5); el 7018, unes 2.017 hores, unes quaranta vegades el límit: després del cens hi caben 117 cadenes, l'1,4 % de les seves adquisicions.</li>
+    </ul>
+
+    <h2>Què en traiem</h2>
+    <ul>
+      <li><strong>Per les regles fixades:</strong> per al 7016 i el 7027, «el registre de totes les adquisicions d'aquesta finestra cap en els dos dies del carril», però «el cost d'una cadena és desigual: el pressupost a la mitjana és incert» (el percentil 90 és 9,7 i 110 vegades la mediana). Per al 7018, «no hi cap: després del cens, hi cabrien 117 cadenes».</li>
+      <li><strong>En paraules planes:</strong> on l'herència d'una finestra són uns quants centenars d'adquisicions al final, el cens i totes les cadenes caben en dos dies d'un procés; on l'herència s'escampa per milers de cel·les, el cens encara hi cap, però les cadenes no, per unes quaranta vegades. El registre de totes les adquisicions d'una finestra així necessita primer una mostra de les seves adquisicions, una cadena més barata o més màquina.</li>
+      <li><strong>El validador</strong> ja té les dues comprovacions de l'auditoria 51 (AU2-264, AU2-265) i la prova de X-156.</li>
+    </ul>
+
+    <h2>Els límits</h2>
+    <ul>
+      <li><strong>Tres finestres,</strong> cadascuna la primera de la llista de la seva sopa: el pressupost és d'aquestes tres, no de les sopes.</li>
+      <li><strong>Un pressupost, no un resultat sobre les sopes:</strong> el que costa seguir totes les adquisicions, no on actua la maduració (AUD-184 = AU2-151). Una adquisició és qualsevol cel·la que es torna hereditària, també una còpia al company: no el naixement d'un replicador del no-res, ni una aparició.</li>
+      <li><strong>Els trossos de la comprovació</strong> són les últimes 50 èpoques de cada finestra: hi ha 467 dels 470 esdeveniments del 7016, 461 dels 687 del 7027 i 6.390 dels 14.217 del 7018.</li>
+      <li><strong>Exploratori.</strong> L'instrument és el de l'entrada 34, no a punt per a una sèrie confirmatòria, i encara falta el control de l'auditor 2 amb una resposta coneguda de 12 a 16 bytes per a la regla de la finestra.</li>
+    </ul>
+
+    <h2>El que ve</h2>
+    <ul>
+      <li><strong>L'auditoria 52,</strong> en una sola ronda, com diu el carril d'explorar.</li>
+      <li><strong>Després, ho tria el responsable:</strong> el registre de totes les adquisicions de les finestres del 7016 i del 7027 (hi cap); per a una finestra plena com la del 7018, primer un registre d'una mostra de les seves adquisicions o una cadena més barata; el control de l'auditor 2 de 12 a 16 bytes. Proposem a l'auditoria 52 que qualsevol nota posterior sortegi cada llista amb la seva pròpia llavor.</li>
+    </ul>
   </article>
 
   <script type="module" src="quadern.js"></script>

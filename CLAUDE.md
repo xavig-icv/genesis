@@ -654,6 +654,24 @@ Llegeix-los abans de proposar canvis.
         - **El que ve, que tria el responsable:** la nota del pressupost, que fixa primer què es compta i per a què (l'univers de les adquisicions,
           l'objectiu, una finestra triada a cegues, un recompte de les adquisicions abans de cap cadena, el mostreig, el `cover` de cada mirada,
           els límits), amb les esmenes del validador primer; i un control amb la resposta coneguda als 12 a 16 bytes per a la regla de la finestra.
+    - **El pressupost** (11-12-2026, l'entrada 35, exploratori; `fase2/resultats/arrelament/pressupost/`, amb `previ/`; el responsable:
+      «endavant amb la nota del pressupost»): `valida4.mjs` (l'AU2-264, l'AU2-265 i la prova de X-156; `validateSample`), el cens de totes
+      les adquisicions de l'herència (`adquisicions.mjs`: la prova del cens inert, que només depèn dels 64 bytes, a cada cel·la i a totes
+      dues fases de cada època; exacte), comprovat per altres mitjans (`comprova-cens.mjs`, `descriu.mjs`), i el cost de les cadenes d'una
+      mostra de 30 per finestra (`mostra.mjs`, amb `cadena5.mjs` tal com és). La tirada, `1898b868` (26 h); l'anàlisi tal com surt,
+      `analisi-sortida.txt` (`18008ef0`).
+      - **Les finestres,** una per sopa: `7016-continue-natural:13250`, `7018-shuffle-all-natural:15250` i `7027-reinit-natural:8750`. **Cap
+        cel·la hereditària al principi de cap finestra** (0 de 131.072); 260, 8.662 i 353 adquisicions, al final. Un cens, d'11 a 21 h (de 50 a
+        59 s per època, buida o plena).
+      - **Per les regles fixades:** el 7016 i el 7027, «el registre de totes les adquisicions d'aquesta finestra cap en els dos dies del
+        carril», però «el cost d'una cadena és desigual: el pressupost a la mitjana és incert»; el 7018, «no hi cap: després del cens, hi
+        cabrien 117 cadenes» (l'1,4 %). Els finals de les 80 cadenes, tots «naixement»: una descripció de cadenes sortejades pel seu cost,
+        no les classes de les finestres ni un recompte de naixements.
+      - **Una sola llavor per a tres sortejos** (declarat després de l'anàlisi, `previ/sorteig-1`): cada finestra és la primera de la llista
+        de la seva sopa, i cada tros de la comprovació, les últimes 50 èpoques de la seva finestra. Proposat a l'auditoria 52: cada llista
+        amb la seva pròpia llavor.
+      - **Un pressupost de tres finestres,** no un resultat sobre les sopes; l'instrument, no a punt per a una sèrie confirmatòria, i encara
+        falta el control de l'auditor 2 amb una resposta coneguda de 12 a 16 bytes.
     - **L'article per a ALIFE 2027** (`docs/paper-plan.md`, la v0.2 després de l'auditoria 49): **tots tres d'acord en el marc**, el nucli
       confirmatori (C1–C2; la C3, descriptiva) i la paradoxa com a pregunta exploratòria (C4–C5). **La C6 surt dels resultats** (AU2-252,
       AUD-252): a la discussió, sense recomptes de classes. **La C2 és l'efecte d'una transformació composta:** la barreja fa d'entrada unes

@@ -573,6 +573,23 @@ The short note that fixes what audit 50 found, then makes entry 32's two windows
 
 See notebook [entry 34](quadern/en.html#entry-34) ([Catalan original](quadern/index.html#entrada-34)).
 
+### The budget of the record of every acquisition (exploratory)
+
+Before following every acquisition of heredity in a window, a note that fixes first what is counted and what it costs:
+- **The validator** gets audit 51's two checks: a walk's end cannot hold more positions than its holder gave (AU2-264), and the start
+  line's `tria` is checked (AU2-265); a test tries negative and fractional counts (X-156). Every check passes, 69 of 69.
+- **The census of every acquisition** (a cell that becomes heritable at a phase, by the inert census's test) in three windows of the
+  pilot's part B, drawn blind, one per soup, at every cell and both phases of every epoch; each census checked by other means, all valid.
+  **In none of the three windows was any cell heritable at its start;** the acquisitions come at the end: 260, 8,662 and 353. A window's
+  census takes 11 to 21 hours of one process, about the same whether the window is empty or full.
+- **The chains' cost,** from a random sample of each window's acquisitions (30, 20 stopped by the limit, and 30): a mean of 96, 830 and
+  16 seconds a chain, following the segments of the world each runs again.
+- **The budget, by the rules fixed before:** the record of every acquisition fits in two days of one process in two windows (26.7 and
+  12.6 hours at the mean, with an uneven chain cost), and not in the third, where heredity spreads through thousands of cells: there, 117
+  chains would fit after the census (1.4 %). The three windows were drawn with one seed: each is the first of its soup's list (declared).
+
+See notebook [entry 35](quadern/en.html#entry-35) ([Catalan original](quadern/index.html#entrada-35)).
+
 ### What we study now
 
 - **The soup before life:** the synthesis (entry 25) closes the line of planted replicators; the within-world null (entry 26) left the
@@ -588,8 +605,9 @@ See notebook [entry 34](quadern/en.html#entry-34) ([Catalan original](quadern/in
   not yet ready for a record of every acquisition of heredity in a window, and the short note that closes it (entry 33) chooses its window
   rule, passes its checks after a declared correction of one of them, and leaves 7037's answer as it was; audit 50 accepts the correction,
   and found the count of the bytes moved at odds with the validator; the short note that fixes it (entry 34) makes entry 32's two windows
-  again with the instrument, valid by its validator, and 7037's answer stands. Next, after the audit, the budget of the record of every
-  acquisition on one real window. The owner chooses.
+  again with the instrument, valid by its validator, and 7037's answer stands. The budget note (entry 35) counts every acquisition of
+  heredity in three windows drawn blind: the record of every acquisition fits in two days in two of them, and not where heredity spreads
+  through thousands of cells. Next, after the audit, the owner chooses.
   Planting again needs a new decision and the agreement of the three.
 - **The ingredients of the chemistry:** the exploratory computation is done (entry 17). Level 2, the soup, if it is
   done, with a preregistered design.

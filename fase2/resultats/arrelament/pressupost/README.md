@@ -231,7 +231,7 @@ and `node --check` of every script.
   The checks' segments hold 467 of 7016's 470 events, 6,390 of 7018's 14,217 and 461 of 7027's 687; before them, the censuses were
   checked by their lines' agreement, every event made again with a fresh cache, and the status made again from the events, not by a
   segment made again with the chains' world. The samples' draws (one seed, 30 of each window's own acquisitions) are each a uniform draw
-  of their window, which is what the budget uses. A later note draws each list with its own seed.
+  of their window, which is what the budget uses. We propose, for audit 52, that a later note draw each list with its own seed.
 
 ## What came out
 
@@ -318,5 +318,5 @@ of them, the note does not decide.
 - **For a full window like 7018's,** before any record of every acquisition: a record of a random sample of its acquisitions (117 chains
   fit after the census, at the mean), or a cheaper chain (its seconds follow the segments it runs again), or more machine.
 - **Auditor 2's control** at 12 to 16 bytes, which this note did not include.
-- **Any later note draws each list with its own seed.**
+- **A proposal for audit 52:** any later note draws each list with its own seed.
 - First, the audit of this note, in one round (the exploration lane).
